@@ -13,7 +13,7 @@ struct PlayState;
  * that is unaffected by vertex weights
  */
 typedef struct SkinVertex {
-    /* 0x00 */ u16 index; // output vertex buffer index
+    /* 0x00 */ u16 index; // index into the output vertex buffer
     /* 0x02 */ s16 s; // s and t are texture coordinates (also known as u and v)
     /* 0x04 */ s16 t;
     /* 0x06 */ s8 normX; // limb-space vertex normal
