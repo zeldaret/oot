@@ -114,7 +114,7 @@ void Skin_ApplyLimbModifications(GraphicsContext* gfxCtx, Skin* skin, s32 limbIn
             // There are multiple transforms, but this flag selects a static choice encoded in the modification info
             Vec3f limbPos;
 
-            transformationEntry = &limbTransformations[modif->staticLimbTransformationIndex];
+            transformationEntry = &limbTransformations[modif->mainBindLimbTransformationIndex];
 
             limbPos.x = transformationEntry->x;
             limbPos.y = transformationEntry->y;
@@ -158,8 +158,8 @@ void Skin_ApplyLimbModifications(GraphicsContext* gfxCtx, Skin* skin, s32 limbIn
 
         // This will install the position and normal into the model space vertices.
         // The matrix argument is used to transform the vertex normal, which is not taken as a weighted sum like the
-        // position. The normal therefore always uses the static index for choosing the matrix.
-        Skin_UpdateVertices(&gSkinLimbMatrices[limbTransformations[modif->staticLimbTransformationIndex].limbIndex],
+        // position. The normal therefore always uses the main bind index for choosing the matrix.
+        Skin_UpdateVertices(&gSkinLimbMatrices[limbTransformations[modif->mainBindLimbTransformationIndex].limbIndex],
                             skinVertices, modif, vtxBuf, &vtxPoint);
     }
 

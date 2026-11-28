@@ -9,7 +9,7 @@ struct PlayState;
 
 /**
  * Holds a compact version of a vertex used in the Skin system
- * It is used to initialise the Vtx used by an animated limb to common data
+ * It is used to initialize the Vtx used by an animated limb to common data
  * that is unaffected by vertex weights
  */
 typedef struct SkinVertex {
@@ -36,7 +36,7 @@ typedef struct SkinTransformation {
 typedef struct SkinLimbModif {
     /* 0x00 */ u16 vtxCount; // number of vertices in this modif entry
     /* 0x02 */ u16 transformCount; // number of transformations
-    /* 0x04 */ u16 staticLimbTransformationIndex; // indicates where to find the limb-space normal, or if singleBindFlag where to also find the limb-space position
+    /* 0x04 */ u16 mainBindLimbTransformationIndex; // indicates where to find the limb-space normal, or if singleBindFlag where to also find the limb-space position
     /* 0x08 */ SkinVertex* skinVertices;
     /* 0x0C */ SkinTransformation* limbTransformations;
 } SkinLimbModif; // size = 0x10
