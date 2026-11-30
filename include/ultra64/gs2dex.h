@@ -1,6 +1,7 @@
 #ifndef	GS2DEX_H
 #define	GS2DEX_H
 
+#include "gbi.h"
 #include "ultratypes.h"
 
 #ifdef _LANGUAGE_C_PLUS_PLUS
