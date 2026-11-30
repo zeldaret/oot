@@ -1,9 +1,10 @@
 #ifndef Z_EFF_SS_G_SPLASH_H
 #define Z_EFF_SS_G_SPLASH_H
 
-#include "ultra64.h"
 #include "color.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsGSplashInitParams {
     /* 0x00 */ Vec3f pos;

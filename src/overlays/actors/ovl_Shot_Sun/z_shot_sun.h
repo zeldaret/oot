@@ -1,8 +1,9 @@
 #ifndef Z_SHOT_SUN_H
 #define Z_SHOT_SUN_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ShotSun;
 

@@ -1,8 +1,9 @@
 #ifndef Z_DEMO_KEKKAI_H
 #define Z_DEMO_KEKKAI_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct DemoKekkai;
 

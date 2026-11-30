@@ -1,10 +1,11 @@
 #ifndef Z_EN_GE1_H
 #define Z_EN_GE1_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_ge1/object_ge1.h"
+
+#include "ultra64.h"
 
 typedef enum EnGe1Type {
     /*  0 */ EN_GE1_TYPE_CHILD_ERA_WASTELAND_GATEKEEPER,

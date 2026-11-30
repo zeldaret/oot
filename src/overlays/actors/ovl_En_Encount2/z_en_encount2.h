@@ -1,8 +1,9 @@
 #ifndef Z_EN_ENCOUNT2_H
 #define Z_EN_ENCOUNT2_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnEncount2;
 

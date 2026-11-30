@@ -1,10 +1,11 @@
 #ifndef Z_EN_NB_H
 #define Z_EN_NB_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_nb/object_nb.h"
+
+#include "ultra64.h"
 
 struct EnNb;
 

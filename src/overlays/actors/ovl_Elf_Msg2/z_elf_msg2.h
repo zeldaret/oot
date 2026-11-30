@@ -1,8 +1,9 @@
 #ifndef Z_ELF_MSG2_H
 #define Z_ELF_MSG2_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ElfMsg2;
 

@@ -1,10 +1,11 @@
 #ifndef Z_EN_HATA_H
 #define Z_EN_HATA_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_hata/object_hata.h"
+
+#include "ultra64.h"
 
 typedef struct EnHata {
     /* 0x0000 */ DynaPolyActor dyna;

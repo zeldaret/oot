@@ -1,10 +1,11 @@
 #ifndef Z_EN_FIREFLY_H
 #define Z_EN_FIREFLY_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_firefly/object_firefly.h"
+
+#include "ultra64.h"
 
 typedef enum EnFireflyType {
     EN_FIREFLY_TYPE_FIRE,

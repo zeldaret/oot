@@ -1,9 +1,11 @@
 #ifndef Z_EN_TA_H
 #define Z_EN_TA_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_ta/object_ta.h"
+
+#include "ultra64.h"
 
 struct EnTa;
 

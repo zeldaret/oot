@@ -1,9 +1,10 @@
 #ifndef Z_EN_PO_DESERT_H
 #define Z_EN_PO_DESERT_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct EnPoDesert;
 

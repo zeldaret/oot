@@ -1,8 +1,9 @@
 #ifndef Z_BG_DODOAGO_H
 #define Z_BG_DODOAGO_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgDodoagoEye {
     /* 0 */ BGDODOAGO_EYE_LEFT,

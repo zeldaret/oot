@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_FCIRCLE_H
 #define Z_EFF_SS_FCIRCLE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsFcircleInitParams {
     /* 0x00 */ struct Actor* actor;

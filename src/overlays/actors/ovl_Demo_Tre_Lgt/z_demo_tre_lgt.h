@@ -1,9 +1,10 @@
 #ifndef Z_DEMO_TRE_LGT_H
 #define Z_DEMO_TRE_LGT_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "curve.h"
+
+#include "ultra64.h"
 
 struct DemoTreLgt;
 

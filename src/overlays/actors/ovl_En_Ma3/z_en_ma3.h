@@ -1,9 +1,11 @@
 #ifndef Z_EN_MA3_H
 #define Z_EN_MA3_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_ma2/object_ma2.h"
+
+#include "ultra64.h"
 
 struct EnMa3;
 

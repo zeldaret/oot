@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT01_IDOMIZU_H
 #define Z_BG_SPOT01_IDOMIZU_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgSpot01Idomizu;
 

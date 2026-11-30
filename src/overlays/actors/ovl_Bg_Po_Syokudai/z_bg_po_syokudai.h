@@ -1,9 +1,10 @@
 #ifndef Z_BG_PO_SYOKUDAI_H
 #define Z_BG_PO_SYOKUDAI_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct BgPoSyokudai;
 

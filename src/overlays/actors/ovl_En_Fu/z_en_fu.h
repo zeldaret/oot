@@ -1,10 +1,11 @@
 #ifndef Z_EN_FU_H
 #define Z_EN_FU_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_fu/object_fu.h"
+
+#include "ultra64.h"
 
 struct EnFu;
 

@@ -1,8 +1,9 @@
 #ifndef Z_EN_WALL_TUBO_H
 #define Z_EN_WALL_TUBO_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnWallTubo;
 

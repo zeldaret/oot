@@ -1,9 +1,11 @@
 #ifndef Z_EN_MD_H
 #define Z_EN_MD_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_md/object_md.h"
+
+#include "ultra64.h"
 
 struct EnMd;
 

@@ -1,13 +1,13 @@
 #ifndef FILE_SELECT_H
 #define FILE_SELECT_H
 
-#include "stddef.h"
-#include "attributes.h"
-#include "ultra64.h"
-#include "gfx.h"
 #include "versions.h"
+#include "attributes.h"
 #include "game.h"
+#include "gfx.h"
+#include "stddef.h"
 
+#include "ultra64.h"
 
 #define GET_NEWF(sramCtx, slotNum, index) (sramCtx->readBuff[gSramSlotOffsets[slotNum] + offsetof(SaveContext, save.info.playerData.newf[index])])
 

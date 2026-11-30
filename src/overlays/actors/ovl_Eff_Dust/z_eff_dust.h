@@ -1,8 +1,9 @@
 #ifndef Z_EFF_DUST_H
 #define Z_EFF_DUST_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EffDust;
 

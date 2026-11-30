@@ -1,9 +1,10 @@
 #ifndef Z_EFF_SS_FIRE_TAIL_H
 #define Z_EFF_SS_FIRE_TAIL_H
 
-#include "ultra64.h"
 #include "color.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsFireTailInitParams {
     /* 0x00 */ struct Actor* actor;

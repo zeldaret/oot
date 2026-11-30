@@ -1,8 +1,9 @@
 #ifndef Z_DOOR_KILLER_H
 #define Z_DOOR_KILLER_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 /*
  * Associated switch flag: (params >> 8) & 0x3F

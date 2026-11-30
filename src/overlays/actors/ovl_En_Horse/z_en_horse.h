@@ -1,9 +1,10 @@
 #ifndef Z_EN_HORSE_H
 #define Z_EN_HORSE_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "skin.h"
+
+#include "ultra64.h"
 
 typedef enum EnHorseAction {
     /*  0 */ ENHORSE_ACT_FROZEN,

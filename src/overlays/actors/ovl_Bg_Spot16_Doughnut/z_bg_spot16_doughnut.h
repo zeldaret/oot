@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT16_DOUGHNUT_H
 #define Z_BG_SPOT16_DOUGHNUT_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgSpot16Doughnut;
 

@@ -1,9 +1,10 @@
 #ifndef Z_EN_VIEWER_H
 #define Z_EN_VIEWER_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "skin.h"
+
+#include "ultra64.h"
 
 struct EnViewer;
 

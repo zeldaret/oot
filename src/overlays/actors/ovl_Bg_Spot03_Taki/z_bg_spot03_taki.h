@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT03_TAKI_H
 #define Z_BG_SPOT03_TAKI_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgSpot03TakiState {
     WATERFALL_CLOSED,

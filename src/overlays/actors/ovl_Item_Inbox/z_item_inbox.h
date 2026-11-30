@@ -1,8 +1,9 @@
 #ifndef Z_ITEM_INBOX_H
 #define Z_ITEM_INBOX_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ItemInbox;
 

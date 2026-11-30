@@ -1,8 +1,9 @@
 #ifndef Z_BG_JYA_LIFT_H
 #define Z_BG_JYA_LIFT_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgJyaLift;
 typedef void (*BgJyaLiftActionFunc)(struct BgJyaLift*, struct PlayState*);

@@ -1,8 +1,9 @@
 #ifndef Z_EN_BOX_H
 #define Z_EN_BOX_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define ENBOX_TREASURE_FLAG_UNK_MIN 20
 #define ENBOX_TREASURE_FLAG_UNK_MAX 32

@@ -1,8 +1,9 @@
 #ifndef Z_BG_MIZU_MOVEBG_H
 #define Z_BG_MIZU_MOVEBG_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgMizuMovebgType {
     /* 0 */ MIZUMOVEBG_TYPE_FLOATING_PLATFORM_OUTSIDE_CENTER_PILLAR,

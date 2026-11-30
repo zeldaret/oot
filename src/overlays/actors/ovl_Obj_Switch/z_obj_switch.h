@@ -1,8 +1,9 @@
 #ifndef Z_OBJ_SWITCH_H
 #define Z_OBJ_SWITCH_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define OBJSWITCH_TYPE(thisx) PARAMS_GET_U((thisx)->params, 0, 3)
 #define OBJSWITCH_SUBTYPE(thisx) PARAMS_GET_U((thisx)->params, 4, 3)

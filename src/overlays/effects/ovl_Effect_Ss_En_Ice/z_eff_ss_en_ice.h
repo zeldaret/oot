@@ -1,9 +1,10 @@
 #ifndef Z_EFF_SS_EN_ICE_H
 #define Z_EFF_SS_EN_ICE_H
 
-#include "ultra64.h"
 #include "color.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsEnIceInitParams {
     /* 0x00 */ struct Actor* actor;

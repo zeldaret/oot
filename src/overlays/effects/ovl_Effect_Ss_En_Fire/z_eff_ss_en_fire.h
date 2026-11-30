@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_EN_FIRE_H
 #define Z_EFF_SS_EN_FIRE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsEnFireInitParams {
     /* 0x00 */ struct Actor* actor;

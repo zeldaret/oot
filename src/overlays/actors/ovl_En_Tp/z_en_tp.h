@@ -1,8 +1,9 @@
 #ifndef Z_EN_TP_H
 #define Z_EN_TP_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum EnTpType {
     ENTP_TYPE_HEAD = -1, // To be used for the initial spawn

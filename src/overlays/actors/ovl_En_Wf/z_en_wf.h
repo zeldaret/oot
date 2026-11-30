@@ -1,10 +1,11 @@
 #ifndef Z_EN_WF_H
 #define Z_EN_WF_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_wf/object_wf.h"
+
+#include "ultra64.h"
 
 struct EnWf;
 

@@ -1,9 +1,10 @@
 #ifndef Z_DEMO_6K_H
 #define Z_DEMO_6K_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct Demo6K;
 

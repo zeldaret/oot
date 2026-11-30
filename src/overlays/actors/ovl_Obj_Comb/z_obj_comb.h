@@ -1,8 +1,9 @@
 #ifndef Z_OBJ_COMB_H
 #define Z_OBJ_COMB_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ObjComb;
 

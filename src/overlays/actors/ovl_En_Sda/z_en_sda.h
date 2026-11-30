@@ -1,8 +1,9 @@
 #ifndef Z_EN_SDA_H
 #define Z_EN_SDA_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnSda;
 

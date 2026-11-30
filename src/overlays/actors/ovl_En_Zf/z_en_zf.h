@@ -1,10 +1,11 @@
 #ifndef Z_EN_ZF_H
 #define Z_EN_ZF_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_zf/object_zf.h"
+
+#include "ultra64.h"
 
 typedef enum EnZfType {
     /* -2 */ ENZF_TYPE_DINOLFOS = -2,

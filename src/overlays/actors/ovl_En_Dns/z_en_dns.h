@@ -1,9 +1,11 @@
 #ifndef Z_EN_DNS_H
 #define Z_EN_DNS_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_shopnuts/object_shopnuts.h"
+
+#include "ultra64.h"
 
 #define DNS_GET_TYPE(thisx) ((thisx)->params)
 

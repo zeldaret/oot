@@ -1,10 +1,11 @@
 #ifndef Z_EN_BW_H
 #define Z_EN_BW_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_bw/object_bw.h"
+
+#include "ultra64.h"
 
 struct EnBw;
 typedef void (*EnBwActionFunc)(struct EnBw*, struct PlayState*);

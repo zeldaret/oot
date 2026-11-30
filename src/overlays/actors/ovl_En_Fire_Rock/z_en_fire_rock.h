@@ -1,10 +1,11 @@
 #ifndef Z_EN_FIRE_ROCK_H
 #define Z_EN_FIRE_ROCK_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "src/overlays/actors/ovl_En_Encount2/z_en_encount2.h"
+
+#include "ultra64.h"
 
 typedef enum EnFireRockType {
     /* 0x00 */ FIRE_ROCK_SPAWNED_FALLING1,

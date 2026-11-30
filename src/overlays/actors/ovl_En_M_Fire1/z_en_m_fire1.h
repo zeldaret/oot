@@ -1,8 +1,9 @@
 #ifndef Z_EN_M_FIRE1_H
 #define Z_EN_M_FIRE1_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnMFire1;
 

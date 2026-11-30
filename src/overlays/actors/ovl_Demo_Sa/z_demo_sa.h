@@ -1,8 +1,9 @@
 #ifndef Z_DEMO_SA_H
 #define Z_DEMO_SA_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct DemoSa;
 

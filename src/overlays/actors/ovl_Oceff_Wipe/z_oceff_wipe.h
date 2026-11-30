@@ -1,8 +1,9 @@
 #ifndef Z_OCEFF_WIPE_H
 #define Z_OCEFF_WIPE_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum OceffWipeType {
     /* 0x00 */ OCEFF_WIPE_ZL,

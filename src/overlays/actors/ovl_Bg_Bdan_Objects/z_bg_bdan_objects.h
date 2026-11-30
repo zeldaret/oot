@@ -1,8 +1,9 @@
 #ifndef Z_BG_BDAN_OBJECTS_H
 #define Z_BG_BDAN_OBJECTS_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgBdanObjects;
 

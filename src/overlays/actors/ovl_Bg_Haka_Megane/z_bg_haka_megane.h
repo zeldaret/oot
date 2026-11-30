@@ -1,8 +1,9 @@
 #ifndef Z_BG_HAKA_MEGANE_H
 #define Z_BG_HAKA_MEGANE_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgHakaMeganeType {
     /*  0 */ BGHAKAMEGANE_TYPE_BOTW_ROOM_0_FAKE,

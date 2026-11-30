@@ -1,8 +1,9 @@
 #ifndef Z_EN_BOM_BOWL_PIT_H
 #define Z_EN_BOM_BOWL_PIT_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum EnBomBowlPitRewardState {
     EN_BOM_BOWL_PIT_REWARD_STATE_WAIT_HIT,

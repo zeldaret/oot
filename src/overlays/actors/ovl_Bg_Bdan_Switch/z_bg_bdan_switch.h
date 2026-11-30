@@ -1,8 +1,9 @@
 #ifndef Z_BG_BDAN_SWITCH_H
 #define Z_BG_BDAN_SWITCH_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgBdanSwitchType {
     /* 0x00 */ BLUE,
