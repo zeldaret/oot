@@ -4,26 +4,27 @@
  * Description: Stalchild
  */
 
-#include "z_en_skb.h"
-#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "z_en_item00.h"
+#include "z_en_skb.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_skb/object_skb.h"
+
+#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

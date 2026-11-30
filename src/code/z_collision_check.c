@@ -1,5 +1,10 @@
-#include "gfx.h"
+#include "versions.h"
 #include "attributes.h"
+#include "collision_check.h"
+#include "effect.h"
+#include "frame_advance.h"
+#include "gfx.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "sfx.h"
@@ -8,15 +13,10 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
-#include "collision_check.h"
-#include "effect.h"
-#include "frame_advance.h"
+#include "z_lib.h"
 #include "zelda_arena.h"
-#include "play_state.h"
 
 #include "src/overlays/effects/ovl_Effect_Ss_HitMark/z_eff_ss_hitmark.h"
-#include "z_lib.h"
 
 #pragma increment_block_number "gc-eu:192 gc-eu-mq:192 gc-jp:192 gc-jp-ce:192 gc-jp-mq:192 gc-us:192 gc-us-mq:192" \
                                "ique-cn:192 ntsc-1.0:152 ntsc-1.1:152 ntsc-1.2:152 pal-1.0:152 pal-1.1:152"

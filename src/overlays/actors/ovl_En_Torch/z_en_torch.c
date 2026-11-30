@@ -4,11 +4,11 @@
  * Description: Spawns a chest with the appropriate contents then dies. Used in grottos.
  */
 
-#include "z_en_torch.h"
-#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
-
 #include "play_state.h"
 #include "save.h"
+#include "z_en_torch.h"
+
+#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
 
 #define FLAGS 0
 

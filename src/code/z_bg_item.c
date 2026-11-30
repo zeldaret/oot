@@ -1,7 +1,7 @@
-#include "z_lib.h"
 #include "actor.h"
 #include "bgcheck.h"
 #include "play_state.h"
+#include "z_lib.h"
 
 /**
  * @param transformFlags How other actors standing on the dynapoly actor's collision move when the dynapoly actor moves.

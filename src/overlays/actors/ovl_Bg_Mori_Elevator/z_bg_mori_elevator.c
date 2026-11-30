@@ -1,17 +1,16 @@
-#include "z_bg_mori_elevator.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_bg_mori_elevator.h"
 
 #include "assets/objects/object_mori_objects/object_mori_objects.h"
 

@@ -4,25 +4,24 @@
  * Description: Sun's Song Effect
  */
 
-#include "z_oceff_spot.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "light.h"
+#include "ocarina.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "tex_len.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "light.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_oceff_spot.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_UPDATE_DURING_OCARINA)
 

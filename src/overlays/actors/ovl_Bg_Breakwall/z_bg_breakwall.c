@@ -4,26 +4,26 @@
  * Description: Bombable Wall
  */
 
-#include "z_bg_breakwall.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_breakwall.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
-#include "assets/scenes/dungeons/ddan/ddan_scene.h"
 #include "assets/objects/object_bwall/object_bwall.h"
 #include "assets/objects/object_kingdodongo/object_kingdodongo.h"
+#include "assets/scenes/dungeons/ddan/ddan_scene.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -4,10 +4,10 @@
  * Description: Shellblade
  */
 
-#include "z_en_sb.h"
-
 #include "attributes.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
 #include "sfx.h"
@@ -15,9 +15,8 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_sb.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_sb/object_sb.h"
 

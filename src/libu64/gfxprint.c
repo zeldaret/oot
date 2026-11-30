@@ -1,8 +1,9 @@
-#include "libc64/aprintf.h"
-#include "libu64/gfxprint.h"
 #include "alignment.h"
 #include "attributes.h"
 #include "translation.h"
+
+#include "libc64/aprintf.h"
+#include "libu64/gfxprint.h"
 
 ALIGNED(8) u16 sGfxPrintFontTLUT[64] = {
     0x0000, 0xFFFF, 0x0000, 0xFFFF, 0x0000, 0xFFFF, 0x0000, 0xFFFF, 0x0000, 0xFFFF, 0x0000, 0xFFFF, 0x0000,

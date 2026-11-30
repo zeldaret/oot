@@ -1,9 +1,9 @@
-#include "console_logo_state.h"
 #include "attributes.h"
-#include "setup_state.h"
+#include "console_logo_state.h"
 #include "printf.h"
-#include "translation.h"
 #include "save.h"
+#include "setup_state.h"
+#include "translation.h"
 
 void Setup_InitImpl(SetupState* this) {
     PRINTF(T("ゼルダ共通データ初期化\n", "Zelda common data initialization\n"));

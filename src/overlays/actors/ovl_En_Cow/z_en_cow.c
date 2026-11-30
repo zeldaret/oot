@@ -4,20 +4,19 @@
  * Description: Cow
  */
 
-#include "z_en_cow.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "rand.h"
-#include "regs.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
+#include "rand.h"
+#include "regs.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_cow.h"
+#include "z_lib.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

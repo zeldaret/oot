@@ -18,13 +18,14 @@
  * the graph thread to the audio thread.
  */
 #include "array_count.h"
+#include "audio.h"
 #include "audiothread_cmd.h"
 #include "seqcmd.h"
 #include "sfx.h"
 #include "stack_pad.h"
+
 #include "ultra64.h"
 #include "ultra64/abi.h"
-#include "audio.h"
 
 // Direct audio command (skips the queueing system)
 #define SEQCMD_SET_SEQPLAYER_VOLUME_NOW(seqPlayerIndex, duration, volume)                       \

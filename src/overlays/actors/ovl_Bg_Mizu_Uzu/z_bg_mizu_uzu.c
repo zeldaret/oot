@@ -4,13 +4,12 @@
  * Description: Water Noise
  */
 
-#include "z_bg_mizu_uzu.h"
-
 #include "ichain.h"
-#include "sfx.h"
 #include "play_state.h"
 #include "player.h"
+#include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_mizu_uzu.h"
 
 #include "assets/objects/object_mizu_objects/object_mizu_objects.h"
 

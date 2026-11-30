@@ -1,5 +1,3 @@
-#include "skybox.h"
-
 #include "array_count.h"
 #include "dma.h"
 #include "environment.h"
@@ -8,6 +6,7 @@
 #include "printf.h"
 #include "save.h"
 #include "segment_symbols.h"
+#include "skybox.h"
 #include "stack_pad.h"
 #include "terminal.h"
 

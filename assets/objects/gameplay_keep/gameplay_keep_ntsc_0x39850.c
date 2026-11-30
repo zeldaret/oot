@@ -1,6 +1,6 @@
-#include "gameplay_keep_ntsc_0x39850.h"
 #include "gameplay_keep_0x32090.h"
 #include "gameplay_keep_0x38FB0.h"
+#include "gameplay_keep_ntsc_0x39850.h"
 #include "gfx.h"
 
 Vtx gameplay_keep_Vtx_039850[] = {

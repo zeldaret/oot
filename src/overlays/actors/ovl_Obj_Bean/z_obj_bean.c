@@ -4,13 +4,14 @@
  * Description: Bean plant spot
  */
 
-#include "z_obj_bean.h"
-
-#include "libc64/qrand.h"
+#include "cutscene_flags.h"
+#include "effect.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
@@ -20,13 +21,12 @@
 #include "translation.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "cutscene_flags.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_obj_bean.h"
 
 #include "assets/objects/gameplay_keep/cuttable_shrub.h"
 #include "assets/objects/object_mamenoki/object_mamenoki.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_IGNORE_POINT_LIGHTS
 

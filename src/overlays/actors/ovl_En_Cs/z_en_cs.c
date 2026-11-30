@@ -1,21 +1,21 @@
-#include "z_en_cs.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_cs.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_cs/object_cs.h"
 #include "assets/objects/object_link_child/object_link_child.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

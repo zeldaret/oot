@@ -4,25 +4,24 @@
  * Description: Fake doors which attack player
  */
 
-#include "z_door_killer.h"
-
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "sfx.h"
+#include "z_door_killer.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/door_skel.h"
+#include "assets/objects/object_door_killer/object_door_killer.h"
+#include "assets/objects/object_haka_door/object_haka_door.h"
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 #include "assets/objects/object_mizu_objects/object_mizu_objects.h"
-#include "assets/objects/object_haka_door/object_haka_door.h"
-#include "assets/objects/object_door_killer/object_door_killer.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

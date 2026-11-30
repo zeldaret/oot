@@ -4,27 +4,27 @@
  * Description: Dodongo Head Statue in Dodongo's Cavern
  */
 
-#include "z_bg_dodoago.h"
-#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
-
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "rand.h"
 #include "rumble.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_dodoago.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_ddan_objects/object_ddan_objects.h"
+
+#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
 
 #pragma increment_block_number "ntsc-1.0:128 ntsc-1.1:128 ntsc-1.2:128 pal-1.0:128 pal-1.1:128"
 

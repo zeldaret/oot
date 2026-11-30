@@ -4,21 +4,22 @@
  * Description: Spirit Temple top room bombable wall
  */
 
-#include "z_bg_jya_bombiwa.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_bg_jya_bombiwa.h"
 
 #include "assets/objects/object_jya_obj/object_jya_obj.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

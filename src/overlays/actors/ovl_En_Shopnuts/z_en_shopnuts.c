@@ -4,19 +4,19 @@
  * Description: Deku Salesman - Attack Phase
  */
 
-#include "z_en_shopnuts.h"
-#include "src/overlays/actors/ovl_En_Dns/z_en_dns.h"
-#include "src/overlays/actors/ovl_En_Nutsball/z_en_nutsball.h"
-
 #include "gfx.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_en_shopnuts.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_shopnuts/object_shopnuts.h"
+
+#include "src/overlays/actors/ovl_En_Dns/z_en_dns.h"
+#include "src/overlays/actors/ovl_En_Nutsball/z_en_nutsball.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE)
 

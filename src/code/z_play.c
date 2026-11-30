@@ -1,5 +1,3 @@
-#include "play_state.h"
-
 #include "versions.h"
 #include "actor.h"
 #include "animation.h"
@@ -32,6 +30,7 @@
 #include "light.h"
 #include "line_numbers.h"
 #include "message.h"
+#include "play_state.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif

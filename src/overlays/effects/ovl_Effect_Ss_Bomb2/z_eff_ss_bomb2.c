@@ -4,17 +4,16 @@
  * Description: Bomb Blast
  */
 
-#include "z_eff_ss_bomb2.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_eff_ss_bomb2.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "skin_matrix.h"
 
 #include "assets/objects/gameplay_keep/eff_bomb_explosion.h"
 

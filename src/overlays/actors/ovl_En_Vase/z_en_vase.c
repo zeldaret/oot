@@ -4,9 +4,8 @@
  * Description: An unused, orange pot based on ALTTP. Lacks collision.
  */
 
-#include "z_en_vase.h"
-
 #include "play_state.h"
+#include "z_en_vase.h"
 
 #include "assets/objects/object_vase/object_vase.h"
 

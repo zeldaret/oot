@@ -4,18 +4,17 @@
  * Description: Metal grate door
  */
 
-#include "z_door_gerudo.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_door_gerudo.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_door_gerudo/object_door_gerudo.h"
 

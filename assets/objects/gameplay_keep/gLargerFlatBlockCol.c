@@ -1,6 +1,6 @@
-#include "gLargerFlatBlockCol.h"
 #include "array_count.h"
 #include "camera.h"
+#include "gLargerFlatBlockCol.h"
 
 BgCamInfo gLargerFlatBlockBgCamList[] = {
 #include "assets/objects/gameplay_keep/gLargerFlatBlockBgCamList.inc.c"

@@ -4,34 +4,34 @@
  * Description: Iron Knuckle
  */
 
-#include "z_en_ik.h"
-
-#include "attributes.h"
-#include "libc64/qrand.h"
+#include "versions.h"
 #include "array_count.h"
+#include "attributes.h"
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "rumble.h"
-#include "sfx.h"
+#include "save.h"
 #include "sequence.h"
+#include "sfx.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
+#include "z_en_ik.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-#include "skin_matrix.h"
 
-#include "assets/scenes/dungeons/jyasinboss/jyasinboss_scene.h"
 #include "assets/objects/object_ik/object_ik.h"
+#include "assets/scenes/dungeons/jyasinboss/jyasinboss_scene.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

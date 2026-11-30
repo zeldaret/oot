@@ -18,14 +18,15 @@
  * There are some additional provisions to ensure that audio DMA is particularly high-speed, the audio data is assumed
  * to be uncompressed and the request queue and address translation is skipped.
  */
-#include "libc64/sleep.h"
-#include "libc64/sprintf.h"
-#include "libu64/debug.h"
 #include "array_count.h"
 #include "attributes.h"
 #include "carthandle.h"
 #include "fault.h"
 #include "idle.h"
+
+#include "libc64/sleep.h"
+#include "libc64/sprintf.h"
+#include "libu64/debug.h"
 #if PLATFORM_IQUE
 #include "inflate.h"
 #endif

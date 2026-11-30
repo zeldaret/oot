@@ -4,16 +4,12 @@
  * Description: Phantom Ganon's Lighting Attack
  */
 
-#include "z_en_fhg_fire.h"
-#include "src/overlays/actors/ovl_Boss_Ganondrof/z_boss_ganondrof.h"
-#include "src/overlays/actors/ovl_En_fHG/z_en_fhg.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Fhg_Flash/z_eff_ss_fhg_flash.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "rumble.h"
@@ -22,13 +18,18 @@
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_en_fhg_fire.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/dust_textures.h"
 #include "assets/objects/object_fhg/object_fhg.h"
+
+#include "src/overlays/actors/ovl_Boss_Ganondrof/z_boss_ganondrof.h"
+#include "src/overlays/actors/ovl_En_fHG/z_en_fhg.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Fhg_Flash/z_eff_ss_fhg_flash.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

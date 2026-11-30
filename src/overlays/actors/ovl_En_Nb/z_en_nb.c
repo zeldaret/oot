@@ -1,13 +1,13 @@
-#include "z_en_nb.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
-#include "libc64/math64.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
@@ -16,13 +16,14 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_nb.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_nb/object_nb.h"
+
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

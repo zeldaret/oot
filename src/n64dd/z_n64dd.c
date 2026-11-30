@@ -1,21 +1,21 @@
 // Main interface for the 64DD from the rest of the game. Starts background
 // threads and provides functions to submit commands to them.
 
-#include "n64dd.h"
-
-#include "libc64/sleep.h"
+#include "versions.h"
 #include "array_count.h"
+#include "audio.h"
 #include "fault.h"
 #include "gfx.h"
 #include "irqmgr.h"
 #include "line_numbers.h"
+#include "n64dd.h"
 #include "stack.h"
 #include "stack_pad.h"
 #include "stackcheck.h"
 #include "sys_freeze.h"
-#include "versions.h"
-#include "audio.h"
 #include "thread.h"
+
+#include "libc64/sleep.h"
 
 #pragma increment_block_number "ntsc-1.0:64 ntsc-1.1:64 ntsc-1.2:64 pal-1.0:64 pal-1.1:64"
 

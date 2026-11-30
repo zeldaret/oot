@@ -4,19 +4,19 @@
  * Description:
  */
 
-#include "z_eff_ss_bubble.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sys_matrix.h"
+#include "z_eff_ss_bubble.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
-#include "assets/objects/gameplay_keep/gameplay_keep_0x55DB0.h"
 #include "assets/objects/gameplay_keep/eff_bubble.h"
+#include "assets/objects/gameplay_keep/gameplay_keep_0x55DB0.h"
+
+#include "libc64/qrand.h"
 
 #define rScale regs[0]
 

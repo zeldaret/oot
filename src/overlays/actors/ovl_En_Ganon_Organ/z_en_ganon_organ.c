@@ -4,15 +4,14 @@
  * Description: The organ that Ganondorf plays in the cutscene before the fight. Includes carpet and scenery as well.
  */
 
-#include "z_en_ganon_organ.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sys_matrix.h"
 #include "tex_len.h"
-#include "play_state.h"
+#include "z_en_ganon_organ.h"
 
 #include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
 

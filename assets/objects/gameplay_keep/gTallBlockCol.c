@@ -1,7 +1,7 @@
-#include "gTallBlockCol.h"
-#include "bgcheck.h"
 #include "array_count.h"
+#include "bgcheck.h"
 #include "camera.h"
+#include "gTallBlockCol.h"
 
 BgCamInfo gTallBlockBgCamList[] = {
 #include "assets/objects/gameplay_keep/gTallBlockBgCamList.inc.c"

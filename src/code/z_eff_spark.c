@@ -1,16 +1,17 @@
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
+#include "skin_matrix.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "effect.h"
-#include "play_state.h"
-#include "skin_matrix.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep_0x38FB0.h"
+
+#include "libc64/qrand.h"
 
 // original name: "spark"
 void EffectSpark_Init(void* thisx, void* initParamsx) {

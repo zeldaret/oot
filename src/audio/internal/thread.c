@@ -2,12 +2,13 @@
  * Original Filename: sub_sys.c
  */
 
+#include "versions.h"
 #include "array_count.h"
+#include "audio.h"
 #include "audiothread_cmd.h"
 #include "stack_pad.h"
+
 #include "ultra64.h"
-#include "versions.h"
-#include "audio.h"
 
 #define SAMPLES_TO_OVERPRODUCE 0x10
 #define EXTRA_BUFFERED_AI_SAMPLES_TARGET 0x80

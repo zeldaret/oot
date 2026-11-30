@@ -4,13 +4,12 @@
  * Description:
  */
 
-#include "z_en_lightbox.h"
-
+#include "play_state.h"
 #include "regs.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_en_lightbox.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_lightbox/object_lightbox.h"
 

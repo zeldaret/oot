@@ -4,15 +4,16 @@
  * Description: Owl
  */
 
-#include "z_en_owl.h"
-
-#include "libc64/qrand.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
@@ -22,15 +23,14 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_owl.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_owl/object_owl.h"
 #include "assets/scenes/overworld/spot06/spot06_scene.h"
 #include "assets/scenes/overworld/spot16/spot16_scene.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

@@ -4,14 +4,13 @@
  * Description: Burn mark on the floor
  */
 
-#include "z_eff_ss_dead_ds.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_eff_ss_dead_ds.h"
 
 #include "assets/objects/gameplay_keep/lens_flare.h"
 

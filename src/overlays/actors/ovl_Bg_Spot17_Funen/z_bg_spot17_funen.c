@@ -4,16 +4,15 @@
  * Description: Crater Smoke Cone
  */
 
-#include "z_bg_spot17_funen.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "play_state.h"
+#include "z_bg_spot17_funen.h"
 
 #include "assets/objects/object_spot17_obj/object_spot17_obj.h"
 

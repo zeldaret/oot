@@ -8,11 +8,11 @@
 #include "array_count.h"
 #include "attributes.h"
 #include "audiomgr.h"
+#include "dma.h"
 #include "printf.h"
 #include "regs.h"
 #include "speed_meter.h"
 #include "translation.h"
-#include "dma.h"
 
 void AudioMgr_NotifyTaskDone(AudioMgr* audioMgr) {
     AudioTask* task = audioMgr->rspTask;

@@ -4,27 +4,27 @@
  * Description: Dampe NPC from "Dampe's Heart-Pounding Gravedigging Tour"
  */
 
-#include "z_en_tk.h"
-
-#include "attributes.h"
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "attributes.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_tk.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/dust_textures.h"
 #include "assets/objects/object_tk/object_tk.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

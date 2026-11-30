@@ -1,19 +1,19 @@
-#include "z_en_bubble.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
+#include "z_en_bubble.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_bubble/object_bubble.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_ATTENTION_ENABLED
 

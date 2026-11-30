@@ -4,18 +4,17 @@
  * Description: Flying floor tile
  */
 
-#include "z_en_yukabyun.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_yukabyun.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_yukabyun/object_yukabyun.h"
 

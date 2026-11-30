@@ -1,5 +1,5 @@
-#include "hover_boots_circle.h"
 #include "gfx.h"
+#include "hover_boots_circle.h"
 
 u64 gEffUnknown13Tex[TEX_LEN(u64, gEffUnknown13Tex_WIDTH, gEffUnknown13Tex_HEIGHT, 8)] = {
 #include "assets/objects/gameplay_keep/gEffUnknown13Tex.i8.inc.c"

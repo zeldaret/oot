@@ -4,24 +4,24 @@
  * Description: Projectile fired by deku scrubs
  */
 
-#include "z_en_nutsball.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "effect.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_nutsball.h"
 
 #include "assets/objects/object_dekunuts/object_dekunuts.h"
+#include "assets/objects/object_dnk/object_dnk.h"
+#include "assets/objects/object_dns/object_dns.h"
 #include "assets/objects/object_hintnuts/object_hintnuts.h"
 #include "assets/objects/object_shopnuts/object_shopnuts.h"
-#include "assets/objects/object_dns/object_dns.h"
-#include "assets/objects/object_dnk/object_dnk.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

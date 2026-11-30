@@ -4,22 +4,22 @@
  * Description: Bronze Boulder
  */
 
-#include "z_obj_hamishi.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_obj_hamishi.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

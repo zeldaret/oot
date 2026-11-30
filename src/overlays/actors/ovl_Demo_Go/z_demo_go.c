@@ -4,20 +4,19 @@
  * Description: Gorons (Cutscene)
  */
 
-#include "z_demo_go.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "segmented_address.h"
 #include "sfx.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_demo_go.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "skin_matrix.h"
 
 #include "assets/objects/object_oF1d_map/object_oF1d_map.h"
 

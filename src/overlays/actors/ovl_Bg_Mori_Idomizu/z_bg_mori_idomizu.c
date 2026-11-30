@@ -4,18 +4,17 @@
  * Description: Square of water in Forest Temple well
  */
 
-#include "z_bg_mori_idomizu.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mori_idomizu.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_mori_objects/object_mori_objects.h"
 

@@ -4,16 +4,15 @@
  * Description: Shortcut Elevator used in the vanilla version of the Spirit Temple
  */
 
-#include "z_bg_jya_1flift.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_jya_1flift.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_jya_obj/object_jya_obj.h"
 

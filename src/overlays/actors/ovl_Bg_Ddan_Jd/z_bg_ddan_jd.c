@@ -4,15 +4,14 @@
  * Description: Rising stone platform (Dodongo's Cavern)
  */
 
-#include "z_bg_ddan_jd.h"
-
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_ddan_jd.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ddan_objects/object_ddan_objects.h"
 

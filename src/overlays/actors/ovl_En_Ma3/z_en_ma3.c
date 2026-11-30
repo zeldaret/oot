@@ -4,21 +4,20 @@
  * Description: Adult Malon (Ranch)
  */
 
-#include "z_en_ma3.h"
-
+#include "versions.h"
 #include "attributes.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_ma3.h"
 #include "z_lib.h"
-#include "versions.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_ma2/object_ma2.h"
 

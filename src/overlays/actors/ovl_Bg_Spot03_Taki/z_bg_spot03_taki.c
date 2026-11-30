@@ -4,17 +4,16 @@
  * Description: Zora's River Waterfall
  */
 
-#include "z_bg_spot03_taki.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "audio.h"
-#include "play_state.h"
+#include "z_bg_spot03_taki.h"
 
 #include "assets/objects/object_spot03_object/object_spot03_object.h"
 

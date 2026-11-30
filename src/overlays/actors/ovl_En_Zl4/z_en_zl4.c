@@ -4,24 +4,23 @@
  * Description: Child Princess Zelda
  */
 
-#include "z_en_zl4.h"
-
 #include "attributes.h"
+#include "audio.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "letterbox.h"
+#include "play_state.h"
+#include "player.h"
 #include "rumble.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_zl4.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_zl4/object_zl4.h"
 #include "assets/scenes/indoors/nakaniwa/nakaniwa_scene.h"

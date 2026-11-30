@@ -1,8 +1,8 @@
-#include "libc64/os_malloc.h"
-
 #include "alignment.h"
 #include "fault.h"
 #include "translation.h"
+
+#include "libc64/os_malloc.h"
 
 #define NODE_MAGIC 0x7373
 

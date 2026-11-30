@@ -1,6 +1,6 @@
-#include "object_timeblock.h"
 #include "array_count.h"
 #include "camera.h"
+#include "object_timeblock.h"
 #include "z_math.h"
 
 BgCamInfo gSongOfTimeBlockBgCamList[] = {

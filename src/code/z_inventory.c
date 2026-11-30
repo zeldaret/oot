@@ -1,14 +1,15 @@
-#include "ultra64.h"
-#include "printf.h"
-#include "stack_pad.h"
-#include "translation.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "translation.h"
 
-#include "assets/textures/icon_item_static/icon_item_static.h"
 #include "assets/textures/icon_item_24_static/icon_item_24_static.h"
+#include "assets/textures/icon_item_static/icon_item_static.h"
 #include "assets/textures/parameter_static/parameter_static.h"
+
+#include "ultra64.h"
 
 // Bit Flag array in which gBitFlags[n] is literally (1 << n)
 u32 gBitFlags[] = {

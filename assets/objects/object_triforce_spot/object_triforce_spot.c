@@ -1,5 +1,5 @@
-#include "object_triforce_spot.h"
 #include "gfx.h"
+#include "object_triforce_spot.h"
 
 Vtx gTriforceVtx[] = {
 #include "assets/objects/object_triforce_spot/gTriforceVtx.inc.c"

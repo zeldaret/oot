@@ -4,16 +4,15 @@
  * Description: Flames and sound used when an enemy dies
  */
 
-#include "z_eff_ss_dead_db.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sfx.h"
-#include "effect.h"
-#include "play_state.h"
 #include "skin_matrix.h"
 #include "stack_pad.h"
+#include "z_eff_ss_dead_db.h"
 
 #include "assets/objects/gameplay_keep/eff_enemy_death_flame.h"
 

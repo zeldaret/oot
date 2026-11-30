@@ -1,7 +1,8 @@
-#include "ultra64.h"
-#include "tex_len.h"
 #include "versions.h"
 #include "actor.h"
+#include "tex_len.h"
+
+#include "ultra64.h"
 
 #if OOT_NTSC
 u64 gDekuTreeTitleCardJPNTex[TEX_LEN(u64, PLACE_NAME_TEX_WIDTH, PLACE_NAME_TEX_HEIGHT, 8)] = {

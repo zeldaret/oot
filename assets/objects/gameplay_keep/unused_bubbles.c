@@ -1,5 +1,5 @@
-#include "unused_bubbles.h"
 #include "gfx.h"
+#include "unused_bubbles.h"
 
 u64 gEffUnusedBubbles1Tex[TEX_LEN(u64, gEffUnusedBubbles1Tex_WIDTH, gEffUnusedBubbles1Tex_HEIGHT, 8)] = {
 #include "assets/objects/gameplay_keep/gEffUnusedBubbles1Tex.ia8.inc.c"

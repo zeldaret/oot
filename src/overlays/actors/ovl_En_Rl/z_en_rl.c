@@ -4,20 +4,19 @@
  * Description: Rauru
  */
 
-#include "z_en_rl.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_rl.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_rl/object_rl.h"
 

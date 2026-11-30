@@ -1,21 +1,21 @@
-#include "z_bg_jya_cobra.h"
-#include "src/overlays/actors/ovl_Bg_Jya_Bigmirror/z_bg_jya_bigmirror.h"
-#include "src/overlays/actors/ovl_Mir_Ray/z_mir_ray.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_bg_jya_cobra.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_jya_obj/object_jya_obj.h"
+
+#include "src/overlays/actors/ovl_Bg_Jya_Bigmirror/z_bg_jya_bigmirror.h"
+#include "src/overlays/actors/ovl_Mir_Ray/z_mir_ray.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

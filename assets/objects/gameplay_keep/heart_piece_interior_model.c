@@ -1,7 +1,7 @@
-#include "heart_piece_interior_model.h"
-#include "gameplay_keep_0x3AC30.h"
 #include "gameplay_keep_0x32090.h"
+#include "gameplay_keep_0x3AC30.h"
 #include "gfx.h"
+#include "heart_piece_interior_model.h"
 
 Vtx gHeartPieceInteriorVtx[] = {
 #include "assets/objects/gameplay_keep/gHeartPieceInteriorVtx.inc.c"

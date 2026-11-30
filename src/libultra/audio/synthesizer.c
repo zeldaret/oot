@@ -1,7 +1,7 @@
-#include "libaudio.h"
-#include "synthInternals.h"
-#include "stddef.h"
 #include "attributes.h"
+#include "libaudio.h"
+#include "stddef.h"
+#include "synthInternals.h"
 
 #ifndef MIN
 #define MIN(a, b) (((a) < (b)) ? (a) : (b))

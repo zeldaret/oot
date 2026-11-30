@@ -1,17 +1,18 @@
-#include "libc64/math64.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "printf.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "skin_matrix.h"
 
 #include "assets/objects/gameplay_keep/unk_eff_blure_tex.h"
+
+#include "libc64/math64.h"
 
 void EffectBlure_AddVertex(EffectBlure* this, Vec3f* p1, Vec3f* p2) {
     EffectBlureElement* elem;

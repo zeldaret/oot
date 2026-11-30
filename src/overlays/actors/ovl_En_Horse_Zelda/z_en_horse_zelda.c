@@ -4,21 +4,21 @@
  * Description: Zelda's Horse
  */
 
-#include "z_en_horse_zelda.h"
-
-#include "libc64/math64.h"
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
+#include "z_en_horse_zelda.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_horse_zelda/object_horse_zelda.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

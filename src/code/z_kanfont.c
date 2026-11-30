@@ -3,13 +3,13 @@
 #if OOT_NTSC
 #include "kanji_tex.h"
 #endif
+#include "dma.h"
+#include "font.h"
+#include "message.h"
 #include "message_data_static.h"
 #include "printf.h"
 #include "segment_symbols.h"
 #include "translation.h"
-#include "dma.h"
-#include "font.h"
-#include "message.h"
 
 /**
  * Loads a texture from kanji for the requested `character` into the character texture buffer

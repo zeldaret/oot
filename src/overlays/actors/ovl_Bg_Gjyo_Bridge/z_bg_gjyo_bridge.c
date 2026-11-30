@@ -4,17 +4,16 @@
  * Description: Rainbow Bridge outside Ganon's Castle
  */
 
-#include "z_bg_gjyo_bridge.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "segmented_address.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_gjyo_bridge.h"
 
 #include "assets/objects/object_gjyo_objects/object_gjyo_objects.h"
 #include "assets/scenes/overworld/ganon_tou/ganon_tou_scene.h"

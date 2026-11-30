@@ -4,22 +4,22 @@
  * Description: Flame circle
  */
 
-#include "z_bg_hidan_curtain.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_hidan_curtain.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep_0x173D0.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

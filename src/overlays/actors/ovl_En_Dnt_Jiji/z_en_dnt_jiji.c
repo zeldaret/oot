@@ -4,17 +4,16 @@
  * Description: Forest Stage scrub leader
  */
 
-#include "z_en_dnt_jiji.h"
-#include "src/overlays/actors/ovl_En_Dnt_Demo/z_en_dnt_demo.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
-
-#include "libc64/math64.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
@@ -23,13 +22,15 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_dnt_jiji.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_dns/object_dns.h"
+
+#include "src/overlays/actors/ovl_En_Dnt_Demo/z_en_dnt_demo.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

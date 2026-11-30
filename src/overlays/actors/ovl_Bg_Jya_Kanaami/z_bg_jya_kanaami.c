@@ -4,17 +4,16 @@
  * Description: Climbable grating/bridge (Spirit Temple)
  */
 
-#include "z_bg_jya_kanaami.h"
-
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "quake.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_jya_kanaami.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_jya_obj/object_jya_obj.h"
 

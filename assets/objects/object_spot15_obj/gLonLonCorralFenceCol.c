@@ -1,6 +1,6 @@
-#include "object_spot15_obj.h"
 #include "array_count.h"
 #include "camera.h"
+#include "object_spot15_obj.h"
 #include "z_math.h"
 
 BgCamInfo gLonLonCorralFenceBgCamList[] = {

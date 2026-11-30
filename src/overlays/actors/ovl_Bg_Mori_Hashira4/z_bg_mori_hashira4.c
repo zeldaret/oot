@@ -4,19 +4,18 @@
  * Description: Forest Temple gates and rotating pillars
  */
 
-#include "z_bg_mori_hashira4.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mori_hashira4.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_mori_objects/object_mori_objects.h"
 

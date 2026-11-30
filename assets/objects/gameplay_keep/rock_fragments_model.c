@@ -1,6 +1,6 @@
+#include "gfx.h"
 #include "rock_fragments_model.h"
 #include "rock_fragments_tex.h"
-#include "gfx.h"
 
 Vtx gUnusedRockFragmentVtx[] = {
 #include "assets/objects/gameplay_keep/gUnusedRockFragmentVtx.inc.c"

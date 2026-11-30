@@ -4,13 +4,12 @@
  * Description: Dancing Couple
  */
 
-#include "z_en_tg.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "face_reaction.h"
-#include "play_state.h"
+#include "z_en_tg.h"
 
 #include "assets/objects/object_mu/object_mu.h"
 

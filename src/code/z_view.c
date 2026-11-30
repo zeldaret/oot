@@ -1,5 +1,3 @@
-#include "view.h"
-
 #include "avoid_ub.h"
 #include "gfx.h"
 #include "letterbox.h"
@@ -10,6 +8,7 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "view.h"
 #include "z_math.h"
 
 #include "libc64/malloc.h"

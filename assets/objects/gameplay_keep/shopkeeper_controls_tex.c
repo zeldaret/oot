@@ -1,5 +1,5 @@
-#include "shopkeeper_controls_tex.h"
 #include "region.h"
+#include "shopkeeper_controls_tex.h"
 
 u64 gSelectionCursorTex[TEX_LEN(u64, gSelectionCursorTex_WIDTH, gSelectionCursorTex_HEIGHT, 4)] = {
 #include "assets/objects/gameplay_keep/gSelectionCursorTex.ia4.inc.c"

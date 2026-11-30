@@ -1,6 +1,7 @@
-#include "ultra64.h"
 #include "face_reaction.h"
 #include "player.h"
+
+#include "ultra64.h"
 
 u16 sMaskReactionSetTextIds[MASK_REACTION_SET_MAX][PLAYER_MASK_MAX] = {
     // MASK_REACTION_SET_CARPENTER_BOSS

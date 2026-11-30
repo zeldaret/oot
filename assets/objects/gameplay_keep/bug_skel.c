@@ -1,5 +1,5 @@
-#include "bug_skel.h"
 #include "array_count.h"
+#include "bug_skel.h"
 #include "gfx.h"
 
 Gfx gBugLimb_1DL[20] = {

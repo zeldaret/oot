@@ -4,10 +4,9 @@
  * Description: Spiral Beams (Great Fairy Fountains)
  */
 
-#include "z_en_dy_extra.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sfx.h"
@@ -15,8 +14,8 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_dy_extra.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_dy_obj/object_dy_obj.h"
 

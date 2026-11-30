@@ -1,17 +1,16 @@
-#include "z_en_crow.h"
-
 #include "array_count.h"
+#include "effect.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_crow.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_crow/object_crow.h"
 

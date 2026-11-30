@@ -1,13 +1,13 @@
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "lifemeter.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_lib.h"
 
 #include "assets/textures/parameter_static/parameter_static.h"
 

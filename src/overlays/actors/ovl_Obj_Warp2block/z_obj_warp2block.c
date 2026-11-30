@@ -4,12 +4,13 @@
  * Description: Navi Infospot (Green, Time Block)
  */
 
-#include "z_obj_warp2block.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "ocarina.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
@@ -18,9 +19,7 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_obj_warp2block.h"
 
 #include "assets/objects/object_timeblock/object_timeblock.h"
 

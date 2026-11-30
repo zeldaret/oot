@@ -32,16 +32,17 @@
  *
  * @see sched.c
  */
-#include "libu64/debug.h"
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
 #include "irqmgr.h"
 #include "printf.h"
 #include "stackcheck.h"
 #include "terminal.h"
-#include "translation.h"
-#include "versions.h"
 #include "thread.h"
+#include "translation.h"
+
+#include "libu64/debug.h"
 
 vu32 gIrqMgrResetStatus = IRQ_RESET_STATUS_IDLE;
 volatile OSTime sIrqMgrResetTime = 0;

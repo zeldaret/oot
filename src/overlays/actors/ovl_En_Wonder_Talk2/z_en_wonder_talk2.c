@@ -4,17 +4,16 @@
  * Description: Dialog spot
  */
 
-#include "z_en_wonder_talk2.h"
-
+#include "debug_display.h"
+#include "item.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "debug_display.h"
-#include "item.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_en_wonder_talk2.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_LOCK_ON_DISABLED)
 

@@ -1,5 +1,6 @@
-#include "ultra64.h"
 #include "attributes.h"
+
+#include "ultra64.h"
 
 #define MOTOR_ID 0x80
 

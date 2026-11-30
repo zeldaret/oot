@@ -1,5 +1,5 @@
-#include "object_timeblock.h"
 #include "gfx.h"
+#include "object_timeblock.h"
 #include "tex_len.h"
 
 #define gSongOfTimeBlockTex_WIDTH 64

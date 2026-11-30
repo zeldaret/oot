@@ -1,11 +1,12 @@
-#include "printf.h"
-#include "terminal.h"
-#include "translation.h"
-#include "ultra64.h"
 #include "actor.h"
 #include "bgcheck.h"
 #include "player.h"
+#include "printf.h"
 #include "skin_matrix.h"
+#include "terminal.h"
+#include "translation.h"
+
+#include "ultra64.h"
 
 /**
  * Update the `carriedActor`'s position based on the dynapoly actor identified by `bgId`.

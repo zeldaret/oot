@@ -1,6 +1,6 @@
-#include "small_cube_model.h"
 #include "gameplay_keep_0x42530.h"
 #include "gfx.h"
+#include "small_cube_model.h"
 
 Vtx gSmallCubeVtx[] = {
 #include "assets/objects/gameplay_keep/gSmallCubeVtx.inc.c"

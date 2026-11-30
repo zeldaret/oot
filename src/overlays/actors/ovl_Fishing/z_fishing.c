@@ -4,37 +4,39 @@
  * Description: Fishing Pond Elements (Owner, Fish, Props, Effects...)
  */
 
-#include "z_fishing.h"
-
-#include "src/overlays/actors/ovl_En_Kanban/z_en_kanban.h"
-#include "assets/objects/object_fish/object_fish.h"
-#include "libc64/math64.h"
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "letterbox.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
 #include "rumble.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "terminal.h"
-#include "versions.h"
+#include "z_fishing.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-#include "skin_matrix.h"
+
+#include "assets/objects/object_fish/object_fish.h"
+
+#include "src/overlays/actors/ovl_En_Kanban/z_en_kanban.h"
+
+#include "libc64/math64.h"
 #if PLATFORM_N64
 #include "cic6105.h"
 #endif

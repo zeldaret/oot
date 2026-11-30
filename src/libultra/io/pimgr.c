@@ -1,5 +1,6 @@
-#include "ultra64.h"
 #include "stack.h"
+
+#include "ultra64.h"
 #include "ultra64/internal.h"
 
 OSDevMgr __osPiDevMgr = { 0 };

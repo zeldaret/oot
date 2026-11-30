@@ -4,20 +4,19 @@
  * Description: Koume and Kotake
  */
 
-#include "z_en_tr.h"
-
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
+#include "z_en_tr.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_tr/object_tr.h"
 

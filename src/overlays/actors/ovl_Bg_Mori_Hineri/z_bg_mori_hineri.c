@@ -4,19 +4,18 @@
  * Description: Twisting hallway in Forest Temple
  */
 
-#include "z_bg_mori_hineri.h"
-
+#include "versions.h"
+#include "curve.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "versions.h"
-#include "z_lib.h"
-#include "curve.h"
 #include "play_state.h"
 #include "player.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_bg_mori_hineri.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep_0x49F20.h"
 #include "assets/objects/object_box/object_box.h"

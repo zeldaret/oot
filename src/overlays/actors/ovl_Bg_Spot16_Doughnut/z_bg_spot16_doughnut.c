@@ -4,18 +4,17 @@
  * Description: Death Mountain cloud circle
  */
 
-#include "z_bg_spot16_doughnut.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_bg_spot16_doughnut.h"
 
 #include "assets/objects/object_efc_doughnut/object_efc_doughnut.h"
 

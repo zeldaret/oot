@@ -1,17 +1,16 @@
-#include "z_en_fz.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_fz.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_fz/object_fz.h"
 

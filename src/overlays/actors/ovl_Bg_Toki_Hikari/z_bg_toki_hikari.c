@@ -4,15 +4,14 @@
  * Description: Temple of Time Windows
  */
 
-#include "z_bg_toki_hikari.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "play_state.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_toki_hikari.h"
 
 #include "assets/objects/object_toki_objects/object_toki_objects.h"
 

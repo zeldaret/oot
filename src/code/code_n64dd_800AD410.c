@@ -1,7 +1,8 @@
-#include "ultra64.h"
 #include "dma.h"
-#include "segment_symbols.h"
 #include "n64dd.h"
+#include "segment_symbols.h"
+
+#include "ultra64.h"
 
 u8 D_80121210;
 u8 D_80121211;

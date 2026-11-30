@@ -14,13 +14,14 @@
  *   - All three sets share a common pool of control flow instructions (>= 0xF2).
  *     Otherwise, each set of instructions has its own command interpreter
  */
-#include "audio/aseq.h"
 #include "array_count.h"
 #include "assert.h"
 #include "attributes.h"
-#include "stack_pad.h"
-#include "ultra64.h"
 #include "audio.h"
+#include "audio/aseq.h"
+#include "stack_pad.h"
+
+#include "ultra64.h"
 
 static_assert(MML_VERSION == MML_VERSION_OOT, "This file implements the OoT version of the MML");
 

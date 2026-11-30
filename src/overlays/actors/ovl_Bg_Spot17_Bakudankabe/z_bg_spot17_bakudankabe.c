@@ -4,22 +4,23 @@
  * Description: Death Mountain Crater Bombable Wall
  */
 
-#include "z_bg_spot17_bakudankabe.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_spot17_bakudankabe.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
-#include "assets/objects/object_spot17_obj/object_spot17_obj.h"
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
+#include "assets/objects/object_spot17_obj/object_spot17_obj.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

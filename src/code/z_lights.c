@@ -1,12 +1,12 @@
-#include "avoid_ub.h"
 #include "attributes.h"
+#include "avoid_ub.h"
 #include "buffers.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "light.h"
 #include "play_state.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
 
 #include "assets/objects/gameplay_keep/fairy_skel.h"
 

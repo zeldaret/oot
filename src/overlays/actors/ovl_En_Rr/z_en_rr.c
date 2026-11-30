@@ -4,27 +4,26 @@
  * Description: Like Like
  */
 
-#include "z_en_rr.h"
-
+#include "versions.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "rumble.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
 #include "z_en_item00.h"
+#include "z_en_rr.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_rr/object_rr.h"
 

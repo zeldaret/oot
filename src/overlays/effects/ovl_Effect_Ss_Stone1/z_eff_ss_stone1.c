@@ -4,17 +4,16 @@
  * Description: Impact effect for deku nuts and seeds
  */
 
-#include "z_eff_ss_stone1.h"
-
 #include "color.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "regs.h"
 #include "segmented_address.h"
-#include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
 #include "skin_matrix.h"
+#include "sys_matrix.h"
+#include "z_eff_ss_stone1.h"
 
 #include "assets/objects/gameplay_keep/unknown_eff_stone.h"
 

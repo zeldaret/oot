@@ -1,5 +1,5 @@
-#include "object_vase.h"
 #include "gfx.h"
+#include "object_vase.h"
 
 Gfx gUnusedVaseDL[52] = {
 #include "assets/objects/object_vase/gUnusedVaseDL.inc.c"

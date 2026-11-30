@@ -1,9 +1,9 @@
-#include "object_link_boy.h"
-#include "assets/objects/gameplay_keep/gameplay_keep.h"
-
 #include "array_count.h"
 #include "gfx.h"
+#include "object_link_boy.h"
 #include "player.h"
+
+#include "assets/objects/gameplay_keep/gameplay_keep.h"
 
 // Eyes textures
 

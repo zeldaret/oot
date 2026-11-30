@@ -4,20 +4,20 @@
  * Description: Bombable Shadow Temple themed objects
  */
 
-#include "z_bg_haka_zou.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_haka_zou.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
-#include "assets/objects/object_hakach_objects/object_hakach_objects.h"
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
+#include "assets/objects/object_hakach_objects/object_hakach_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

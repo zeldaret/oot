@@ -4,27 +4,27 @@
  * Description: Arrow, Deku Seed, and Deku Nut Projectile
  */
 
-#include "z_en_arrow.h"
-
-#include "libc64/qrand.h"
-#include "libu64/debug.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "regs.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
+#include "z_en_arrow.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_keep/arrow_skel.h"
+#include "assets/objects/gameplay_keep/eff_sparkles.h"
 #include "assets/objects/gameplay_keep/gArrow1_Anim.h"
 #include "assets/objects/gameplay_keep/gArrow2_Anim.h"
-#include "assets/objects/gameplay_keep/eff_sparkles.h"
+
+#include "libc64/qrand.h"
+#include "libu64/debug.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

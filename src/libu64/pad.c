@@ -1,5 +1,5 @@
-#include "ultra64.h"
 #include "libu64/pad.h"
+#include "ultra64.h"
 
 void PadUtils_Init(Input* input) {
     bzero(input, sizeof(Input));

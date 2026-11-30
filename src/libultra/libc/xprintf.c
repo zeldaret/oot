@@ -3,6 +3,7 @@
 #include "stdint.h"
 #include "stdlib.h"
 #include "string.h"
+
 #include "ultra64/xstdio.h"
 
 #define isdigit(x) (((x) >= '0' && (x) <= '9'))

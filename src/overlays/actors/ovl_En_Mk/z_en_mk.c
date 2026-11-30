@@ -4,18 +4,17 @@
  * Description: Lakeside Professor
  */
 
-#include "z_en_mk.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "face_reaction.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_mk.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_mk/object_mk.h"
 

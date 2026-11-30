@@ -4,22 +4,21 @@
  * Description: Pierre the Scarecrow Spawn
  */
 
-#include "z_en_kakasi2.h"
-
+#include "debug_display.h"
 #include "gfx_setupdl.h"
+#include "ocarina.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_kakasi2.h"
 #include "z_lib.h"
-#include "debug_display.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_ka/object_ka.h"
 

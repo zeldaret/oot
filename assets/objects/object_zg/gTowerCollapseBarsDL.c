@@ -1,5 +1,5 @@
-#include "object_zg.h"
 #include "gfx.h"
+#include "object_zg.h"
 #include "tex_len.h"
 
 #define gTowerCollapseBarMetalTex_WIDTH 32

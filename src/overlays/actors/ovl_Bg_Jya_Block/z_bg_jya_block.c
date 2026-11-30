@@ -4,17 +4,16 @@
  * Description: Silver Block (Child Link)
  */
 
-#include "z_bg_jya_block.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "segmented_address.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_jya_block.h"
 
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
 

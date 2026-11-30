@@ -1,21 +1,21 @@
-#include "z_en_bili.h"
-
-#include "libc64/qrand.h"
+#include "versions.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "sys_matrix.h"
-#include "versions.h"
+#include "z_en_bili.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_bl/object_bl.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_IGNORE_QUAKE | ACTOR_FLAG_CAN_ATTACH_TO_ARROW)

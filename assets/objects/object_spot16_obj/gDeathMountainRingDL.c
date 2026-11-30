@@ -1,5 +1,5 @@
-#include "object_spot16_obj.h"
 #include "gfx.h"
+#include "object_spot16_obj.h"
 #include "tex_len.h"
 
 #define gDeathMountainRingTex_WIDTH 32

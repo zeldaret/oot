@@ -1,21 +1,21 @@
-#include "z_en_sa.h"
-#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
-
 #include "attributes.h"
+#include "face_reaction.h"
 #include "gfx.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_sa.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_sa/object_sa.h"
 #include "assets/scenes/overworld/spot04/spot04_scene.h"
 #include "assets/scenes/overworld/spot05/spot05_scene.h"
+
+#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
 
 #define FLAGS                                                                                  \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

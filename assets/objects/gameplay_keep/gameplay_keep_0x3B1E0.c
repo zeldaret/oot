@@ -1,8 +1,8 @@
 #include "gameplay_keep_0x3B1E0.h"
+#include "gfx.h"
+#include "hilite_textures.h"
 #include "rupee.h"
 #include "rupee_light_red_tex.h"
-#include "hilite_textures.h"
-#include "gfx.h"
 
 Vtx gHeartPieceExteriorVtx[] = {
 #include "assets/objects/gameplay_keep/gHeartPieceExteriorVtx.inc.c"

@@ -24,19 +24,18 @@
  * velocity of the fan
  */
 
-#include "z_bg_haka_trap.h"
-
 #include "array_count.h"
-#include "ichain.h"
-#include "rand.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "effect.h"
+#include "ichain.h"
 #include "play_state.h"
 #include "player.h"
+#include "rand.h"
+#include "sfx.h"
 #include "skin_matrix.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_haka_trap.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
 

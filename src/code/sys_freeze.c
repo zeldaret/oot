@@ -1,8 +1,9 @@
-#include "libc64/sleep.h"
 #include "attributes.h"
 #include "printf.h"
 #include "sys_freeze.h"
 #include "terminal.h"
+
+#include "libc64/sleep.h"
 
 /**
  * Halts the calling thread forever (this neither destroys it nor affects other threads).

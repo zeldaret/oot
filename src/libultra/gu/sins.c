@@ -1,6 +1,6 @@
-#include "ultra64.h"
-
 #include "sintable.inc.c"
+
+#include "ultra64.h"
 
 /**
  * @param angle binang

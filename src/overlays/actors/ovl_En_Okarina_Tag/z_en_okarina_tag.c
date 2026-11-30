@@ -4,23 +4,22 @@
  * Description: Music Staff (Ocarina) spot
  */
 
-#include "z_en_okarina_tag.h"
-
-#include "attributes.h"
-#include "printf.h"
-#include "regs.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "terminal.h"
-#include "translation.h"
 #include "versions.h"
-#include "z_lib.h"
+#include "attributes.h"
 #include "audio.h"
 #include "debug_display.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "terminal.h"
+#include "translation.h"
+#include "z_en_okarina_tag.h"
+#include "z_lib.h"
 
 #include "assets/scenes/misc/hakaana_ouke/hakaana_ouke_scene.h"
 #include "assets/scenes/overworld/spot02/spot02_scene.h"

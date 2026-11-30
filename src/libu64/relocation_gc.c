@@ -6,9 +6,10 @@
  *
  * @see Overlay_Relocate
  */
-#include "libu64/overlay.h"
 #include "attributes.h"
 #include "printf.h"
+
+#include "libu64/overlay.h"
 #include "ultra64.h"
 
 // Extract MIPS register rs from an instruction word

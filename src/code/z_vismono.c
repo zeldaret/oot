@@ -11,12 +11,11 @@
  * See the rest of the file for specifics.
  */
 
-#include "vis.h"
-
 #include "attributes.h"
 #include "color.h"
 #include "gfx.h"
 #include "gfxalloc.h"
+#include "vis.h"
 
 #include "libc64/malloc.h"
 #include "libu64/debug.h"

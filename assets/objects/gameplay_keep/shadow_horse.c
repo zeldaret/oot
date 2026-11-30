@@ -1,5 +1,5 @@
-#include "shadow_horse.h"
 #include "gfx.h"
+#include "shadow_horse.h"
 
 Vtx gHorseShadowVtx[] = {
 #include "assets/objects/gameplay_keep/gHorseShadowVtx.inc.c"

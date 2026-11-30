@@ -4,22 +4,21 @@
  * Description: Lord Jabu-Jabu Objects
  */
 
-#include "z_bg_bdan_objects.h"
-
+#include "audio.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "quake.h"
 #include "rumble.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_bdan_objects.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_bdan_objects/object_bdan_objects.h"
 

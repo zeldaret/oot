@@ -4,24 +4,23 @@
  * Description: Warp Pad
  */
 
-#include "z_bg_mjin.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sys_matrix.h"
-#include "play_state.h"
+#include "z_bg_mjin.h"
 
 #include "assets/objects/object_mjin/object_mjin.h"
-#include "assets/objects/object_mjin_wind/object_mjin_wind.h"
-#include "assets/objects/object_mjin_soul/object_mjin_soul.h"
 #include "assets/objects/object_mjin_dark/object_mjin_dark.h"
-#include "assets/objects/object_mjin_ice/object_mjin_ice.h"
 #include "assets/objects/object_mjin_flame/object_mjin_flame.h"
 #include "assets/objects/object_mjin_flash/object_mjin_flash.h"
+#include "assets/objects/object_mjin_ice/object_mjin_ice.h"
 #include "assets/objects/object_mjin_oka/object_mjin_oka.h"
+#include "assets/objects/object_mjin_soul/object_mjin_soul.h"
+#include "assets/objects/object_mjin_wind/object_mjin_wind.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

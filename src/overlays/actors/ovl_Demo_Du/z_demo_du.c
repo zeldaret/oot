@@ -1,25 +1,26 @@
-#include "z_demo_du.h"
-#include "src/overlays/actors/ovl_Demo_Effect/z_demo_effect.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_demo_du.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_du/object_du.h"
+
+#include "src/overlays/actors/ovl_Demo_Effect/z_demo_effect.h"
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -1,8 +1,7 @@
-#include "sfx_source.h"
-
 #include "array_count.h"
 #include "play_state.h"
 #include "sfx.h"
+#include "sfx_source.h"
 #include "skin_matrix.h"
 #include "z_math.h"
 

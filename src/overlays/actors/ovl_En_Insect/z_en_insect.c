@@ -4,29 +4,30 @@
  * Description: Bugs
  */
 
-#include "z_en_insect.h"
-#include "src/overlays/actors/ovl_Obj_Makekinsuta/z_obj_makekinsuta.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_insect.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/bug_skel.h"
 #include "assets/objects/gameplay_keep/gBugCrawlAnim.h"
+
+#include "src/overlays/actors/ovl_Obj_Makekinsuta/z_obj_makekinsuta.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

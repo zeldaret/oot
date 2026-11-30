@@ -4,22 +4,22 @@
  * Description: Red Ice
  */
 
-#include "z_bg_ice_shelter.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_ice_shelter.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ice_objects/object_ice_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

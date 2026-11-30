@@ -4,26 +4,27 @@
  * Description: Dampé's Ghost
  */
 
-#include "z_en_po_relay.h"
-#include "src/overlays/actors/ovl_En_Honotrap/z_en_honotrap.h"
-
-#include "libc64/qrand.h"
+#include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_po_relay.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-#include "array_count.h"
+
+#include "src/overlays/actors/ovl_En_Honotrap/z_en_honotrap.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                  \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

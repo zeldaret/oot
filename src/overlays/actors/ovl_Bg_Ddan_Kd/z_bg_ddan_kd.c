@@ -4,20 +4,20 @@
  * Description: Falling stairs in Dodongo's Cavern
  */
 
-#include "z_bg_ddan_kd.h"
-
-#include "libc64/qrand.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
 #include "rumble.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_ddan_kd.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ddan_objects/object_ddan_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

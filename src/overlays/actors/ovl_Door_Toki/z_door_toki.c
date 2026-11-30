@@ -4,12 +4,11 @@
  * Description: Door of Time Collision
  */
 
-#include "z_door_toki.h"
-
 #include "ichain.h"
 #include "play_state.h"
 #include "save.h"
 #include "stack_pad.h"
+#include "z_door_toki.h"
 
 #include "assets/objects/object_toki_objects/object_toki_objects.h"
 

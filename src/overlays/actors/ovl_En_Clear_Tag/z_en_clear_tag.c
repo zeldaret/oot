@@ -1,18 +1,18 @@
-#include "z_en_clear_tag.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_clear_tag.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

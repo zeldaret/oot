@@ -4,15 +4,14 @@
  * Description: Heart Container
  */
 
-#include "z_item_b_heart.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "item.h"
 #include "play_state.h"
+#include "sys_matrix.h"
+#include "z_item_b_heart.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_gi_hearts/object_gi_hearts.h"
 

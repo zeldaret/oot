@@ -1,4 +1,5 @@
 #include "array_count.h"
+
 #include "ultra64.h"
 
 s32 __osPfsInodeCacheChannel = -1;

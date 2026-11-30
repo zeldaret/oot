@@ -1,5 +1,5 @@
-#include "item_drop_dl.h"
 #include "gfx.h"
+#include "item_drop_dl.h"
 #include "region.h"
 
 Gfx gItemDropDL[17] = {

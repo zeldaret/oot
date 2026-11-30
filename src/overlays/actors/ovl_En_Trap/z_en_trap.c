@@ -4,14 +4,13 @@
  * Description: Metal Spike Trap
  */
 
-#include "z_en_trap.h"
-
 #include "attributes.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "effect.h"
 #include "play_state.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_en_trap.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_trap/object_trap.h"
 

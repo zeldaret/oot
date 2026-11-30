@@ -1,8 +1,8 @@
+#include "attributes.h"
 #include "libaudio.h"
-#include "synthInternals.h"
 #include "stdbool.h"
 #include "stddef.h"
-#include "attributes.h"
+#include "synthInternals.h"
 
 // WARNING: THE FOLLOWING CONSTANT MUST BE KEPT IN SYNC WITH SCALING IN MICROCODE!!!
 #define SCALE 16384

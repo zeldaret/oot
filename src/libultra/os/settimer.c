@@ -1,4 +1,3 @@
-#include "ultra64.h"
 #include "attributes.h"
 
 #include "ultra64.h"

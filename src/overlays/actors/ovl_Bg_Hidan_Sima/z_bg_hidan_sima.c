@@ -4,20 +4,19 @@
  * Description: Stone platform (Fire Temple)
  */
 
-#include "z_bg_hidan_sima.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rumble.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_hidan_sima.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 

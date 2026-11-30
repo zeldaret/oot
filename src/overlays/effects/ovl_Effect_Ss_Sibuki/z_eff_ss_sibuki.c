@@ -4,22 +4,22 @@
  * Description: Bubbles (only used by gohma and gohmalings in the original game)
  */
 
-#include "z_eff_ss_sibuki.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "regs.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_eff_ss_sibuki.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
-#include "assets/objects/gameplay_keep/gameplay_keep_0x55DB0.h"
 #include "assets/objects/gameplay_keep/eff_bubble.h"
+#include "assets/objects/gameplay_keep/gameplay_keep_0x55DB0.h"
+
+#include "libc64/qrand.h"
 
 #define rPrimColorR regs[0]
 #define rPrimColorG regs[1]

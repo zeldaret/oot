@@ -4,28 +4,27 @@
  * Description: Kokiri children, and Fado
  */
 
-#include "z_en_ko.h"
-
+#include "versions.h"
 #include "attributes.h"
+#include "face_reaction.h"
 #include "gfx.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
+#include "z_en_ko.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_fa/object_fa.h"
-#include "assets/objects/object_os_anime/object_os_anime.h"
 #include "assets/objects/object_km1/object_km1.h"
 #include "assets/objects/object_kw1/object_kw1.h"
+#include "assets/objects/object_os_anime/object_os_anime.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

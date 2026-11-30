@@ -4,13 +4,12 @@
  * Description: Hookshot Elevator
  */
 
-#include "z_bg_hidan_fslift.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_hidan_fslift.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 

@@ -4,22 +4,21 @@
  * Description: Ganon's castle barriers
  */
 
-#include "z_demo_kekkai.h"
-
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_demo_kekkai.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
 #include "assets/scenes/dungeons/ganontika/ganontika_scene.h"

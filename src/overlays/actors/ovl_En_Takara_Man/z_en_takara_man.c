@@ -4,18 +4,17 @@
  * Description: Treasure Chest Game Man
  */
 
-#include "z_en_takara_man.h"
-
+#include "versions.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_en_takara_man.h"
 
 #include "assets/objects/object_ts/object_ts.h"
 

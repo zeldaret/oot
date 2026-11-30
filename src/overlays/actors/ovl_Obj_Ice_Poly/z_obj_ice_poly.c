@@ -4,20 +4,20 @@
  * Description: Ice / Frozen Actors
  */
 
-#include "z_obj_ice_poly.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_obj_ice_poly.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep_0x33910.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

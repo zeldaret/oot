@@ -1,14 +1,15 @@
-#include "libu64/overlay.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
+#include "frame_advance.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "terminal.h"
 #include "translation.h"
 #include "zelda_arena.h"
-#include "frame_advance.h"
-#include "effect.h"
-#include "play_state.h"
+
+#include "libu64/overlay.h"
 
 EffectSsInfo sEffectSsInfo = { 0 }; // "EffectSS2Info"
 

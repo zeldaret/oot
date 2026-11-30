@@ -4,21 +4,21 @@
  * Description: Web-Blocked Ceiling Hole (Inside Ganon's Castle)
  */
 
-#include "z_bg_gnd_soulmeiro.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_gnd_soulmeiro.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

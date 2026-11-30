@@ -1,12 +1,13 @@
 /**
  * original filename: memory.c
  */
+#include "versions.h"
 #include "alignment.h"
 #include "attributes.h"
-#include "stack_pad.h"
-#include "ultra64.h"
-#include "versions.h"
 #include "audio.h"
+#include "stack_pad.h"
+
+#include "ultra64.h"
 
 void AudioHeap_InitSampleCaches(u32 persistentSampleCacheSize, u32 temporarySampleCacheSize);
 SampleCacheEntry* AudioHeap_AllocTemporarySampleCacheEntry(u32 size);

@@ -4,13 +4,13 @@
  * Description: Switches
  */
 
-#include "z_obj_switch.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rumble.h"
 #include "segmented_address.h"
@@ -20,8 +20,7 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_obj_switch.h"
 
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
 

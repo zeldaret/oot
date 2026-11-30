@@ -1,5 +1,5 @@
-#include "moon.h"
 #include "gfx.h"
+#include "moon.h"
 
 u64 gMoonTex[TEX_LEN(u64, gMoonTex_WIDTH, gMoonTex_HEIGHT, 8)] = {
 #include "assets/objects/gameplay_keep/gMoonTex.ia8.inc.c"

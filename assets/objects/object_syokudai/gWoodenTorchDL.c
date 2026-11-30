@@ -1,5 +1,5 @@
-#include "object_syokudai.h"
 #include "gfx.h"
+#include "object_syokudai.h"
 
 Vtx gWoodenTorchVtx[] = {
 #include "assets/objects/object_syokudai/gWoodenTorchVtx.inc.c"

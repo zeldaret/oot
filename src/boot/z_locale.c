@@ -1,4 +1,4 @@
-#include "libu64/debug.h"
+#include "versions.h"
 #include "alignment.h"
 #include "attributes.h"
 #include "carthandle.h"
@@ -8,9 +8,10 @@
 #include "region.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
 #include "vi_mode.h"
 #include "z_locale.h"
+
+#include "libu64/debug.h"
 
 s32 gCurrentRegion = 0;
 

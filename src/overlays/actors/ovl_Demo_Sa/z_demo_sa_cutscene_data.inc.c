@@ -1,5 +1,5 @@
-#include "z_demo_sa.h"
 #include "cutscene_commands.h"
+#include "z_demo_sa.h"
 
 // clang-format off
 static CutsceneData gForestMedallionCs[] = {

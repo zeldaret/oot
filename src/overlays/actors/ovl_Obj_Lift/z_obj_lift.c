@@ -4,22 +4,23 @@
  * Description: Square, collapsing platform
  */
 
-#include "z_obj_lift.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "quake.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_obj_lift.h"
 
 #include "assets/objects/object_d_lift/object_d_lift.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

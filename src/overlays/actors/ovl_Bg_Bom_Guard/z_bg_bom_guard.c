@@ -4,17 +4,17 @@
  * Description: Bombchu Bowling Alley invisible wall locking the player in the game area
  */
 
-#include "z_bg_bom_guard.h"
-#include "src/overlays/actors/ovl_En_Bom_Bowl_Man/z_en_bom_bowl_man.h"
-
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
+#include "z_bg_bom_guard.h"
 
 #include "assets/objects/object_bowl/object_bowl.h"
+
+#include "src/overlays/actors/ovl_En_Bom_Bowl_Man/z_en_bom_bowl_man.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -6,11 +6,10 @@
  * usually highlight silhouettes.
  */
 
-#include "vis.h"
-
 #include "attributes.h"
 #include "color.h"
 #include "gfx.h"
+#include "vis.h"
 
 #include "ultra64.h"
 #include <stdbool.h>

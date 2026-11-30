@@ -4,17 +4,16 @@
  * Description: Grotto
  */
 
-#include "z_door_ana.h"
-
+#include "cutscene_flags.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "cutscene_flags.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_door_ana.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
 

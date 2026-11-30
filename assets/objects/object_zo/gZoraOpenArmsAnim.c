@@ -1,5 +1,5 @@
-#include "object_zo.h"
 #include "array_count.h"
+#include "object_zo.h"
 
 s16 gZoraOpenArmsFrameData[] = {
 #include "assets/objects/object_zo/gZoraOpenArmsFrameData.inc.c"

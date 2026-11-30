@@ -4,13 +4,12 @@
  * Description: Push Block
  */
 
-#include "z_obj_oshihiki.h"
-#include "src/overlays/actors/ovl_Obj_Switch/z_obj_switch.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
 #include "segmented_address.h"
@@ -19,10 +18,11 @@
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_obj_oshihiki.h"
 
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
+
+#include "src/overlays/actors/ovl_Obj_Switch/z_obj_switch.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

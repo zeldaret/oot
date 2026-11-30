@@ -4,12 +4,11 @@
  * Description: Starts Timer 1 with a value specified in params
  */
 
-#include "z_obj_roomtimer.h"
-
-#include "sfx.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "z_lib.h"
+#include "z_obj_roomtimer.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

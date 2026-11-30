@@ -4,18 +4,17 @@
  * Description: Readable Navi call spot
  */
 
-#include "z_elf_msg.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_elf_msg.h"
 
 #include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
 

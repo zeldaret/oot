@@ -4,23 +4,24 @@
  * Description: Volvagia's rocks and bones
  */
 
-#include "z_en_vb_ball.h"
-#include "src/overlays/actors/ovl_Boss_Fd/z_boss_fd.h"
-
-#include "libc64/math64.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_vb_ball.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
-#include "assets/objects/object_fd/object_fd.h"
 #include "assets/objects/gameplay_keep/shadow_circle.h"
+#include "assets/objects/object_fd/object_fd.h"
+
+#include "src/overlays/actors/ovl_Boss_Fd/z_boss_fd.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

@@ -1,16 +1,15 @@
-#include "z_en_m_thunder.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "rumble.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "audio.h"
 #include "light.h"
 #include "play_state.h"
 #include "player.h"
+#include "rumble.h"
 #include "save.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_en_m_thunder.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/spin_attack.h"
 

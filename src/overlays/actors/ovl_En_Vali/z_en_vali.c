@@ -4,23 +4,24 @@
  * Description: Bari (Big Jellyfish)
  */
 
-#include "z_en_vali.h"
-#include "src/overlays/actors/ovl_En_Bili/z_en_bili.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_vali.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_vali/object_vali.h"
+
+#include "src/overlays/actors/ovl_En_Bili/z_en_bili.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_IGNORE_QUAKE)

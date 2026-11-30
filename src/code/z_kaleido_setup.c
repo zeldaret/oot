@@ -4,12 +4,12 @@
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "printf.h"
-#include "regs.h"
-#include "stack_pad.h"
 #include "audio.h"
 #include "play_state.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "stack_pad.h"
 
 /*
  * The following three arrays are effectively unused.

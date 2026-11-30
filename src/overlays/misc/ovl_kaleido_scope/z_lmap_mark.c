@@ -2,11 +2,11 @@
 #include "n64dd.h"
 #endif
 #include "attributes.h"
+#include "play_state.h"
 #include "regs.h"
 #include "sys_matrix.h"
 #include "z_kaleido_scope.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/textures/parameter_static/parameter_static.h"
 

@@ -4,16 +4,15 @@
  * Description: "The End" message
  */
 
-#include "z_end_title.h"
-
+#include "versions.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "tex_len.h"
-#include "versions.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_end_title.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

@@ -1,11 +1,12 @@
-#include "ultra64.h"
-#include "z_lib.h"
 #include "ichain.h"
 #include "printf.h"
-#include "regs.h"
-#include "sys_math.h"
 #include "rand.h"
+#include "regs.h"
 #include "sfx.h"
+#include "sys_math.h"
+#include "z_lib.h"
+
+#include "ultra64.h"
 
 /**
  * memset: sets `len` bytes to `val` starting at address `dest`.

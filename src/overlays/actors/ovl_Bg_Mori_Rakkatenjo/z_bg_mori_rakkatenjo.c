@@ -4,12 +4,12 @@
  * Description: Falling ceiling in Forest Temple
  */
 
-#include "z_bg_mori_rakkatenjo.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "quake.h"
 #include "rumble.h"
@@ -17,9 +17,8 @@
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mori_rakkatenjo.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_mori_objects/object_mori_objects.h"
 

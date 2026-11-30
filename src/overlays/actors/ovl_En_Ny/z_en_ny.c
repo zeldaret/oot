@@ -1,11 +1,10 @@
-#include "z_en_ny.h"
-
-#include "libc64/math64.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
 #include "sfx.h"
@@ -13,11 +12,12 @@
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_ny.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ny/object_ny.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE)
 

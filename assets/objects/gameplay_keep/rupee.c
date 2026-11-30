@@ -1,6 +1,6 @@
-#include "rupee.h"
 #include "gfx.h"
 #include "region.h"
+#include "rupee.h"
 
 u64 gRupeeGreenTex[TEX_LEN(u64, gRupeeGreenTex_WIDTH, gRupeeGreenTex_HEIGHT, 16)] = {
 #include "assets/objects/gameplay_keep/gRupeeGreenTex.rgba16.inc.c"

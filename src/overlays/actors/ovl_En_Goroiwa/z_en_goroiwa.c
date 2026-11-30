@@ -4,13 +4,12 @@
  * Description: Rolling boulders
  */
 
-#include "z_en_goroiwa.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "quake.h"
 #include "regs.h"
@@ -21,13 +20,15 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_goroiwa.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/rock_fragments_model.h"
 #include "assets/objects/object_goroiwa/object_goroiwa.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

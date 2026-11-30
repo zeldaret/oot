@@ -4,20 +4,20 @@
  * Description: Pushable ice block (Ice Cavern)
  */
 
-#include "z_bg_ice_objects.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_ice_objects.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_ice_objects/object_ice_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

@@ -4,18 +4,17 @@
  * Description: Triggers a void out (used in the tower collapse sequence?)
  */
 
-#include "z_en_eg.h"
-
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_eg.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -4,18 +4,17 @@
  * Description: Windmill Setpieces
  */
 
-#include "z_bg_relay_objects.h"
-
-#include "ichain.h"
-#include "rumble.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "audio.h"
 #include "cutscene_flags.h"
+#include "ichain.h"
 #include "play_state.h"
 #include "player.h"
+#include "rumble.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_bg_relay_objects.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_relay_objects/object_relay_objects.h"
 

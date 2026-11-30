@@ -4,19 +4,18 @@
  * Description: Death Mountain Trail Gate
  */
 
-#include "z_bg_gate_shutter.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_bg_gate_shutter.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_spot01_matoyab/object_spot01_matoyab.h"
 

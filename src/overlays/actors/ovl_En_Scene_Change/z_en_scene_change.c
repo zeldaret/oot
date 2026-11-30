@@ -4,12 +4,11 @@
  * Description: Unknown (Broken Actor)
  */
 
-#include "z_en_scene_change.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "play_state.h"
 #include "stack_pad.h"
+#include "z_en_scene_change.h"
 
 #define FLAGS 0
 

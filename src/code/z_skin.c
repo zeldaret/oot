@@ -1,10 +1,9 @@
-#include "skin.h"
-
 #include "actor.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "play_state.h"
 #include "segmented_address.h"
+#include "skin.h"
 #include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"

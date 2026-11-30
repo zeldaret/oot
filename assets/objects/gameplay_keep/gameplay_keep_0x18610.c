@@ -1,5 +1,5 @@
-#include "gameplay_keep_0x18610.h"
 #include "array_count.h"
+#include "gameplay_keep_0x18610.h"
 #include "gfx.h"
 
 Vtx gameplay_keep_Vtx_018610[] = {

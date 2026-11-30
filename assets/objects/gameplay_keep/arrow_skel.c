@@ -1,7 +1,7 @@
-#include "arrow_skel.h"
-#include "hilite_textures.h"
 #include "array_count.h"
+#include "arrow_skel.h"
 #include "gfx.h"
+#include "hilite_textures.h"
 
 u64 gArrowShaftTex[TEX_LEN(u64, gArrowShaftTex_WIDTH, gArrowShaftTex_HEIGHT, 16)] = {
 #include "assets/objects/gameplay_keep/gArrowShaftTex.rgba16.inc.c"

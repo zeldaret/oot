@@ -4,25 +4,25 @@
  * Description: Goron Vase
  */
 
-#include "z_bg_spot18_basket.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "audio.h"
+#include "effect.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_bg_spot18_basket.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_spot18_obj/object_spot18_obj.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

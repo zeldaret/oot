@@ -4,17 +4,16 @@
  * Description: Haunted Wasteland Gate
  */
 
-#include "z_bg_spot12_gate.h"
-
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "quake.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_spot12_gate.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_spot12_obj/object_spot12_obj.h"
 

@@ -1,6 +1,6 @@
-#include "unused_arrow_icon_model_ntsc.h"
-#include "item_drops_ntsc.h"
 #include "gfx.h"
+#include "item_drops_ntsc.h"
+#include "unused_arrow_icon_model_ntsc.h"
 
 Vtx gUnusedArrowIconVtx[] = {
 #include "assets/objects/gameplay_keep/gUnusedArrowIconVtx.inc.c"

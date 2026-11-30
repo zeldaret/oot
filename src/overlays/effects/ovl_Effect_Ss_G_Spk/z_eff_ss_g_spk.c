@@ -4,20 +4,20 @@
  * Description: Sparks
  */
 
-#include "z_eff_ss_g_spk.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "stack_pad.h"
-#include "z_lib.h"
-#include "effect.h"
 #include "play_state.h"
+#include "segmented_address.h"
 #include "skin_matrix.h"
+#include "stack_pad.h"
+#include "z_eff_ss_g_spk.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/eff_spark_model.h"
 #include "assets/objects/gameplay_keep/eff_spark_textures.h"
+
+#include "libc64/qrand.h"
 
 #define rPrimColorR regs[0]
 #define rPrimColorG regs[1]

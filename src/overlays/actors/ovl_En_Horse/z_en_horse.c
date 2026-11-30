@@ -4,38 +4,39 @@
  * Description: Rideable horses
  */
 
-#include "z_en_horse.h"
-#include "src/overlays/actors/ovl_En_In/z_en_in.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "horse.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "regs.h"
 #include "rumble.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
-#include "versions.h"
+#include "z_en_horse.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "horse.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-#include "skin_matrix.h"
 
-#include "assets/objects/object_horse/object_horse.h"
 #include "assets/objects/object_hni/object_hni.h"
+#include "assets/objects/object_horse/object_horse.h"
 #include "assets/scenes/overworld/spot09/spot09_scene.h"
+
+#include "src/overlays/actors/ovl_En_In/z_en_in.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

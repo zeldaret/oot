@@ -4,21 +4,21 @@
  * Description: Flame
  */
 
-#include "z_en_light.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "light.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_light.h"
+#include "z_lib.h"
 
-#include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
+#include "assets/objects/gameplay_keep/eff_fire.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

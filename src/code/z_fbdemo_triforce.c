@@ -1,11 +1,10 @@
-#include "transition_triforce.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "printf.h"
 #include "stack_pad.h"
-#include "z_math.h"
 #include "transition_instances.h"
+#include "transition_triforce.h"
+#include "z_math.h"
 
 Gfx sTransTriforceDL[6] = {
 #include "assets/code/fbdemo_triforce/sTransTriforceDL.inc.c"

@@ -4,21 +4,20 @@
  * Description: Child Princess Zelda (at window)
  */
 
-#include "z_en_zl1.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "letterbox.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_zl1.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_zl1/object_zl1.h"
 

@@ -4,15 +4,14 @@
  * Description: Dark Link's Illusion Room
  */
 
-#include "z_en_blkobj.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "play_state.h"
 #include "player.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_blkobj.h"
 
 #include "assets/objects/object_blkobj/object_blkobj.h"
 

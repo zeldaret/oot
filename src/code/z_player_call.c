@@ -1,6 +1,6 @@
-#include "kaleido_manager.h"
 #include "actor.h"
 #include "actor_profile.h"
+#include "kaleido_manager.h"
 #include "play_state.h"
 #include "player.h"
 

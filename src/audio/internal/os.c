@@ -2,8 +2,9 @@
  * Original Filename: os.c
  */
 
-#include "ultra64.h"
 #include "audio.h"
+
+#include "ultra64.h"
 
 void Audio_InvalDCache(void* buf, s32 size) {
     OSIntMask prevMask = osSetIntMask(OS_IM_NONE);

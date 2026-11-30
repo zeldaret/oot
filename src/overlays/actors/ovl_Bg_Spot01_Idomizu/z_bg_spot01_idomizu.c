@@ -4,16 +4,15 @@
  * Description: Kakariko Village Well Water
  */
 
-#include "z_bg_spot01_idomizu.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_bg_spot01_idomizu.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_spot01_objects/object_spot01_objects.h"
 

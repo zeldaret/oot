@@ -1,5 +1,5 @@
-#include "z_en_ru2.h"
 #include "cutscene_commands.h"
+#include "z_en_ru2.h"
 
 // clang-format off
 static CutsceneData gWaterMedallionCs[] = {

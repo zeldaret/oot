@@ -4,19 +4,18 @@
  * Description: Rotating wall in Forest Temple basement
  */
 
-#include "z_bg_mori_kaitenkabe.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mori_kaitenkabe.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_mori_objects/object_mori_objects.h"
 

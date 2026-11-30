@@ -4,27 +4,27 @@
  * Description: Forest Stage minigame
  */
 
-#include "z_en_dnt_demo.h"
-#include "src/overlays/actors/ovl_En_Dnt_Jiji/z_en_dnt_jiji.h"
-#include "src/overlays/actors/ovl_En_Dnt_Nomal/z_en_dnt_nomal.h"
-
 #include "attributes.h"
+#include "audio.h"
+#include "debug_display.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_dnt_demo.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "debug_display.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+
+#include "src/overlays/actors/ovl_En_Dnt_Jiji/z_en_dnt_jiji.h"
+#include "src/overlays/actors/ovl_En_Dnt_Nomal/z_en_dnt_nomal.h"
 
 #define FLAGS 0
 

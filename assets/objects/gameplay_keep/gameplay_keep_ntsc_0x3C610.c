@@ -1,7 +1,7 @@
 #include "gameplay_keep_ntsc_0x3C610.h"
 #include "gameplay_keep_ntsc_0x46A40.h"
-#include "hilite_textures.h"
 #include "gfx.h"
+#include "hilite_textures.h"
 
 Vtx gameplay_keep_Vtx_03C610[] = {
 #include "assets/objects/gameplay_keep/gameplay_keep_Vtx_03C610.inc.c"

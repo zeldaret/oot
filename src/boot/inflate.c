@@ -95,14 +95,14 @@
       the two sets of lengths.
  */
 
-#include "inflate.h"
-
-#include "ultra64/ultratypes.h"
-#include "stddef.h"
-#include "stdint.h"
 #include "alignment.h"
 #include "attributes.h"
 #include "dma.h"
+#include "inflate.h"
+#include "stddef.h"
+#include "stdint.h"
+
+#include "ultra64/ultratypes.h"
 
 typedef u8 uch;
 typedef u16 ush;

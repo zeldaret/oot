@@ -4,24 +4,25 @@
  * Description: Great Deku Tree's Mouth
  */
 
-#include "z_bg_treemouth.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
-
+#include "versions.h"
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "versions.h"
-#include "effect.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_treemouth.h"
 
 #include "assets/objects/object_spot04_objects/object_spot04_objects.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

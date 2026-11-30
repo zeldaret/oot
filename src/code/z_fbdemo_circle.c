@@ -1,11 +1,10 @@
-#include "transition_circle.h"
-
 #include "attributes.h"
 #include "color.h"
 #include "gfx.h"
 #include "sfx.h"
 #include "tex_len.h"
 #include "transition.h"
+#include "transition_circle.h"
 
 typedef enum TransitionCircleDirection {
     /* 0 */ TRANS_CIRCLE_DIR_IN,

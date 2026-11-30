@@ -4,10 +4,9 @@
  * Description: Dampe's Minigame digging spot hitboxes
  */
 
-#include "z_en_it.h"
-
 #include "play_state.h"
 #include "stack_pad.h"
+#include "z_en_it.h"
 
 #define FLAGS 0
 

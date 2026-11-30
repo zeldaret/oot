@@ -1,17 +1,16 @@
-#include "z_en_ssh.h"
-
 #include "array_count.h"
+#include "effect.h"
+#include "face_reaction.h"
 #include "gfx.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_ssh.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_ssh/object_ssh.h"
 

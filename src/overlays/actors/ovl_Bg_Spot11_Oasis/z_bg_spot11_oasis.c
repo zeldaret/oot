@@ -4,26 +4,27 @@
  * Description: Refilling Oasis (Desert Colossus)
  */
 
-#include "z_bg_spot11_oasis.h"
-#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "cutscene_flags.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
+#include "z_bg_spot11_oasis.h"
 #include "z_lib.h"
-#include "cutscene_flags.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_spot11_obj/object_spot11_obj.h"
+
+#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

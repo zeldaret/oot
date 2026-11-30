@@ -1,6 +1,6 @@
-#include "z_en_ru1.h"
 #include "attributes.h"
 #include "cutscene_commands.h"
+#include "z_en_ru1.h"
 
 // clang-format off
 static CutsceneData gRutoFirstMeetingCs[] = {

@@ -1,8 +1,9 @@
+#include "attributes.h"
+
 #include "ultra64.h"
 #include "ultra64/leo.h"
 #include "ultra64/leoappli.h"
 #include "ultra64/leodrive.h"
-#include "attributes.h"
 
 extern u16 LEOrw_flags; // N.B. NOT volatile in this file!
 

@@ -1,5 +1,5 @@
-#include "object_spot17_obj.h"
 #include "gfx.h"
+#include "object_spot17_obj.h"
 
 u64 gCraterRockTLUT[] = {
 #include "assets/objects/object_spot17_obj/gCraterRockTex.tlut.rgba16.inc.c"

@@ -4,24 +4,24 @@
  * Description: Falling Platform (Ganondorf Fight)
  */
 
-#include "z_bg_ganon_otyuka.h"
-#include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
-
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "sfx.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "tex_len.h"
+#include "z_bg_ganon_otyuka.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
+
+#include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

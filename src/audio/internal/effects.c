@@ -1,6 +1,7 @@
-#include "ultra64.h"
 #include "attributes.h"
 #include "audio.h"
+
+#include "ultra64.h"
 
 /**
  * original name: __Nas_CallWaveProcess_Sub

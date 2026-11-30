@@ -1,5 +1,5 @@
-#include "object_umajump.h"
 #include "gfx.h"
+#include "object_umajump.h"
 #include "tex_len.h"
 
 #define gJumpableHorseFenceBrickTex_WIDTH 16

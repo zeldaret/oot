@@ -4,24 +4,25 @@
  * Description: Flare Dancer Core
  */
 
+#include "array_count.h"
+#include "gfx.h"
+#include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "sys_matrix.h"
 #include "z_en_fw.h"
+#include "z_en_item00.h"
+#include "z_lib.h"
+
+#include "assets/objects/gameplay_keep/dust_textures.h"
+#include "assets/objects/object_fw/object_fw.h"
+
 #include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
 
 #include "libc64/math64.h"
 #include "libc64/qrand.h"
-#include "array_count.h"
-#include "gfx.h"
-#include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-
-#include "assets/objects/gameplay_keep/dust_textures.h"
-#include "assets/objects/object_fw/object_fw.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

@@ -1,17 +1,16 @@
-#include "z_efc_erupc.h"
-
 #include "attributes.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "rand.h"
-#include "sfx.h"
+#include "save.h"
 #include "sequence.h"
+#include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_efc_erupc.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_efc_erupc/object_efc_erupc.h"
 

@@ -1,22 +1,23 @@
-#include "z_en_md.h"
 #include "actor.h"
-#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
-
-#include "libc64/math64.h"
 #include "attributes.h"
-#include "gfx.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "face_reaction.h"
+#include "gfx.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_md.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_md/object_md.h"
+
+#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS                                                                                  \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

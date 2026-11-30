@@ -4,25 +4,25 @@
  * Description: The various types of Blue Fire
  */
 
-#include "z_en_ice_hono.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "item.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_en_ice_hono.h"
 #include "z_lib.h"
-#include "item.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

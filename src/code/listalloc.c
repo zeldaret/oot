@@ -1,5 +1,6 @@
-#include "libc64/malloc.h"
 #include "listalloc.h"
+
+#include "libc64/malloc.h"
 
 ListAlloc* ListAlloc_Init(ListAlloc* this) {
     this->prev = NULL;

@@ -1,7 +1,6 @@
-#include "skin_matrix.h"
-
 #include "gfx.h"
 #include "printf.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"

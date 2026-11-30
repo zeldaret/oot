@@ -1,5 +1,5 @@
-#include "z_demo_kankyo.h"
 #include "cutscene_commands.h"
+#include "z_demo_kankyo.h"
 
 // clang-format off
 CutsceneData gAdultWarpOutToTCS[] = {

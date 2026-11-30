@@ -4,13 +4,13 @@
  * Description: Reflectable Light Beam and reflections
  */
 
-#include "z_mir_ray.h"
-
-#include "libu64/debug.h"
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
@@ -18,11 +18,11 @@
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_mir_ray.h"
 
 #include "assets/objects/object_mir_ray/object_mir_ray.h"
+
+#include "libu64/debug.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

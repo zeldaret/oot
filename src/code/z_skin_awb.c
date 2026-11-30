@@ -1,12 +1,12 @@
+#include "actor.h"
 #include "array_count.h"
 #include "attributes.h"
-#include "segmented_address.h"
-#include "stack_pad.h"
-#include "zelda_arena.h"
-#include "actor.h"
 #include "play_state.h"
+#include "segmented_address.h"
 #include "skin.h"
 #include "skin_matrix.h"
+#include "stack_pad.h"
+#include "zelda_arena.h"
 
 #include "src/overlays/actors/ovl_En_fHG/z_en_fhg.h"
 

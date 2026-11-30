@@ -4,23 +4,23 @@
  * Description: Running Man (adult)
  */
 
-#include "z_en_mm2.h"
-
-#include "libu64/debug.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_mm2.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_mm/object_mm.h"
+
+#include "libu64/debug.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

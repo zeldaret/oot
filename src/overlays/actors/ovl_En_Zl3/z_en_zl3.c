@@ -4,17 +4,18 @@
  * Description: Adult Zelda
  */
 
-#include "z_en_zl3.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
+#include "frame_advance.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
@@ -24,17 +25,17 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_zl3.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "frame_advance.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
-#include "src/overlays/actors/ovl_En_Encount2/z_en_encount2.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
 #include "assets/objects/object_zl2/object_zl2.h"
 #include "assets/objects/object_zl2_anime2/object_zl2_anime2.h"
+
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+#include "src/overlays/actors/ovl_En_Encount2/z_en_encount2.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -4,19 +4,18 @@
  * Description: Kakariko Roof Guy
  */
 
-#include "z_en_ani.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_ani.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_ani/object_ani.h"
 

@@ -4,24 +4,25 @@
  * Description: Horseback Minigames
  */
 
-#include "z_en_horse_game_check.h"
-#include "src/overlays/actors/ovl_En_Horse/z_en_horse.h"
-
-#include "libu64/debug.h"
 #include "attributes.h"
 #include "line_numbers.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
-#include "sfx.h"
+#include "save.h"
 #include "seqcmd.h"
 #include "sequence.h"
+#include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "translation.h"
+#include "z_en_horse_game_check.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+
+#include "src/overlays/actors/ovl_En_Horse/z_en_horse.h"
+
+#include "libu64/debug.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

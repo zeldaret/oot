@@ -5,15 +5,14 @@
  *  moves very slowly in some cases
  */
 
-#include "z_bg_jya_goroiwa.h"
-
 #include "array_count.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "player.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_bg_jya_goroiwa.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_goroiwa/object_goroiwa.h"
 

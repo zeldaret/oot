@@ -3,9 +3,10 @@
  */
 #include "alignment.h"
 #include "attributes.h"
-#include "stack_pad.h"
-#include "ultra64.h"
 #include "audio.h"
+#include "stack_pad.h"
+
+#include "ultra64.h"
 
 // DMEM Addresses for the RSP
 #define DMEM_TEMP 0x3C0

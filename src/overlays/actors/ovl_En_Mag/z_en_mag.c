@@ -4,28 +4,27 @@
  * Description: Title Screen Manager & Logo
  */
 
-#include "z_en_mag.h"
-
 #include "array_count.h"
 #include "avoid_ub.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "gfxalloc.h"
+#include "z_en_mag.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "printf.h"
-#include "regs.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "translation.h"
 #include "versions.h"
 #include "audio.h"
 #include "cutscene_flags.h"
 #include "play_state.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "sfx.h"
 #include "ss_sram.h"
+#include "stack_pad.h"
+#include "translation.h"
 
 #include "assets/objects/object_mag/object_mag.h"
 

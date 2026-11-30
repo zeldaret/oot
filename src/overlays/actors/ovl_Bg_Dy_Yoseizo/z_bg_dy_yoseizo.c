@@ -4,32 +4,32 @@
  * Description: Great Fairy
  */
 
+#include "versions.h"
+#include "attributes.h"
+#include "gfx.h"
+#include "gfx_setupdl.h"
+#include "ocarina.h"
+#include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
+#include "printf.h"
+#include "rand.h"
+#include "regs.h"
+#include "save.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "sys_matrix.h"
 #include "z_bg_dy_yoseizo.h"
+#include "z_lib.h"
+
+#include "assets/objects/object_dy_obj/object_dy_obj.h"
+#include "assets/scenes/indoors/daiyousei_izumi/daiyousei_izumi_scene.h"
+#include "assets/scenes/indoors/yousei_izumi_yoko/yousei_izumi_yoko_scene.h"
+
 #include "src/overlays/actors/ovl_Demo_Effect/z_demo_effect.h"
 #include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
 #include "src/overlays/actors/ovl_En_Dy_Extra/z_en_dy_extra.h"
 #include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
-
-#include "attributes.h"
-#include "gfx.h"
-#include "gfx_setupdl.h"
-#include "one_point_cutscene.h"
-#include "printf.h"
-#include "rand.h"
-#include "regs.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "versions.h"
-#include "z_lib.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-
-#include "assets/objects/object_dy_obj/object_dy_obj.h"
-#include "assets/scenes/indoors/yousei_izumi_yoko/yousei_izumi_yoko_scene.h"
-#include "assets/scenes/indoors/daiyousei_izumi/daiyousei_izumi_scene.h"
 
 #if OOT_VERSION < NTSC_1_1
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)

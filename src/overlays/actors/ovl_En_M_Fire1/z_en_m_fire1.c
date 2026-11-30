@@ -4,11 +4,10 @@
  * Description: Deku Nut Hitbox
  */
 
-#include "z_en_m_fire1.h"
-
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "play_state.h"
+#include "stack_pad.h"
+#include "z_en_m_fire1.h"
+#include "z_lib.h"
 
 #define FLAGS 0
 

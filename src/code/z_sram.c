@@ -1,5 +1,3 @@
-#include "sram.h"
-
 #include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
@@ -16,6 +14,7 @@
 #include "printf.h"
 #include "save.h"
 #include "scene.h"
+#include "sram.h"
 #include "ss_sram.h"
 #include "terminal.h"
 #include "translation.h"

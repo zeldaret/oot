@@ -1,7 +1,7 @@
-#include "gLargerCubeCol.h"
 #include "array_count.h"
-#include "camera.h"
 #include "bgcheck.h"
+#include "camera.h"
+#include "gLargerCubeCol.h"
 
 BgCamInfo gLargerCubeBgCamList[] = {
 #include "assets/objects/gameplay_keep/gLargerCubeBgCamList.inc.c"

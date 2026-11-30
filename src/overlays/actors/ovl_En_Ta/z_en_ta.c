@@ -4,16 +4,17 @@
  * Description: Talon
  */
 
-#include "z_en_ta.h"
-#include "src/overlays/actors/ovl_En_Niw/z_en_niw.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "audio.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
@@ -22,14 +23,14 @@
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_ta.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_ta/object_ta.h"
+
+#include "src/overlays/actors/ovl_En_Niw/z_en_niw.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

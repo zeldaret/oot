@@ -1,6 +1,6 @@
-#include "object_ta.h"
 #include "array_count.h"
 #include "gfx.h"
+#include "object_ta.h"
 
 u64 gTalonSkinAndClothesTLUT[];
 

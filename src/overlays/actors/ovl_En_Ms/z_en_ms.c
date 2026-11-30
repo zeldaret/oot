@@ -4,16 +4,15 @@
  * Description: Magic Bean Salesman
  */
 
-#include "z_en_ms.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "printf.h"
-#include "face_reaction.h"
 #include "play_state.h"
+#include "printf.h"
 #include "save.h"
 #include "stack_pad.h"
+#include "z_en_ms.h"
 
 #include "assets/objects/object_ms/object_ms.h"
 

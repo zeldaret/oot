@@ -1,4 +1,5 @@
 #include "array_count.h"
+
 #include "ultra64.h"
 
 s32 osContStartReadData(OSMesgQueue* mq) {

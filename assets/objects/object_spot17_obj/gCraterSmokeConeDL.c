@@ -1,5 +1,5 @@
-#include "object_spot17_obj.h"
 #include "gfx.h"
+#include "object_spot17_obj.h"
 
 #define gCraterSmokeConeTex_WIDTH 32
 #define gCraterSmokeConeTex_HEIGHT 32

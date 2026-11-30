@@ -4,17 +4,16 @@
  * Description: Targetable Navi check spot
  */
 
-#include "z_elf_msg2.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
+#include "z_elf_msg2.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

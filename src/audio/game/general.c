@@ -1,18 +1,19 @@
-#include "libu64/gfxprint.h"
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "audiothread_cmd.h"
 #include "controller.h"
+#include "ocarina.h"
 #include "padmgr.h"
 #include "printf.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
+
+#include "libu64/gfxprint.h"
 #include "ultra64.h"
-#include "versions.h"
-#include "audio.h"
-#include "ocarina.h"
 
 #define ABS_ALT(x) ((x) < 0 ? -(x) : (x))
 

@@ -4,24 +4,25 @@
  * Description: Shock and Light Ball Effect
  */
 
-#include "z_eff_ss_fhg_flash.h"
-#include "src/overlays/actors/ovl_Boss_Ganondrof/z_boss_ganondrof.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
+#include "skin.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "skin.h"
+#include "z_eff_ss_fhg_flash.h"
 
 #include "assets/objects/object_fhg/object_fhg.h"
+
+#include "src/overlays/actors/ovl_Boss_Ganondrof/z_boss_ganondrof.h"
+
+#include "libc64/qrand.h"
 
 #define rAlpha regs[0]
 #define rObjectSlot regs[2]

@@ -1,6 +1,7 @@
-#include "libc64/sprintf.h"
 #include "assert.h"
 #include "fault.h"
+
+#include "libc64/sprintf.h"
 
 NORETURN void __assert(const char* assertion, const char* file, int line) {
     char msg[256];

@@ -4,9 +4,10 @@
  * Description: Invisible Collectable; Used in MQ to create "Cow" switches
  */
 
-#include "z_en_wonder_item.h"
-
 #include "attributes.h"
+#include "debug_display.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
 #include "sfx.h"
@@ -14,10 +15,8 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_wonder_item.h"
 #include "z_lib.h"
-#include "debug_display.h"
-#include "play_state.h"
-#include "player.h"
 
 #define FLAGS 0
 

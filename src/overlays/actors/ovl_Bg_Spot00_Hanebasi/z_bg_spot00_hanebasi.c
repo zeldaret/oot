@@ -4,24 +4,24 @@
  * Description: Hyrule Field Drawbridge and Torches
  */
 
-#include "z_bg_spot00_hanebasi.h"
-
-#include "libc64/qrand.h"
+#include "cutscene_flags.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "cutscene_flags.h"
 #include "light.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_spot00_hanebasi.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/object_spot00_objects/object_spot00_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

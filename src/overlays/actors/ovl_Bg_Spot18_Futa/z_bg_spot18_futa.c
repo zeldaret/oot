@@ -4,12 +4,11 @@
  * Description: The lid to the spinning goron vase.
  */
 
-#include "z_bg_spot18_futa.h"
-
 #include "ichain.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "play_state.h"
+#include "stack_pad.h"
+#include "z_bg_spot18_futa.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_spot18_obj/object_spot18_obj.h"
 

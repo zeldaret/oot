@@ -4,32 +4,34 @@
  * Description: Debug Scene Select Menu
  */
 
-#include "libc64/qrand.h"
-#include "attributes.h"
-#include "libu64/gfxprint.h"
 #include "alloca.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "console_logo_state.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "map_select_state.h"
+
+#include "libc64/qrand.h"
+#include "libu64/gfxprint.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segment_symbols.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "sram.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+
 #include "ultra64.h"
-#include "play_state.h"
-#include "save.h"
-#include "sram.h"
 
 void MapSelect_LoadTitle(MapSelectState* this) {
     this->state.running = false;

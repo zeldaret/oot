@@ -4,12 +4,11 @@
  * Description: Shadow trial actors (invisible path, clear block, and timer)
  */
 
-#include "z_bg_gnd_darkmeiro.h"
-
 #include "gfx.h"
-#include "sfx.h"
-#include "z_lib.h"
 #include "play_state.h"
+#include "sfx.h"
+#include "z_bg_gnd_darkmeiro.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
 

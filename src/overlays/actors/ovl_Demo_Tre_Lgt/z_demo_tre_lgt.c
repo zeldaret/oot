@@ -1,17 +1,17 @@
-#include "z_demo_tre_lgt.h"
-#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
-
+#include "curve.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "curve.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_demo_tre_lgt.h"
 
 #include "assets/objects/object_box/object_box.h"
+
+#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

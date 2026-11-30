@@ -1,28 +1,29 @@
-#include "z_en_box.h"
-#include "src/overlays/actors/ovl_Demo_Kankyo/z_demo_kankyo.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "audio.h"
+#include "curve.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "ocarina.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
+#include "z_en_box.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "curve.h"
-#include "effect.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_box/object_box.h"
+
+#include "src/overlays/actors/ovl_Demo_Kankyo/z_demo_kankyo.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

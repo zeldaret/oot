@@ -1,5 +1,3 @@
-#include "vi_mode.h"
-
 #include "versions.h"
 #include "attributes.h"
 #include "controller.h"
@@ -7,6 +5,7 @@
 #include "main.h"
 #include "printf.h"
 #include "regs.h"
+#include "vi_mode.h"
 
 #include "libu64/debug.h"
 #include "libu64/pad.h"

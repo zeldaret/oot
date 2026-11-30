@@ -4,11 +4,10 @@
  * Description: Splash
  */
 
-#include "z_eff_ss_g_splash.h"
-
-#include "segmented_address.h"
 #include "effect.h"
 #include "play_state.h"
+#include "segmented_address.h"
+#include "z_eff_ss_g_splash.h"
 
 #include "assets/objects/gameplay_keep/eff_water_splash.h"
 

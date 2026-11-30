@@ -6,11 +6,12 @@
  *
  * @see Overlay_Relocate
  */
-#include "libc64/malloc.h"
-#include "libu64/overlay.h"
+#include "dma.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "dma.h"
+
+#include "libc64/malloc.h"
+#include "libu64/overlay.h"
 
 s32 gOverlayLogSeverity = 2;
 

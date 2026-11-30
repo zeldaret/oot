@@ -4,20 +4,20 @@
  * Description: Hammerable Totem Pieces (Fire Temple)
  */
 
-#include "z_bg_hidan_dalm.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_hidan_dalm.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

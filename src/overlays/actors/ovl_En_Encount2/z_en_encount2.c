@@ -1,23 +1,24 @@
-#include "z_en_encount2.h"
-#include "src/overlays/actors/ovl_En_Fire_Rock/z_en_fire_rock.h"
-
-#include "libc64/qrand.h"
 #include "attributes.h"
 #include "gfx.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "quake.h"
 #include "rand.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_encount2.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_efc_star_field/object_efc_star_field.h"
+
+#include "src/overlays/actors/ovl_En_Fire_Rock/z_en_fire_rock.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

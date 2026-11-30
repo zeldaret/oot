@@ -1,6 +1,3 @@
-#include "libc64/os_malloc.h"
-#include "libc64/sleep.h"
-#include "libc64/sprintf.h"
 #include "array_count.h"
 #include "controller.h"
 #include "fault.h"
@@ -13,6 +10,10 @@
 #include "terminal.h"
 #include "thread.h"
 #include "translation.h"
+
+#include "libc64/os_malloc.h"
+#include "libc64/sleep.h"
+#include "libc64/sprintf.h"
 
 #pragma increment_block_number "ntsc-1.0:144 ntsc-1.1:144 ntsc-1.2:144 pal-1.0:144 pal-1.1:144"
 

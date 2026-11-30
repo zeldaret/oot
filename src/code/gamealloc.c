@@ -1,7 +1,8 @@
-#include "libc64/malloc.h"
-#include "libu64/debug.h"
 #include "gamealloc.h"
 #include "printf.h"
+
+#include "libc64/malloc.h"
+#include "libu64/debug.h"
 
 void GameAlloc_Log(GameAlloc* this) {
     GameAllocEntry* iter;

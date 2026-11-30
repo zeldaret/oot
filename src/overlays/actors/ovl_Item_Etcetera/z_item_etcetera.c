@@ -4,17 +4,17 @@
  * Description: Collectible Items
  */
 
+#include "draw.h"
+#include "effect.h"
+#include "play_state.h"
+#include "printf.h"
+#include "rand.h"
+#include "save.h"
+#include "stack_pad.h"
 #include "z_item_etcetera.h"
 
 #include "libc64/qrand.h"
 #include "libu64/debug.h"
-#include "printf.h"
-#include "rand.h"
-#include "draw.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
-#include "stack_pad.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -4,15 +4,14 @@
  * Description: Ingo's Gates (Lon Lon Ranch)
  */
 
-#include "z_bg_ingate.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_ingate.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_ingate/object_ingate.h"
 

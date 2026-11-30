@@ -1,10 +1,10 @@
-#include "rand.h"
-#include "translation.h"
 #include "play_state.h"
 #include "player.h"
 #include "quest_hint.h"
 #include "quest_hint_commands.h"
+#include "rand.h"
 #include "save.h"
+#include "translation.h"
 
 QuestHintCmd sChildSariaQuestHints[] = {
     QUEST_HINT_STRENGTH_UPG(SKIP, 0, false, 3),

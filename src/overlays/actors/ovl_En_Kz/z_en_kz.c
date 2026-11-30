@@ -4,24 +4,24 @@
  * Description: King Zora
  */
 
-#include "z_en_kz.h"
-
-#include "libc64/math64.h"
+#include "versions.h"
 #include "attributes.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "versions.h"
+#include "z_en_kz.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_kz/object_kz.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

@@ -1,15 +1,17 @@
-#include "libc64/math64.h"
 #include "gfx.h"
+
+#include "libc64/math64.h"
 #if DEBUG_FEATURES
 #include "fault.h"
 #endif
+#include "game.h"
 #include "printf.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "ultra64.h"
 #include "z_lib.h"
-#include "game.h"
-#include "skin_matrix.h"
+
+#include "ultra64.h"
 
 // clang-format off
 Mtx gIdentityMtx = gdSPDefMtx(
