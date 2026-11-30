@@ -5,8 +5,8 @@
 extern "C" {
 #endif
 
-#include "pi.h"
 #include "leoappli.h"
+#include "pi.h"
 
 #if defined(_LANGUAGE_C) || defined(_LANGUAGE_C_PLUS_PLUS)
 

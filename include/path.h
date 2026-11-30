@@ -1,8 +1,9 @@
 #ifndef PATH_H
 #define PATH_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 struct Actor;

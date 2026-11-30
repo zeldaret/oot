@@ -1,13 +1,14 @@
 #ifndef GFX_H
 #define GFX_H
 
-#include "ultra64.h"
-#include "ultra64/gbi.h"
+#include "versions.h"
 #include "alignment.h"
 #include "attributes.h"
 #include "sched.h"
 #include "thga.h"
-#include "versions.h"
+
+#include "ultra64.h"
+#include "ultra64/gbi.h"
 
 #define SCREEN_WIDTH  320
 #define SCREEN_HEIGHT 240

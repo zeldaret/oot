@@ -2,14 +2,14 @@
 #define SCENE_H
 
 #include "avoid_ub.h"
-#include "ultra64.h"
 #include "bgcheck.h"
+#include "command_macros_base.h"
 #include "environment.h"
 #include "light.h"
-#include "z_math.h"
 #include "path.h"
+#include "z_math.h"
 
-#include "command_macros_base.h"
+#include "ultra64.h"
 
 struct GameState;
 struct PlayState;

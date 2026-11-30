@@ -1,8 +1,9 @@
 #ifndef LIBU64_GFXPRINT_H
 #define LIBU64_GFXPRINT_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef struct GfxPrint {
     /* 0x00 */ PrintCallback callback;

@@ -1,8 +1,8 @@
 #ifndef ULTRA64_PIINT_H
 #define ULTRA64_PIINT_H
 
-#include "ultratypes.h"
 #include "pi.h"
+#include "ultratypes.h"
 
 extern OSPiHandle* __osCurrentHandle[];
 extern OSMesgQueue __osPiAccessQueue;

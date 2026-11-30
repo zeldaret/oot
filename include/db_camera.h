@@ -1,9 +1,10 @@
 #ifndef DB_CAMERA_H
 #define DB_CAMERA_H
 
-#include "ultra64.h"
 #include "cutscene.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct Camera;
 

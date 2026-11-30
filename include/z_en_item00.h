@@ -1,8 +1,9 @@
 #ifndef Z_EN_ITEM00_H
 #define Z_EN_ITEM00_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define COLLECTIBLE_DROP_RANDOM_PARAMS(dropTable, params8000) (((dropTable) * 16) | ((params8000) ? 0x8000 : 0))
 

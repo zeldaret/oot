@@ -2,9 +2,10 @@
 #define ANIMATION_H
 
 #include "avoid_ub.h"
-#include "ultra64.h"
 #include "dma.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 struct Actor;

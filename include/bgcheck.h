@@ -1,8 +1,9 @@
 #ifndef BGCHECK_H
 #define BGCHECK_H
 
-#include "ultra64/ultratypes.h"
 #include "z_math.h"
+
+#include "ultra64/ultratypes.h"
 
 struct PlayState;
 struct Actor;

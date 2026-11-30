@@ -1,9 +1,10 @@
 #ifndef MESSAGE_DATA_STATIC_H
 #define MESSAGE_DATA_STATIC_H
 
-#include "ultra64.h"
-#include "message_data_fmt.h"
 #include "versions.h"
+#include "message_data_fmt.h"
+
+#include "ultra64.h"
 
 typedef enum TextBoxType {
     /*  0 */ TEXTBOX_TYPE_BLACK,

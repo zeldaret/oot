@@ -1,9 +1,10 @@
 #ifndef ROOM_H
 #define ROOM_H
 
-#include "ultra64.h"
 #include "dma.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct Input;
 struct PlayState;

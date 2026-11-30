@@ -1,8 +1,9 @@
 #ifndef HORSE_H
 #define HORSE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 struct Actor;

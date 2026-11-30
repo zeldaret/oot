@@ -1,8 +1,9 @@
 #ifndef SEGMENTED_ADDRESS_H
 #define SEGMENTED_ADDRESS_H
 
-#include "ultra64.h"
 #include "stdint.h"
+
+#include "ultra64.h"
 
 extern uintptr_t gSegments[NUM_SEGMENTS];
 

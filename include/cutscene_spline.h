@@ -1,8 +1,9 @@
 #ifndef CUTSCENE_SPLINE_H
 #define CUTSCENE_SPLINE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 union CutsceneCameraPoint;
 

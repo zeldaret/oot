@@ -1,8 +1,9 @@
 #ifndef KALEIDO_MANAGER_H
 #define KALEIDO_MANAGER_H
 
-#include "ultra64.h"
 #include "romfile.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

@@ -1,8 +1,8 @@
 #ifndef ULTRA64_VIINT_H
 #define ULTRA64_VIINT_H
 
-#include "vi.h"
 #include "ultratypes.h"
+#include "vi.h"
 
 #define VI_STATE_MODE_SET           (1 << 0)
 #define VI_STATE_XSCALE_SET         (1 << 1)

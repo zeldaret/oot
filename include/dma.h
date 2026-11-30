@@ -1,9 +1,10 @@
 #ifndef DMA_H
 #define DMA_H
 
-#include "ultra64.h"
 #include "alignment.h"
 #include "romfile.h" // IWYU pragma: export
+
+#include "ultra64.h"
 
 typedef struct DmaRequest {
     /* 0x00 */ uintptr_t    vromAddr; // VROM address (source)

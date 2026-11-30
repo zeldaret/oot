@@ -1,8 +1,9 @@
 #ifndef SFX_SOURCE_H
 #define SFX_SOURCE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

@@ -1,8 +1,9 @@
 #ifndef ANIMATION_LEGACY_H
 #define ANIMATION_LEGACY_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct LegacyLimb {
     /* 0x000 */ Gfx* dList;

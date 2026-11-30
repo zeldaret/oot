@@ -1,9 +1,10 @@
 #ifndef PADMGR_H
 #define PADMGR_H
 
-#include "ultra64.h"
-#include "libu64/pad.h"
 #include "irqmgr.h"
+
+#include "libu64/pad.h"
+#include "ultra64.h"
 
 typedef enum ControllerPakType {
     CONT_PAK_NONE,

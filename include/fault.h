@@ -1,9 +1,10 @@
 #ifndef FAULT_H
 #define FAULT_H
 
+#include "attributes.h"
+
 #include "libu64/debug.h"
 #include "libu64/pad.h"
-#include "attributes.h"
 #include "ultra64.h"
 
 #if !PLATFORM_N64

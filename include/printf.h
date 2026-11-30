@@ -2,6 +2,7 @@
 #define PRINTF_H
 
 #include "terminal.h"
+
 #include "ultra64.h"
 
 // IDO doesn't support variadic macros, but it merely throws a warning for the

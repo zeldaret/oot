@@ -1,8 +1,9 @@
 #ifndef TRANSITION_TRIFORCE_H
 #define TRANSITION_TRIFORCE_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef struct TransitionTriforce {
     /* 0x000 */ Color_RGBA8_u32 color;

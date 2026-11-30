@@ -1,8 +1,8 @@
 #ifndef MESSAGE_DATA_FMT_H
 #define MESSAGE_DATA_FMT_H
 
-#include "save.h" // For highscores
 #include "item.h" // For item ids
+#include "save.h" // For highscores
 #include "sfx.h" // For sfx ids
 
 /*

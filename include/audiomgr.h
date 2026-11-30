@@ -1,8 +1,8 @@
 #ifndef AUDIOMGR_H
 #define AUDIOMGR_H
 
-#include "sched.h"
 #include "audio.h"
+#include "sched.h"
 
 typedef enum AudioMgrActivityLevel {
     /* 0 */ AUDIOMGR_ACTIVITY_LEVEL_ALL,

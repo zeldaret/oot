@@ -1,10 +1,11 @@
 #ifndef Z_LIB_H
 #define Z_LIB_H
 
-#include "stddef.h"
-#include "libu64/pad.h"
-#include "z_math.h"
 #include "color.h"
+#include "stddef.h"
+#include "z_math.h"
+
+#include "libu64/pad.h"
 
 void Lib_MemSet(u8* dest, size_t len, u8 val);
 f32 Math_CosS(s16 angle);

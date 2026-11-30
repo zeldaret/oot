@@ -1,10 +1,11 @@
 #ifndef SAVE_H
 #define SAVE_H
 
-#include "ultra64.h"
 #include "versions.h"
 #include "inventory.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef enum ZTargetSetting {
     /* 0 */ Z_TARGET_SETTING_SWITCH,

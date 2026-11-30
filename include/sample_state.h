@@ -1,9 +1,10 @@
 #ifndef SAMPLE_STATE_H
 #define SAMPLE_STATE_H
 
-#include "ultra64.h"
 #include "game.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 typedef struct SampleState {
     /* 0x0000 */ GameState state;

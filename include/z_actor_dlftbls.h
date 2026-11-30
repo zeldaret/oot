@@ -1,8 +1,8 @@
 #ifndef Z_ACTOR_DLFTBLS_H
 #define Z_ACTOR_DLFTBLS_H
 
-#include "romfile.h"
 #include "actor_profile.h"
+#include "romfile.h"
 
 /**
  * @see ACTOROVL_ALLOC_ABSOLUTE

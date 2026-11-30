@@ -1,9 +1,10 @@
 #ifndef AUDIO_H
 #define AUDIO_H
 
-#include "ultra64.h"
 #include "sequence.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct GfxPrint;
 
