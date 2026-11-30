@@ -1,26 +1,21 @@
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
 #include "audiomgr.h"
 #include "buffers.h"
 #include "controller.h"
+#include "debug.h"
 #include "debug_arena.h"
+#include "dma.h"
 #include "fault.h"
+#include "game.h"
 #include "gfx.h"
 #include "gfxalloc.h"
 #include "idle.h"
 #include "line_numbers.h"
-
-#include "libc64/malloc.h"
-#include "libc64/os_malloc.h"
-#include "libu64/debug.h"
-#include "libu64/gfxprint.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "versions.h"
-#include "debug.h"
-#include "dma.h"
-#include "game.h"
 #include "padmgr.h"
 #include "play_state.h"
 #include "printf.h"
@@ -34,6 +29,11 @@
 #include "vi_mode.h"
 #include "vis.h"
 #include "zelda_arena.h"
+
+#include "libc64/malloc.h"
+#include "libc64/os_malloc.h"
+#include "libu64/debug.h"
+#include "libu64/gfxprint.h"
 
 #pragma increment_block_number "gc-eu:0 gc-eu-mq:0 gc-jp:0 gc-jp-ce:0 gc-jp-mq:0 gc-us:0 gc-us-mq:0"
 

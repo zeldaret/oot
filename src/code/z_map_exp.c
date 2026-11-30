@@ -2,10 +2,10 @@
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "map.h"
+#include "map_mark.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "map_mark.h"
 #include "play_state.h"
 #include "player.h"
 #include "printf.h"

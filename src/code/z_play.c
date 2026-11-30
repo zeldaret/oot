@@ -30,7 +30,6 @@
 #include "light.h"
 #include "line_numbers.h"
 #include "message.h"
-#include "play_state.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif

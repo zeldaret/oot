@@ -1,7 +1,7 @@
+#include "attributes.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "attributes.h"
 #include "play_state.h"
 #include "regs.h"
 #include "sys_matrix.h"

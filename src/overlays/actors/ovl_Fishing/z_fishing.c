@@ -8,6 +8,9 @@
 #include "array_count.h"
 #include "attributes.h"
 #include "audio.h"
+#if PLATFORM_N64
+#include "cic6105.h"
+#endif
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
@@ -37,9 +40,6 @@
 #include "src/overlays/actors/ovl_En_Kanban/z_en_kanban.h"
 
 #include "libc64/math64.h"
-#if PLATFORM_N64
-#include "cic6105.h"
-#endif
 
 #pragma increment_block_number "gc-eu:224 gc-eu-mq:224 gc-jp:224 gc-jp-ce:224 gc-jp-mq:224 gc-us:224 gc-us-mq:224" \
                                "ntsc-1.0:128 ntsc-1.1:128 ntsc-1.2:128 pal-1.0:128 pal-1.1:128"

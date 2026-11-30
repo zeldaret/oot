@@ -1,10 +1,10 @@
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
 #include "letterbox.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "audio.h"
 #include "play_state.h"
 #include "printf.h"
 #include "regs.h"

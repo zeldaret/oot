@@ -1,12 +1,10 @@
+#include "versions.h"
+#include "frame_advance.h"
 #include "gfx.h"
-
-#include "libc64/qrand.h"
+#include "line_numbers.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "versions.h"
-#include "frame_advance.h"
-#include "line_numbers.h"
 #include "play_state.h"
 #include "player.h"
 #include "quake.h"
@@ -40,6 +38,8 @@
 #include "assets/scenes/overworld/spot20/spot20_scene.h"
 
 #include "src/overlays/actors/ovl_Bg_Dodoago/z_bg_dodoago.h"
+
+#include "libc64/qrand.h"
 
 void Scene_DrawConfigDefault(PlayState* play);
 void Scene_DrawConfigHyruleField(PlayState* play);

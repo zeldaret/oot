@@ -1,13 +1,13 @@
 #include "boot.h"
 #include "carthandle.h"
+#if PLATFORM_N64
+#include "cic6105.h"
+#endif
 #include "idle.h"
 #include "is_debug.h"
 #include "segment_symbols.h"
 #include "stack.h"
 #include "stackcheck.h"
-#if PLATFORM_N64
-#include "cic6105.h"
-#endif
 #include "thread.h"
 #include "z_locale.h"
 

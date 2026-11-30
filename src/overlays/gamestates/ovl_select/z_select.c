@@ -12,9 +12,6 @@
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "map_select_state.h"
-
-#include "libc64/qrand.h"
-#include "libu64/gfxprint.h"
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
@@ -31,6 +28,8 @@
 #include "terminal.h"
 #include "translation.h"
 
+#include "libc64/qrand.h"
+#include "libu64/gfxprint.h"
 #include "ultra64.h"
 
 void MapSelect_LoadTitle(MapSelectState* this) {

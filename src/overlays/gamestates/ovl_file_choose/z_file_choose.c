@@ -1,5 +1,8 @@
+#include "versions.h"
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
+#include "environment.h"
 #include "file_select.h"
 #include "file_select_state.h"
 #include "gfx.h"
@@ -12,9 +15,6 @@
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "versions.h"
-#include "audio.h"
-#include "environment.h"
 #include "play_state.h"
 #include "printf.h"
 #include "regs.h"
