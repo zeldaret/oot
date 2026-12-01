@@ -382,7 +382,7 @@ void Lights_DrawGlow(PlayState* play) {
             LightPoint* params = &node->info->params.point;
 
             if (params->drawGlow) {
-                f32 scale = SQ(params->radius) * 0.0000026f;
+                f32 scale = SQ(params->radius) * 2.6e-6f;
 
                 gDPSetPrimColor(POLY_XLU_DISP++, 0, 0, params->color[0], params->color[1], params->color[2], 50);
                 Matrix_Translate(params->x, params->y, params->z, MTXMODE_NEW);
