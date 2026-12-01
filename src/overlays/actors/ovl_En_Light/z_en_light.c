@@ -171,8 +171,8 @@ void EnLight_Update_ToggleFlame(Actor* thisx, PlayState* play) {
     intensity = (Rand_ZeroOne() * 0.5f) + 0.5f;
     // The radius parameter may be too large to look nice for candle flames
     Lights_PointSetColorAndRadius(&this->lightInfo, (flameParams->primColor.r * intensity),
-                                  (flameParams->primColor.g * intensity),
-                                  (flameParams->primColor.b * intensity), 300.0f * normScale);
+                                  (flameParams->primColor.g * intensity), (flameParams->primColor.b * intensity),
+                                  300.0f * normScale);
     EnLight_UpdatePosRot(this, play);
 
     //! @bug: The torch crackling sound effect will still play even when the flame has disappeared
