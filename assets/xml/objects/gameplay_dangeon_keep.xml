@@ -5,7 +5,7 @@
         <Array Name="gUnusedCandleVtx" Count="4" Offset="0x400">
             <Vtx/>
         </Array>
-        <DList Name="gUnusedCandleDL" Offset="0x440"/>
+        <DList Name="gCandleFlameDL" Offset="0x440"/>
         <Array Name="gBrownFragmentVtx" Count="3" Offset="0x500">
             <Vtx/>
         </Array>
