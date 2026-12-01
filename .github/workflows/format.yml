@@ -11,12 +11,12 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout reposistory
+      - name: Checkout repository
         uses: actions/checkout@v6
 
       - name: Install package requirements
         run: |
-          sudo apt-get install -y python3 clang-format-14 clang-tidy-14
+          sudo apt-get install -y python3 clang-format-19 clang-tidy-19
 
       - name: Check formatting
         run: python3 tools/check_format.py
