@@ -79,8 +79,8 @@
 #include <stddef.h>
 #include <stdint.h>
 
-#pragma increment_block_number "gc-eu:164 gc-eu-mq:164 gc-jp:164 gc-jp-ce:164 gc-jp-mq:164 gc-us:164 gc-us-mq:164" \
-                               "ique-cn:164 ntsc-1.0:40 ntsc-1.1:40 ntsc-1.2:40 pal-1.0:40 pal-1.1:40"
+#pragma increment_block_number "gc-eu:165 gc-eu-mq:165 gc-jp:165 gc-jp-ce:165 gc-jp-mq:165 gc-us:165 gc-us-mq:165" \
+                               "ique-cn:165 ntsc-1.0:164 ntsc-1.1:164 ntsc-1.2:164 pal-1.0:164 pal-1.1:164"
 
 TransitionTile gTransitionTile;
 s32 gTransitionTileState;
