@@ -1320,10 +1320,10 @@ void EnBb_Draw(Actor* thisx, PlayState* play) {
                 //! @bug Actor_SetColorFilter crash.
                 //! When a White Bubble is hit with a Fire Arrow or Din's Fire, EnBb_CollisionCheck will set
                 //! fireIceTimer without calling Actor_SetColorFilter to set colorFilterTimer and colorFilterParams.
-                //! When that happens, incrementing colorFilterTimer here can enable to the color filter,
+                //! When that happens, incrementing colorFilterTimer here can enable the color filter,
                 //! which leads to a divide-by-zero error due to colorFilterParams being zero, crashing the game.
                 //!
-                //! Incrementing colorFilterTimer here isn't enough to trigger the crash on it's own, because
+                //! Incrementing colorFilterTimer here isn't enough to trigger the crash on its own, because
                 //! Actor_UpdateAll decrements colorFilterTimer back to 0. However, the decrement is conditional to
                 //! Actor.update being called. As such, actions like casting Din's Fire that block Actor.update from
                 //! being called will cause colorFilterTimer to stay at 1 when Actor_Draw is called, trigering the

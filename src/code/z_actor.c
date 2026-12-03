@@ -4202,6 +4202,7 @@ void func_8003424C(PlayState* play, Vec3f* arg1) {
 
 /**
  * Configures the actor to be drawn with a color filter.
+ *
  * @param actor the actor to update.
  * @param colorFlag assigns the color
  * @param colorIntensityMax the target color intensity to display. Valid range between 0 and 255, though the least

@@ -539,12 +539,12 @@ void BgHakaTrap_Draw(Actor* thisx, PlayState* play) {
         gShadowTempleGuillotineDL,     gShadowTempleSpikedCrusherDL, gShadowTempleSpikedWallEastDL,
         gShadowTempleSpikedWallWestDL, gShadowTempleFanBladeDL,
     };
-    static Color_RGBA8 sFogBlack = { 0, 0, 0, 0 };
+    static Color_RGBA8 sColorBlack = { 0, 0, 0, 0 };
     BgHakaTrap* this = (BgHakaTrap*)thisx;
     STACK_PAD(s32);
 
     if (this->actionFunc == BgHakaTrap_SpikedWall_Burn) {
-        EffSsDead_ApplyColorFilterOpa1(play, &sFogBlack, this->timer + 20, 40);
+        EffSsDead_ApplyColorFilterOpa1(play, &sColorBlack, this->timer + 20, 40);
     }
     Gfx_DrawDListOpa(play, sDisplayLists[this->dyna.actor.params]);
     if (this->actionFunc == BgHakaTrap_SpikedWall_CloseIn) {

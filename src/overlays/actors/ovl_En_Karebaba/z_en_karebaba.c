@@ -470,7 +470,7 @@ void EnKarebaba_DrawCenterShadow(EnKarebaba* this, PlayState* play) {
 }
 
 void EnKarebaba_Draw(Actor* thisx, PlayState* play) {
-    static Color_RGBA8 sFogBlack = { 0, 0, 0, 0 };
+    static Color_RGBA8 sColorBlack = { 0, 0, 0, 0 };
     static Gfx* sDisplayLists[] = { gDekubabaStem0DL, gDekubabaStem1DL, gDekubabaStem2DL };
     static Vec3f sZeroVec = { 0.0f, 0.0f, 0.0f };
     EnKarebaba* this = (EnKarebaba*)thisx;
@@ -489,7 +489,7 @@ void EnKarebaba_Draw(Actor* thisx, PlayState* play) {
             gSPDisplayList(POLY_OPA_DISP++, gDekubabaDekuStickDL);
         }
     } else if (this->actionFunc != EnKarebaba_Dead) {
-        EffSsDead_ApplyColorFilterOpa1(play, &sFogBlack, 1, 2);
+        EffSsDead_ApplyColorFilterOpa1(play, &sColorBlack, 1, 2);
         SkelAnime_DrawOpa(play, this->skelAnime.skeleton, this->skelAnime.jointTable, NULL, NULL, NULL);
         Matrix_Translate(this->actor.world.pos.x, this->actor.world.pos.y, this->actor.world.pos.z, MTXMODE_NEW);
 
@@ -521,7 +521,7 @@ void EnKarebaba_Draw(Actor* thisx, PlayState* play) {
         EffSsDead_RestoreEnvironmentFogOpa(play);
     }
 
-    EffSsDead_ApplyColorFilterOpa1(play, &sFogBlack, 1, 2);
+    EffSsDead_ApplyColorFilterOpa1(play, &sColorBlack, 1, 2);
     Matrix_Translate(this->actor.home.pos.x, this->actor.home.pos.y, this->actor.home.pos.z, MTXMODE_NEW);
 
     if (this->actionFunc != EnKarebaba_Grow) {

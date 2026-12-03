@@ -13,14 +13,14 @@
 /**
  * Generates fog display list commands to apply a "color filter" effect on an actor to be drawn to POLY_OPA_DISP.
  * Uses the abs(cos(x)) curve to manipulate fog distance, over the range 0 to 180 degrees, allowing for looping.
- * @param play
+ *
  * @param color the fog color to apply. If NULL, red will be used as a default.
- * @param step the curve sample point (mapped across 0 to stepRange) which controls the fog distance. This changes the
- * strength of the "color filter", where a value of `stepRange`/2 is weakest and the extremes of 0 and `stepRange` are
+ * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
+ * strength of the "color filter", where a value of `valueRange`/2 is weakest and the extremes of 0 and `valueRange` are
  * strongest.
- * @param stepRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied.
  */
-void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 step, s16 stepRange) {
+void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
     f32 absCos;
@@ -28,7 +28,7 @@ void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 ste
     OPEN_DISPS(play->state.gfxCtx, "../z_eff_ss_dead.c", 113);
 
     displayListHead = POLY_OPA_DISP;
-    cos = Math_CosS((0x8000 / stepRange) * step);
+    cos = Math_CosS((0x8000 / valueRange) * value);
     absCos = ABS(cos);
 
     gDPPipeSync(displayListHead++);
@@ -49,26 +49,26 @@ void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 ste
 /**
  * Generates fog display list commands to apply a "color filter" effect on an actor to be drawn to POLY_OPA_DISP.
  * Uses the abs(cos(x)) curve to manipulate fog distance, over the range 0 to 90 degrees.
- * @param play
+ *
  * @param color the fog color to apply.
- * @param step the curve sample point (mapped across 0 to stepRange) which controls the fog distance. This changes the
- * strength of the "color filter", where a value of `stepRange` is weakest and strengthens as you approach 0.
- * @param stepRange the range of values that can be applied.
+ * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
+ * strength of the "color filter", where a value of `valueRange` is weakest and strengthens as you approach 0.
+ * @param valueRange the range of values that can be applied.
  */
-void EffSsDead_ApplyColorFilterOpa2(PlayState* play, Color_RGBA8* color, s16 step, s16 stepRange) {
+void EffSsDead_ApplyColorFilterOpa2(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     Gfx* displayListHead;
     f32 cos;
 
 #if PLATFORM_GC
     // Bugfix to avoid a division by zero error
-    if (stepRange == 0) {
+    if (valueRange == 0) {
         return;
     }
 #endif
 
     OPEN_DISPS(play->state.gfxCtx, "../z_eff_ss_dead.c", 141);
 
-    cos = Math_CosS((0x4000 / stepRange) * step);
+    cos = Math_CosS((0x4000 / valueRange) * value);
     displayListHead = POLY_OPA_DISP;
 
     gDPPipeSync(displayListHead++);
@@ -82,7 +82,6 @@ void EffSsDead_ApplyColorFilterOpa2(PlayState* play, Color_RGBA8* color, s16 ste
 
 /**
  * Restores the fog settings back to the current environment settings on POLY_OPA_DISP
- * @param play
  */
 void EffSsDead_RestoreEnvironmentFogOpa(PlayState* play) {
     STACK_PAD(s32);
@@ -98,14 +97,14 @@ void EffSsDead_RestoreEnvironmentFogOpa(PlayState* play) {
 /**
  * Generates fog display list commands to apply a "color filter" effect on an actor to be drawn to POLY_XLU_DISP.
  * Uses the abs(cos(x)) curve to manipulate fog distance, over the range 0 to 180 degrees, allowing for looping.
- * @param play
+ *
  * @param color the fog color to apply. If NULL, red will be used as a default.
- * @param step the curve sample point (mapped across 0 to stepRange) which controls the fog distance. This changes the
- * strength of the "color filter", where a value of `stepRange`/2 is weakest and the extremes of 0 or `stepRange` are
+ * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
+ * strength of the "color filter", where a value of `valueRange`/2 is weakest and the extremes of 0 or `valueRange` are
  * strongest.
- * @param stepRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied.
  */
-void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 step, s16 stepRange) {
+void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
     f32 absCos;
@@ -113,7 +112,7 @@ void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 ste
     OPEN_DISPS(play->state.gfxCtx, "../z_eff_ss_dead.c", 178);
 
     displayListHead = POLY_XLU_DISP;
-    cos = Math_CosS((0x8000 / stepRange) * step);
+    cos = Math_CosS((0x8000 / valueRange) * value);
     absCos = ABS(cos);
 
     gDPPipeSync(displayListHead++);
@@ -134,20 +133,20 @@ void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 ste
 /**
  * Generates fog display list commands to apply a "color filter" effect on an actor to be drawn to POLY_XLU_DISP.
  * Uses the abs(cos(x)) curve to manipulate fog distance, over the range 0 to 90 degrees.
- * @param play
+ *
  * @param color the fog color to apply.
- * @param step the curve sample point (mapped across 0 to stepRange) which controls the fog distance. This changes the
- * strength of the "color filter", where a value of `stepRange` is weakest and strengthens as you approach 0.
- * @param stepRange the range of values that can be applied.
+ * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
+ * strength of the "color filter", where a value of `valueRange` is weakest and strengthens as you approach 0.
+ * @param valueRange the range of values that can be applied.
  */
-void EffSsDead_ApplyColorFilterXlu2(PlayState* play, Color_RGBA8* color, s16 step, s16 stepRange) {
+void EffSsDead_ApplyColorFilterXlu2(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
 
     OPEN_DISPS(play->state.gfxCtx, "../z_eff_ss_dead.c", 201);
 
     displayListHead = POLY_XLU_DISP;
-    cos = Math_CosS((0x4000 / stepRange) * step);
+    cos = Math_CosS((0x4000 / valueRange) * value);
 
     gDPPipeSync(displayListHead++);
     gDPSetFogColor(displayListHead++, color->r, color->g, color->b, color->a);
@@ -160,7 +159,6 @@ void EffSsDead_ApplyColorFilterXlu2(PlayState* play, Color_RGBA8* color, s16 ste
 
 /**
  * Restores the fog settings back to the current environment settings on POLY_XLU_DISP
- * @param play
  */
 void EffSsDead_RestoreEnvironmentFogXlu(PlayState* play) {
     STACK_PAD(s32);
