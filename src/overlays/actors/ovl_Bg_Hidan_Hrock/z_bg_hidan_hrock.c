@@ -4,14 +4,13 @@
  * Description: Huge stone spike platform (Fire Temple)
  */
 
-#include "z_bg_hidan_hrock.h"
-
 #include "array_count.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rumble.h"
 #include "sfx.h"
+#include "z_bg_hidan_hrock.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 

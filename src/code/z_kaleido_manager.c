@@ -1,12 +1,13 @@
-#include "libu64/debug.h"
-#include "libu64/overlay.h"
 #include "array_count.h"
 #include "kaleido_manager.h"
+#include "play_state.h"
 #include "printf.h"
 #include "segment_symbols.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
+
+#include "libu64/debug.h"
+#include "libu64/overlay.h"
 
 #define KALEIDO_OVERLAY(name, nameString)                                                              \
     {                                                                                                  \

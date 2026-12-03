@@ -4,11 +4,10 @@
  * Description: An unused stone cube
  */
 
-#include "z_en_pu_box.h"
-
-#include "sfx.h"
-#include "z_lib.h"
 #include "play_state.h"
+#include "sfx.h"
+#include "z_en_pu_box.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_pu_box/object_pu_box.h"
 

@@ -4,18 +4,17 @@
  * Description: Magic Vortex in Silver Gauntlets Cutscene
  */
 
-#include "z_demo_ext.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "sfx.h"
+#include "skin.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "skin.h"
+#include "z_demo_ext.h"
 
 #include "assets/objects/object_fhg/object_fhg.h"
 

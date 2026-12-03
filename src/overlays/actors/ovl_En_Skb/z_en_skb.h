@@ -1,10 +1,11 @@
 #ifndef Z_EN_SKB_H
 #define Z_EN_SKB_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_skb/object_skb.h"
+
+#include "ultra64.h"
 
 struct EnSkb;
 

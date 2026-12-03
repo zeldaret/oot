@@ -4,24 +4,25 @@
  * Description: Water Temple bombable walls
  */
 
-#include "z_bg_mizu_bwall.h"
-#include "src/overlays/actors/ovl_Bg_Mizu_Water/z_bg_mizu_water.h"
-
-#include "attributes.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mizu_bwall.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_mizu_objects/object_mizu_objects.h"
+
+#include "src/overlays/actors/ovl_Bg_Mizu_Water/z_bg_mizu_water.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

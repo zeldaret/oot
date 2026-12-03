@@ -1,22 +1,22 @@
-#include "z_en_ge1.h"
-
-#include "libu64/debug.h"
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "horse.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "z_lib.h"
-#include "face_reaction.h"
-#include "horse.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 #include "translation.h"
+#include "z_en_ge1.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_ge1/object_ge1.h"
+
+#include "libu64/debug.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

@@ -1,10 +1,11 @@
 #ifndef SFX_H
 #define SFX_H
 
-#include "ultra64.h"
 #include "versions.h"
-#include "z_math.h"
 #include "assert.h"
+#include "z_math.h"
+
+#include "ultra64.h"
 
 #define MAX_CHANNELS_PER_BANK 3
 

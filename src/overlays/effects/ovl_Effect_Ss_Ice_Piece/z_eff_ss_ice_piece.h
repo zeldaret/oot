@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_ICE_PIECE_H
 #define Z_EFF_SS_ICE_PIECE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsIcePieceInitParams {
     /* 0x00 */ Vec3f pos;

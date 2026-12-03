@@ -1,7 +1,8 @@
-#include "sys_debug_controller.h"
-#include "stdbool.h"
-#include "ultra64/ultratypes.h"
 #include "padmgr.h"
+#include "stdbool.h"
+#include "sys_debug_controller.h"
+
+#include "ultra64/ultratypes.h"
 
 u32 gIsCtrlr2Valid = false;
 

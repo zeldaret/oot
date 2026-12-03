@@ -1,10 +1,11 @@
 #ifndef Z_EN_KAREBABA_H
 #define Z_EN_KAREBABA_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_dekubaba/object_dekubaba.h"
+
+#include "ultra64.h"
 
 struct EnKarebaba;
 

@@ -1,8 +1,9 @@
 #ifndef Z_BOSS_GANON2_H
 #define Z_BOSS_GANON2_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BossGanon2;
 

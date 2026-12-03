@@ -12,9 +12,9 @@
  *
  * @note Original filename is likely sys_vibrate.c or similar as it is ordered after sys_ucode.c
  */
-#include "rumble.h"
 #include "attributes.h"
 #include "padmgr.h"
+#include "rumble.h"
 
 /**
  * Rumble manager update, runs on Vertical Retrace on the padmgr thread.

@@ -4,35 +4,36 @@
  * Description: Bongo Bongo
  */
 
-#include "z_boss_sst.h"
-#include "src/overlays/actors/ovl_Bg_Sst_Floor/z_bg_sst_floor.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
+#include "versions.h"
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "rumble.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
-#include "versions.h"
+#include "z_boss_sst.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-#include "skin_matrix.h"
 
-#include "assets/objects/object_sst/object_sst.h"
 #include "assets/objects/gameplay_keep/gameplay_keep_0x173D0.h"
+#include "assets/objects/object_sst/object_sst.h"
+
+#include "src/overlays/actors/ovl_Bg_Sst_Floor/z_bg_sst_floor.h"
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+
+#include "libc64/qrand.h"
 
 #pragma increment_block_number "gc-eu:0 gc-eu-mq:0 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
                                "ique-cn:128 ntsc-1.0:128 ntsc-1.1:128 ntsc-1.2:128 pal-1.0:128 pal-1.1:128"

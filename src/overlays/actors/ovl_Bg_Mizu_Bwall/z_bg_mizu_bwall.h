@@ -1,8 +1,9 @@
 #ifndef Z_BG_MIZU_BWALL_H
 #define Z_BG_MIZU_BWALL_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgMizuBwall;
 

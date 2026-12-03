@@ -4,27 +4,27 @@
  * Description: Dark Link
  */
 
+#include "versions.h"
+#include "audio.h"
+#include "controller.h"
+#include "effect.h"
+#include "gfx.h"
+#include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "rand.h"
+#include "save.h"
+#include "sequence.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_en_item00.h"
 #include "z_en_torch2.h"
+#include "z_lib.h"
+
+#include "assets/objects/object_torch2/object_torch2.h"
 
 #include "libc64/qrand.h"
 #include "libu64/pad.h"
-#include "controller.h"
-#include "gfx.h"
-#include "gfx_setupdl.h"
-#include "rand.h"
-#include "sfx.h"
-#include "sequence.h"
-#include "stack_pad.h"
-#include "versions.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
-
-#include "assets/objects/object_torch2/object_torch2.h"
 
 #pragma increment_block_number "ique-cn:128"
 

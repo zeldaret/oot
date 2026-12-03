@@ -1,8 +1,9 @@
 #ifndef OBJECT_H
 #define OBJECT_H
 
-#include "ultra64.h"
 #include "dma.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

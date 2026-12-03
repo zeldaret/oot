@@ -1,8 +1,9 @@
 #ifndef Z_BG_HAKA_MEGANEBG_H
 #define Z_BG_HAKA_MEGANEBG_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgHakaMeganeBGType {
     /* 0 */ BGHAKAMEGANEBG_TYPE_HIDDEN_MOVING_PLATFORM,

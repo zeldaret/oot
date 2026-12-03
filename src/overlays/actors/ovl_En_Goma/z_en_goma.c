@@ -4,27 +4,28 @@
  * Description: Gohma Larva
  */
 
+#include "effect.h"
+#include "gfx.h"
+#include "gfx_setupdl.h"
+#include "ichain.h"
+#include "play_state.h"
+#include "player.h"
+#include "rand.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
 #include "z_en_goma.h"
+#include "z_en_item00.h"
+#include "z_lib.h"
+
+#include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
+#include "assets/objects/object_gol/object_gol.h"
+
 #include "src/overlays/actors/ovl_Boss_Goma/z_boss_goma.h"
 #include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
 
 #include "libc64/math64.h"
 #include "libc64/qrand.h"
-#include "gfx.h"
-#include "gfx_setupdl.h"
-#include "ichain.h"
-#include "rand.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-
-#include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
-#include "assets/objects/object_gol/object_gol.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

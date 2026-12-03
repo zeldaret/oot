@@ -4,11 +4,10 @@
  * Description: Grave Flower
  */
 
-#include "z_obj_hana.h"
-
 #include "ichain.h"
 #include "play_state.h"
 #include "save.h"
+#include "z_obj_hana.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
 

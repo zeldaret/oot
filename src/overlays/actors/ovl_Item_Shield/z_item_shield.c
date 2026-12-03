@@ -4,11 +4,13 @@
  * Description: Deku Shield
  */
 
-#include "z_item_shield.h"
-
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "item.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
@@ -16,11 +18,8 @@
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "terminal.h"
+#include "z_item_shield.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "item.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_link_child/object_link_child.h"
 

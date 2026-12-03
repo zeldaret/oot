@@ -4,18 +4,18 @@
  * Description: Haggling townspeople
  */
 
-#include "z_en_mu.h"
-
-#include "libc64/qrand.h"
-#include "gfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "face_reaction.h"
+#include "gfx.h"
 #include "play_state.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_mu.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_mu/object_mu.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

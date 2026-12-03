@@ -1,17 +1,17 @@
-#include "z_kaleido_scope.h"
-
-#include "libu64/gfxprint.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "gfxalloc.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_kaleido_scope.h"
 
 #include "assets/textures/parameter_static/parameter_static.h"
+
+#include "libu64/gfxprint.h"
 
 typedef enum DebugSection {
     /* 0x00 */ SECTION_RUPEES,

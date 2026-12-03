@@ -4,20 +4,19 @@
  * Description: Switches Inside Lord Jabu-Jabu
  */
 
-#include "z_bg_bdan_switch.h"
-
 #include "array_count.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rumble.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_bdan_switch.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_bdan_objects/object_bdan_objects.h"
 

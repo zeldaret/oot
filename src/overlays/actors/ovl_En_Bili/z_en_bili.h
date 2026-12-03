@@ -1,10 +1,11 @@
 #ifndef Z_EN_BILI_H
 #define Z_EN_BILI_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_bl/object_bl.h"
+
+#include "ultra64.h"
 
 typedef enum EnBiliType {
     EN_BILI_TYPE_NORMAL = -1,

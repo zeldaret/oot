@@ -4,17 +4,17 @@
  * Description: Cluster of cucco chicks. Unfinished.
  */
 
-#include "z_en_nwc.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_nwc.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_nwc/object_nwc.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

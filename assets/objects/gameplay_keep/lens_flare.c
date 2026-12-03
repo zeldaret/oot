@@ -1,5 +1,5 @@
-#include "lens_flare.h"
 #include "gfx.h"
+#include "lens_flare.h"
 
 u64 gLensFlareCircleTex[TEX_LEN(u64, gLensFlareCircleTex_WIDTH, gLensFlareCircleTex_HEIGHT, 4)] = {
 #include "assets/objects/gameplay_keep/gLensFlareCircleTex.i4.inc.c"

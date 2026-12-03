@@ -4,25 +4,24 @@
  * Description: Medi-Goron
  */
 
-#include "z_en_gm.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_en_gm.h"
 
-#include "assets/objects/object_oF1d_map/object_oF1d_map.h"
 #include "assets/objects/object_gm/object_gm.h"
+#include "assets/objects/object_oF1d_map/object_oF1d_map.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

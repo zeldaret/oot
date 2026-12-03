@@ -1,6 +1,7 @@
 #include "alignment.h"
-#include "ultra64.h"
 #include "audio.h"
+
+#include "ultra64.h"
 
 // clang-format off
 ALIGNED(16) s16 gSawtoothWaveSample[] = {

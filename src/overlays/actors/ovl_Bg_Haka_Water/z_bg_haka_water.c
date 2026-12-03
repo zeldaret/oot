@@ -4,16 +4,15 @@
  * Description: Bottom of the Well water level changer
  */
 
-#include "z_bg_haka_water.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_haka_water.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hakach_objects/object_hakach_objects.h"
 

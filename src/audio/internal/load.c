@@ -2,15 +2,16 @@
  * Original Filename: system.c
  */
 
+#include "versions.h"
 #include "alignment.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "buffers.h"
 #include "segment_symbols.h"
 #include "stack_pad.h"
+
 #include "ultra64.h"
-#include "versions.h"
-#include "audio.h"
 
 #define MK_ASYNC_MSG(retData, tableType, id, loadStatus) \
     (((retData) << 24) | ((tableType) << 16) | ((id) << 8) | (loadStatus))

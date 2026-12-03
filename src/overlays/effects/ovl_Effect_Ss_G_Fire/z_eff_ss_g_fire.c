@@ -4,11 +4,10 @@
  * Description: Flame Footprints
  */
 
-#include "z_eff_ss_g_fire.h"
-
-#include "segmented_address.h"
 #include "effect.h"
 #include "play_state.h"
+#include "segmented_address.h"
+#include "z_eff_ss_g_fire.h"
 
 #include "assets/objects/gameplay_keep/eff_fire_footprint.h"
 

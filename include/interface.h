@@ -1,9 +1,10 @@
 #ifndef INTERFACE_H
 #define INTERFACE_H
 
-#include "ultra64.h"
 #include "dma.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

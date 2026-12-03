@@ -1,10 +1,11 @@
 #ifndef Z_EN_DEKUBABA_H
 #define Z_EN_DEKUBABA_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_dekubaba/object_dekubaba.h"
+
+#include "ultra64.h"
 
 typedef enum EnDekubabaType {
     EN_DEKUBABA_TYPE_NORMAL,

@@ -1,8 +1,8 @@
+#include "debug_display.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sys_matrix.h"
 #include "play_state.h"
-#include "debug_display.h"
+#include "sys_matrix.h"
 
 #include "assets/objects/gameplay_keep/debug_models.h"
 

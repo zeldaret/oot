@@ -4,21 +4,21 @@
  * Description: Fragments. Appearance is determined by the supplied display list.
  */
 
-#include "z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
-#include "libu64/debug.h"
+#include "versions.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "line_numbers.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "versions.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
+#include "libu64/debug.h"
 
 #define rReg0 regs[0]
 #define rGravity regs[1]

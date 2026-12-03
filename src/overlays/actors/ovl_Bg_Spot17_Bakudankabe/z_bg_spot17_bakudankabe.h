@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT17_BAKUDANKABE_H
 #define Z_BG_SPOT17_BAKUDANKABE_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgSpot17Bakudankabe;
 

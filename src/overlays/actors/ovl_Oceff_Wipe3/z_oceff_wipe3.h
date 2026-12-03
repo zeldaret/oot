@@ -1,8 +1,9 @@
 #ifndef Z_OCEFF_WIPE3_H
 #define Z_OCEFF_WIPE3_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct OceffWipe3;
 

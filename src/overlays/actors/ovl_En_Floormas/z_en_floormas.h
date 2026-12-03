@@ -1,8 +1,9 @@
 #ifndef Z_EN_FLOORMAS_H
 #define Z_EN_FLOORMAS_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef struct EnFloormas EnFloormas;
 

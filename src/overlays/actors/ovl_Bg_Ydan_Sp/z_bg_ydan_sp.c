@@ -4,24 +4,24 @@
  * Description: Webs
  */
 
-#include "z_bg_ydan_sp.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "sys_matrix.h"
+#include "z_bg_ydan_sp.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_ydan_objects/object_ydan_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

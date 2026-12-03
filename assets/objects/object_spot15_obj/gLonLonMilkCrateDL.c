@@ -1,5 +1,5 @@
-#include "object_spot15_obj.h"
 #include "gfx.h"
+#include "object_spot15_obj.h"
 
 Vtx gLonLonMilkCrateVtx[] = {
 #include "assets/objects/object_spot15_obj/gLonLonMilkCrateVtx.inc.c"

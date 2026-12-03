@@ -1,34 +1,36 @@
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
+#include "cutscene_spline.h"
 #include "db_camera.h"
+#include "debug.h"
 #include "gfx.h"
 #include "letterbox.h"
+#include "olib.h"
 #include "one_point_cutscene.h"
-#include "quake.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "quake.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "terminal.h"
 #include "translation.h"
-#include "ultra64.h"
 #include "z_lib.h"
 #include "zelda_arena.h"
-#include "audio.h"
-#include "cutscene_spline.h"
-#include "debug.h"
-#include "olib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+
 #include "src/overlays/actors/ovl_En_Horse/z_en_horse.h"
 
-#pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
-                               "ique-cn:64 ntsc-1.0:128 ntsc-1.1:128 ntsc-1.2:128 pal-1.0:128 pal-1.1:128"
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
+#include "ultra64.h"
+
+#pragma increment_block_number "gc-eu:64 gc-eu-mq:64 gc-jp:64 gc-jp-ce:64 gc-jp-mq:64 gc-us:64 gc-us-mq:64 ique-cn:64" \
+                               "ntsc-1.0:128 ntsc-1.1:128 ntsc-1.2:128 pal-1.0:128 pal-1.1:128"
 
 s16 Camera_RequestSettingImpl(Camera* camera, s16 requestedSetting, s16 flags);
 s32 Camera_RequestModeImpl(Camera* camera, s16 requestedMode, u8 forceModeChange);
@@ -3661,7 +3663,7 @@ s32 Camera_KeepOn3(Camera* camera) {
 }
 
 #pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
-                               "ique-cn:128 ntsc-1.0:72 ntsc-1.1:72 ntsc-1.2:72 pal-1.0:72 pal-1.1:72"
+                               "ique-cn:128 ntsc-1.0:70 ntsc-1.1:70 ntsc-1.2:70 pal-1.0:70 pal-1.1:70"
 
 s32 Camera_KeepOn4(Camera* camera) {
     static Vec3f sAtTarget;

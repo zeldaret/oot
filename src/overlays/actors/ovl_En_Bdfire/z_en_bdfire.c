@@ -4,23 +4,24 @@
  * Description: King Dodongo's Fire Breath
  */
 
-#include "z_en_bdfire.h"
-#include "src/overlays/actors/ovl_Boss_Dodongo/z_boss_dodongo.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_bdfire.h"
 #include "z_lib.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_kingdodongo/object_kingdodongo.h"
+
+#include "src/overlays/actors/ovl_Boss_Dodongo/z_boss_dodongo.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

@@ -1,6 +1,7 @@
-#include "libc64/sprintf.h"
 #include "stdarg.h"
 #include "string.h"
+
+#include "libc64/sprintf.h"
 #include "ultra64/xstdio.h"
 
 #if PLATFORM_N64

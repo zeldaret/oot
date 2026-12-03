@@ -4,20 +4,19 @@
  * Description: Master Sword (Contains Cutscenes)
  */
 
-#include "z_bg_toki_swd.h"
-
+#include "cutscene_flags.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "cutscene_flags.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_bg_toki_swd.h"
 
 #include "assets/objects/object_toki_objects/object_toki_objects.h"
 

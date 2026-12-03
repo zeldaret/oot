@@ -4,19 +4,18 @@
  * Description: Bongo Bongo's drum
  */
 
-#include "z_bg_sst_floor.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_sst_floor.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_sst/object_sst.h"
 

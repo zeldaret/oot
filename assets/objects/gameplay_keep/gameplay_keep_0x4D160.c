@@ -1,7 +1,7 @@
 #include "gameplay_keep_0x4D160.h"
-#include "sun_textures.h"
-#include "sun_evening_textures.h"
 #include "gfx.h"
+#include "sun_evening_textures.h"
+#include "sun_textures.h"
 
 Gfx gKokiriDustMoteMaterialDL[9] = {
 #include "assets/objects/gameplay_keep/gKokiriDustMoteMaterialDL.inc.c"

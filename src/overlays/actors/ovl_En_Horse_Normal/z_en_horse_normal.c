@@ -4,28 +4,28 @@
  * Description: Non-rideable horses (Lon Lon Ranch and Stable)
  */
 
-#include "z_en_horse_normal.h"
-
-#include "attributes.h"
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 #include "skin.h"
 #include "skin_matrix.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_horse_normal.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/shadow_horse.h"
 #include "assets/objects/object_horse_normal/object_horse_normal.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

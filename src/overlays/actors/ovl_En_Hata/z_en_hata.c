@@ -4,19 +4,19 @@
  * Description: Wooden post with red cloth
  */
 
-#include "z_en_hata.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "rand.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_hata.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hata/object_hata.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

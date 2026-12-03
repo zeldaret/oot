@@ -1,19 +1,19 @@
-#include "z_arms_hook.h"
-
 #include "attributes.h"
-#include "libc64/math64.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_arms_hook.h"
 #include "z_lib.h"
 
 #include "assets/objects/object_link_boy/object_link_boy.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

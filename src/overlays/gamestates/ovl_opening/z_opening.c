@@ -4,15 +4,15 @@
  * Description: Initializes the game into the title screen
  */
 
-#include "gfx.h"
 #include "attributes.h"
-#include "regs.h"
-#include "sys_matrix.h"
-#include "title_setup_state.h"
 #include "game.h"
+#include "gfx.h"
 #include "play_state.h"
+#include "regs.h"
 #include "save.h"
 #include "sram.h"
+#include "sys_matrix.h"
+#include "title_setup_state.h"
 #include "view.h"
 
 void TitleSetup_SetupTitleScreen(TitleSetupState* this) {

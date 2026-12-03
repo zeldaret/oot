@@ -4,24 +4,25 @@
  * Description: Flying pot enemy
  */
 
-#include "z_en_tubo_trap.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_tubo_trap.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

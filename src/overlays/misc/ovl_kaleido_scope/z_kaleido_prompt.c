@@ -1,9 +1,9 @@
+#include "play_state.h"
+#include "regs.h"
+#include "sfx.h"
 #include "z_kaleido_scope.h"
 
 #include "libu64/pad.h"
-#include "regs.h"
-#include "sfx.h"
-#include "play_state.h"
 
 static s16 sKaleidoPromptCursorAlphaVals[] = { 100, 255 };
 

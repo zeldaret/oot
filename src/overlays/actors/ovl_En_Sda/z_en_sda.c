@@ -4,17 +4,16 @@
  * Description: Dynamic shadow for Link
  */
 
-#include "z_en_sda.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_en_sda.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

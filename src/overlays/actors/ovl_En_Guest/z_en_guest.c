@@ -4,25 +4,24 @@
  * Description: Happy Mask Shop Customer
  */
 
-#include "z_en_guest.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_guest.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
-#include "assets/objects/object_os_anime/object_os_anime.h"
 #include "assets/objects/object_boj/object_boj.h"
+#include "assets/objects/object_os_anime/object_os_anime.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

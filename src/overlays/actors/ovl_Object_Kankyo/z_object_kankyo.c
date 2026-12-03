@@ -4,13 +4,14 @@
  * Description: Environmental Effects
  */
 
-#include "z_object_kankyo.h"
-
-#include "attributes.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "attributes.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
@@ -18,18 +19,17 @@
 #include "sys_math3d.h"
 #include "sys_matrix.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_object_kankyo.h"
 
-#include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
-#include "assets/objects/gameplay_keep/eff_lightning.h"
-#include "assets/objects/gameplay_keep/sun_textures.h"
-#include "assets/objects/gameplay_keep/gameplay_keep_0x4D160.h"
 #include "assets/objects/gameplay_keep/dust_textures.h"
 #include "assets/objects/gameplay_keep/eff_dust.h"
+#include "assets/objects/gameplay_keep/eff_lightning.h"
+#include "assets/objects/gameplay_keep/gameplay_keep_0x4D160.h"
+#include "assets/objects/gameplay_keep/sun_textures.h"
+#include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
 #include "assets/objects/object_spot02_objects/object_spot02_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED | ACTOR_FLAG_UPDATE_DURING_OCARINA)
 

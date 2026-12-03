@@ -4,19 +4,18 @@
  * Description:
  */
 
-#include "z_bg_hidan_kousi.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_hidan_kousi.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 

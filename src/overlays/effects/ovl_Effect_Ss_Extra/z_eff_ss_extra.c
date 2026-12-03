@@ -4,15 +4,14 @@
  * Description: Minigame Score Points
  */
 
-#include "z_eff_ss_extra.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_eff_ss_extra.h"
 
 #include "assets/objects/object_yabusame_point/object_yabusame_point.h"
 

@@ -1,8 +1,10 @@
+#include "versions.h"
+#include "attributes.h"
+#include "audio.h"
+#include "controller.h"
+#include "environment.h"
 #include "file_select.h"
 #include "file_select_state.h"
-
-#include "attributes.h"
-#include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "language_array.h"
@@ -13,33 +15,30 @@
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "rumble.h"
+#include "save.h"
 #include "segment_symbols.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "skybox.h"
+#include "sram.h"
+#include "ss_sram.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
-#include "z_lib.h"
-#include "audio.h"
-#include "environment.h"
-#include "play_state.h"
-#include "save.h"
-#include "skybox.h"
-#include "sram.h"
-#include "ss_sram.h"
 #include "view.h"
+#include "z_lib.h"
 
 #if OOT_PAL_N64
 #include "assets/objects/object_mag/object_mag.h"
 #endif
-#include "assets/textures/title_static/title_static.h"
 #include "assets/textures/parameter_static/parameter_static.h"
+#include "assets/textures/title_static/title_static.h"
 
 #if OOT_PAL_N64
 static s32 sInitialLanguageAlphaAsInt = 100;

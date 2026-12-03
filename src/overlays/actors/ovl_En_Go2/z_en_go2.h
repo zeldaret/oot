@@ -1,9 +1,11 @@
 #ifndef Z_EN_GO2_H
 #define Z_EN_GO2_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "src/overlays/actors/ovl_En_Go/z_en_go.h"
+
+#include "ultra64.h"
 
 struct EnGo2;
 

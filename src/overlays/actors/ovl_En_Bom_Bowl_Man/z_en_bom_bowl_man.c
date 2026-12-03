@@ -4,26 +4,26 @@
  * Description: Bombchu Bowling Alley girl
  */
 
-#include "z_en_bom_bowl_man.h"
-#include "src/overlays/actors/ovl_En_Bom_Bowl_Pit/z_en_bom_bowl_pit.h"
-#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
-#include "src/overlays/actors/ovl_En_Syateki_Niw/z_en_syateki_niw.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_en_bom_bowl_man.h"
 
 #include "assets/objects/object_bg/object_bg.h"
+
+#include "src/overlays/actors/ovl_En_Bom_Bowl_Pit/z_en_bom_bowl_pit.h"
+#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
+#include "src/overlays/actors/ovl_En_Syateki_Niw/z_en_syateki_niw.h"
 
 #define FLAGS                                                                                  \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

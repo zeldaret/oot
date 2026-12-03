@@ -4,9 +4,8 @@
  * Description: Blue Navi Target Spot
  */
 
-#include "z_en_oe2.h"
-
 #include "play_state.h"
+#include "z_en_oe2.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

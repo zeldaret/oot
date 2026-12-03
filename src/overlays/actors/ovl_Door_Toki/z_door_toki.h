@@ -1,8 +1,9 @@
 #ifndef Z_DOOR_TOKI_H
 #define Z_DOOR_TOKI_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct DoorToki;
 

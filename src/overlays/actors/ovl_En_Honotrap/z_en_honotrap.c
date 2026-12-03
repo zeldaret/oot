@@ -4,13 +4,13 @@
  * Description: Fake eye switches and Dampe flames
  */
 
-#include "z_en_honotrap.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sfx.h"
@@ -18,13 +18,13 @@
 #include "sys_math.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
+#include "z_en_honotrap.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
-#include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
+#include "assets/objects/gameplay_keep/eff_fire.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

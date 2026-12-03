@@ -1,4 +1,5 @@
 #include "object_zo.h"
+
 #include "assets/objects/gameplay_keep/gameplay_keep.h"
 
 Gfx gZoraRipplesMaterialDL[13] = {

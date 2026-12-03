@@ -5,13 +5,13 @@
  * Description: Leever
  */
 
-#include "z_en_reeba.h"
-#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
-
-#include "libc64/qrand.h"
 #include "attributes.h"
+#include "debug_display.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
@@ -20,13 +20,14 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_reeba.h"
 #include "z_lib.h"
-#include "debug_display.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_reeba/object_reeba.h"
+
+#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

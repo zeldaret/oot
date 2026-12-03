@@ -1,5 +1,5 @@
-#include "raindrop_model.h"
 #include "gfx.h"
+#include "raindrop_model.h"
 
 Vtx gRaindropVtx[] = {
 #include "assets/objects/gameplay_keep/gRaindropVtx.inc.c"

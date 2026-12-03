@@ -1,6 +1,6 @@
-#include "small_cube_col.h"
 #include "array_count.h"
 #include "camera.h"
+#include "small_cube_col.h"
 
 BgCamInfo gSmallerCubeBgCamList[] = {
 #include "assets/objects/gameplay_keep/gSmallerCubeBgCamList.inc.c"

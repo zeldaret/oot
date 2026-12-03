@@ -4,33 +4,35 @@
  * Description: Displays the Nintendo Logo
  */
 
-#include "libu64/gfxprint.h"
-#if PLATFORM_N64
-#include "cic6105.h"
-#include "n64dd.h"
-#endif
-
+#include "versions.h"
+#include "actor.h"
 #include "alloca.h"
 #include "build.h"
+#if PLATFORM_N64
+#include "cic6105.h"
+#endif
 #include "console_logo_state.h"
+#include "environment.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#if PLATFORM_N64
+#include "n64dd.h"
+#endif
 #include "padmgr.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segment_symbols.h"
 #include "sequence.h"
 #include "stack_pad.h"
-#include "sys_matrix.h"
 #include "sys_debug_controller.h"
 #include "sys_freeze.h"
+#include "sys_matrix.h"
 #include "title_setup_state.h"
-#include "versions.h"
-#include "actor.h"
-#include "environment.h"
-#include "save.h"
 
 #include "assets/textures/nintendo_rogo_static/nintendo_rogo_static.h"
+
+#include "libu64/gfxprint.h"
 
 #if DEBUG_FEATURES
 void ConsoleLogo_PrintBuildInfo(Gfx** gfxP) {

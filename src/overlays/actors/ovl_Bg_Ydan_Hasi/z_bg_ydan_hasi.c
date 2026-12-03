@@ -4,17 +4,16 @@
  * Description: Deku Tree Puzzle elements. Water plane and floating block in B1, and 3 blocks on 2F
  */
 
-#include "z_bg_ydan_hasi.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_ydan_hasi.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ydan_objects/object_ydan_objects.h"
 

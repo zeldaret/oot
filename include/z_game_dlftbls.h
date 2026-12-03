@@ -1,8 +1,9 @@
 #ifndef Z_GAME_DLFTBLS_H
 #define Z_GAME_DLFTBLS_H
 
-#include "ultra64.h"
 #include "romfile.h"
+
+#include "ultra64.h"
 
 typedef struct GameStateOverlay {
     /* 0x00 */ void*     loadedRamAddr;

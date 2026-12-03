@@ -1,30 +1,29 @@
-#include "z_kaleido_scope.h"
-
+#include "versions.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "language_array.h"
 #include "map.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_ucode.h"
-#include "versions.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_kaleido_scope.h"
 
 #include "assets/textures/icon_item_24_static/icon_item_24_static.h"
 #if OOT_NTSC
 #include "assets/textures/icon_item_jpn_static/icon_item_jpn_static.h"
 #include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
 #else
-#include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
-#include "assets/textures/icon_item_ger_static/icon_item_ger_static.h"
 #include "assets/textures/icon_item_fra_static/icon_item_fra_static.h"
+#include "assets/textures/icon_item_ger_static/icon_item_ger_static.h"
+#include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
 #endif
-#include "assets/textures/icon_item_field_static/icon_item_field_static.h"
 #include "assets/textures/icon_item_dungeon_static/icon_item_dungeon_static.h"
+#include "assets/textures/icon_item_field_static/icon_item_field_static.h"
 #include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
 
 void KaleidoScope_DrawDungeonMap(PlayState* play, GraphicsContext* gfxCtx) {

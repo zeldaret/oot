@@ -1,17 +1,18 @@
-#include "libc64/malloc.h"
-#include "attributes.h"
-#include "libu64/gfxprint.h"
-#include "libu64/pad.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "color.h"
 #include "controller.h"
+#include "debug.h"
 #include "gfx.h"
 #include "gfxalloc.h"
 #include "regs.h"
 #include "rumble.h"
 #include "stack_pad.h"
+
+#include "libc64/malloc.h"
+#include "libu64/gfxprint.h"
+#include "libu64/pad.h"
 #include "ultra64.h"
-#include "debug.h"
 
 typedef struct DebugCamTextBufferEntry {
     /* 0x0 */ u8 x;

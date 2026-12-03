@@ -4,16 +4,17 @@
  * Description: Spawns Fish, Bug, Butterfly
  */
 
+#include "ichain.h"
+#include "play_state.h"
+#include "printf.h"
+#include "stack_pad.h"
+#include "translation.h"
 #include "z_obj_mure.h"
+
 #include "src/overlays/actors/ovl_En_Fish/z_en_fish.h"
 #include "src/overlays/actors/ovl_En_Insect/z_en_insect.h"
 
 #include "libc64/qrand.h"
-#include "ichain.h"
-#include "printf.h"
-#include "stack_pad.h"
-#include "translation.h"
-#include "play_state.h"
 
 #define FLAGS 0
 

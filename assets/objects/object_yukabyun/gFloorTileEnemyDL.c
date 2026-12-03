@@ -1,5 +1,5 @@
-#include "object_yukabyun.h"
 #include "gfx.h"
+#include "object_yukabyun.h"
 
 u64 gFloorTileEnemyBottomTex[TEX_LEN(u64, gFloorTileEnemyBottomTex_WIDTH, gFloorTileEnemyBottomTex_HEIGHT, 16)] = {
 #include "assets/objects/object_yukabyun/gFloorTileEnemyBottomTex.rgba16.inc.c"

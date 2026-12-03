@@ -1,10 +1,10 @@
-#include "gfx.h"
 #include "attributes.h"
-#include "printf.h"
-#include "translation.h"
 #include "effect.h"
 #include "frame_advance.h"
+#include "gfx.h"
 #include "play_state.h"
+#include "printf.h"
+#include "translation.h"
 
 EffectContext sEffectContext;
 

@@ -1,8 +1,9 @@
 #ifndef CUTSCENE_H
 #define CUTSCENE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

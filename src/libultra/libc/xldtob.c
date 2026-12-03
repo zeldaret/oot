@@ -1,5 +1,6 @@
 #include "stdlib.h"
 #include "string.h"
+
 #include "ultra64/xstdio.h"
 
 #define BUFF_LEN 0x20

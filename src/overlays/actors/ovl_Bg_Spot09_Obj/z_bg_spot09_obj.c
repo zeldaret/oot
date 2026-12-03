@@ -4,18 +4,17 @@
  * Description: Gerudo Valley bridge and carpenters' tent
  */
 
-#include "z_bg_spot09_obj.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_bg_spot09_obj.h"
 
 #include "assets/objects/object_spot09_obj/object_spot09_obj.h"
 

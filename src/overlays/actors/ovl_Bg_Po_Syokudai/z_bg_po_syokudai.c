@@ -4,20 +4,20 @@
  * Description: Golden Torch Stand (Poe Sisters)
  */
 
-#include "z_bg_po_syokudai.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "light.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "light.h"
-#include "play_state.h"
+#include "z_bg_po_syokudai.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/object_syokudai/object_syokudai.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

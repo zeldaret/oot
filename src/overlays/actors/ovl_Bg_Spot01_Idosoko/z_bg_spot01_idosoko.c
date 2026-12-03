@@ -4,15 +4,14 @@
  * Description: Stone that blocks the entrance to Bottom of the Well
  */
 
-#include "z_bg_spot01_idosoko.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
 #include "play_state.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_spot01_idosoko.h"
 
 #include "assets/objects/object_spot01_matoya/object_spot01_matoya.h"
 

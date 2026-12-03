@@ -4,21 +4,20 @@
  * Description: Manages the storm created when playing Song of Storms
  */
 
-#include "z_en_okarina_effect.h"
-
-#include "attributes.h"
-#include "printf.h"
-#include "regs.h"
-#include "sequence.h"
-#include "terminal.h"
-#include "translation.h"
 #include "versions.h"
+#include "attributes.h"
 #include "audio.h"
 #include "cutscene_flags.h"
 #include "debug_display.h"
 #include "frame_advance.h"
 #include "play_state.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "sequence.h"
+#include "terminal.h"
+#include "translation.h"
+#include "z_en_okarina_effect.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_UPDATE_DURING_OCARINA)
 

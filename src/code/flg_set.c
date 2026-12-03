@@ -1,13 +1,13 @@
+#include "controller.h"
 #include "flag_set.h"
-
-#include "libu64/gfxprint.h"
-#include "libu64/pad.h"
 #include "gfx.h"
 #include "gfxalloc.h"
-#include "controller.h"
 #include "play_state.h"
 #include "save.h"
 #include "stack_pad.h"
+
+#include "libu64/gfxprint.h"
+#include "libu64/pad.h"
 
 typedef struct FlagSetEntry {
     /* 0x00 */ u16* value;

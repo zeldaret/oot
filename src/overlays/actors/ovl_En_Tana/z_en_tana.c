@@ -4,16 +4,15 @@
  * Description: Shop Shelves
  */
 
-#include "z_en_tana.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "play_state.h"
+#include "z_en_tana.h"
 
 #include "assets/objects/object_shop_dungen/object_shop_dungen.h"
 

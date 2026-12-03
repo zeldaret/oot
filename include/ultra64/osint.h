@@ -1,8 +1,8 @@
 #ifndef ULTRA64_OSINT_H
 #define ULTRA64_OSINT_H
 
-#include "time.h"
 #include "thread.h"
+#include "time.h"
 #include "ultratypes.h"
 
 extern __OSThreadTail __osThreadTail;

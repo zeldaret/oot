@@ -1,8 +1,9 @@
 #ifndef Z_END_TITLE_H
 #define Z_END_TITLE_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EndTitle;
 

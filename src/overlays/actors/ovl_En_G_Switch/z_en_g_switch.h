@@ -1,8 +1,9 @@
 #ifndef Z_EN_G_SWITCH_H
 #define Z_EN_G_SWITCH_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnGSwitch;
 

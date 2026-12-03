@@ -1,6 +1,6 @@
 // Some text-handling functions
-#include "n64dd.h"
 #include "versions.h"
+#include "n64dd.h"
 
 void (*D_801D2EC0)(void*, uintptr_t, size_t) = NULL;
 

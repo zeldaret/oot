@@ -4,20 +4,19 @@
  * Description: Windmill Man
  */
 
-#include "z_en_fu.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "face_reaction.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_fu.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_fu/object_fu.h"
 #include "assets/scenes/indoors/hakasitarelay/hakasitarelay_scene.h"

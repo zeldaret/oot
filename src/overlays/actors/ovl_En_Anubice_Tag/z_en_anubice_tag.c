@@ -4,16 +4,16 @@
  * Description: Spawns and manages the Anubis enemy
  */
 
-#include "z_en_anubice_tag.h"
-#include "src/overlays/actors/ovl_En_Anubice/z_en_anubice.h"
-
+#include "debug_display.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_anubice_tag.h"
 #include "z_lib.h"
-#include "debug_display.h"
-#include "play_state.h"
+
+#include "src/overlays/actors/ovl_En_Anubice/z_en_anubice.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

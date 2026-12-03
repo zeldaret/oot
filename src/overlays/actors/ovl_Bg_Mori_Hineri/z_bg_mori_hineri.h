@@ -1,8 +1,9 @@
 #ifndef Z_BG_MORI_HINERI_H
 #define Z_BG_MORI_HINERI_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgMoriHineri;
 

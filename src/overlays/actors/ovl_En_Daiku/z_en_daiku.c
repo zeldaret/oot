@@ -1,22 +1,23 @@
-#include "z_en_daiku.h"
-#include "src/overlays/actors/ovl_En_GeldB/z_en_geldb.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_daiku.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_daiku/object_daiku.h"
+
+#include "src/overlays/actors/ovl_En_GeldB/z_en_geldb.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

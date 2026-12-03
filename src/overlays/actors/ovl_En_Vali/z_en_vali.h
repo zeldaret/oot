@@ -1,10 +1,11 @@
 #ifndef Z_EN_VALI_H
 #define Z_EN_VALI_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_vali/object_vali.h"
+
+#include "ultra64.h"
 
 struct EnVali;
 

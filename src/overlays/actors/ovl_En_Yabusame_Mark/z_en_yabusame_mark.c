@@ -4,21 +4,20 @@
  * Description: Horseback Archery Target (arrow hitbox)
  */
 
-#include "z_en_yabusame_mark.h"
-
+#include "audio.h"
+#include "debug_display.h"
+#include "effect.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_yabusame_mark.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "debug_display.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #define FLAGS 0
 

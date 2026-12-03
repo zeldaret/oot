@@ -1,9 +1,10 @@
 /**
  * original filename: channel.c
  */
-#include "ultra64.h"
 #include "audio.h"
 #include "stack_pad.h"
+
+#include "ultra64.h"
 
 /**
  * original name: Nas_smzSetParam

@@ -1,5 +1,5 @@
-#include "spin_attack.h"
 #include "gfx.h"
+#include "spin_attack.h"
 
 u64 gSpinAttackFireTex[TEX_LEN(u64, gSpinAttackFireTex_WIDTH, gSpinAttackFireTex_HEIGHT, 8)] = {
 #include "assets/objects/gameplay_keep/gSpinAttackFireTex.i8.inc.c"

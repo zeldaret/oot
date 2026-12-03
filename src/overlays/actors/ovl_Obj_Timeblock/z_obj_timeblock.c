@@ -4,22 +4,21 @@
  * Description: Song of Time Block
  */
 
-#include "z_obj_timeblock.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "ocarina.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_obj_timeblock.h"
 
 #include "assets/objects/object_timeblock/object_timeblock.h"
 

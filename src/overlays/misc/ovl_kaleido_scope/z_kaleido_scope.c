@@ -1,8 +1,7 @@
-#include "z_kaleido_scope.h"
-
-#include "attributes.h"
-#include "libc64/sleep.h"
+#include "versions.h"
 #include "array_count.h"
+#include "attributes.h"
+#include "audio.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
@@ -12,8 +11,12 @@
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
+#include "ocarina.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segment_symbols.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
@@ -23,24 +26,21 @@
 #include "terminal.h"
 #include "title_setup_state.h"
 #include "translation.h"
-#include "versions.h"
-#include "audio.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_kaleido_scope.h"
 
-#include "assets/textures/icon_item_static/icon_item_static.h"
 #include "assets/textures/icon_item_24_static/icon_item_24_static.h"
+#include "assets/textures/icon_item_gameover_static/icon_item_gameover_static.h"
 #if OOT_NTSC
 #include "assets/textures/icon_item_jpn_static/icon_item_jpn_static.h"
 #include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
 #else
-#include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
-#include "assets/textures/icon_item_ger_static/icon_item_ger_static.h"
 #include "assets/textures/icon_item_fra_static/icon_item_fra_static.h"
+#include "assets/textures/icon_item_ger_static/icon_item_ger_static.h"
+#include "assets/textures/icon_item_nes_static/icon_item_nes_static.h"
 #endif
-#include "assets/textures/icon_item_gameover_static/icon_item_gameover_static.h"
+#include "assets/textures/icon_item_static/icon_item_static.h"
+
+#include "libc64/sleep.h"
 
 #pragma increment_block_number "gc-eu:0 gc-eu-mq:0 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
                                "ntsc-1.0:0 ntsc-1.1:0 ntsc-1.2:0 pal-1.0:0 pal-1.1:0"

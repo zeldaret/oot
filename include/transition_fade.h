@@ -1,8 +1,9 @@
 #ifndef TRANSITION_FADE_H
 #define TRANSITION_FADE_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef struct TransitionFade {
     /* 0x000 */ u8 type;

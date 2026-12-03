@@ -4,28 +4,28 @@
  * Description: Minigame prize items
  */
 
-#include "z_en_ex_item.h"
-#include "src/overlays/actors/ovl_En_Bom_Bowl_Pit/z_en_bom_bowl_pit.h"
-
 #include "attributes.h"
+#include "draw.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_ex_item.h"
 #include "z_lib.h"
-#include "draw.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
-#include "assets/objects/gameplay_keep/item_drop_dl.h"
 #include "assets/objects/gameplay_keep/gameplay_keep_0x3C870.h"
 #include "assets/objects/gameplay_keep/gameplay_keep_0x3F140.h"
+#include "assets/objects/gameplay_keep/item_drop_dl.h"
+
+#include "src/overlays/actors/ovl_En_Bom_Bowl_Pit/z_en_bom_bowl_pit.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

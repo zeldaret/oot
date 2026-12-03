@@ -1,9 +1,10 @@
 #ifndef Z_BOSS_GANONDROF_H
 #define Z_BOSS_GANONDROF_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct BossGanondrof;
 

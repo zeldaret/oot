@@ -4,12 +4,11 @@
  * Description: Large rotating stone ring used in Gerudo Training Grounds and Forest Temple.
  */
 
-#include "z_bg_menkuri_kaiten.h"
-
 #include "ichain.h"
-#include "sfx.h"
 #include "play_state.h"
+#include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_menkuri_kaiten.h"
 
 #include "assets/objects/object_menkuri_objects/object_menkuri_objects.h"
 

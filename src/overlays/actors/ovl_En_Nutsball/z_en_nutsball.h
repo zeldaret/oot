@@ -1,8 +1,9 @@
 #ifndef Z_EN_NUTSBALL_H
 #define Z_EN_NUTSBALL_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define NUTSBALL_GET_TYPE(thisx) ((thisx)->params)
 

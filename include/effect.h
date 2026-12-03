@@ -2,8 +2,8 @@
 #define EFFECT_H
 
 #include "color.h"
-#include "romfile.h"
 #include "light.h"
+#include "romfile.h"
 #include "z_math.h"
 
 struct Actor;

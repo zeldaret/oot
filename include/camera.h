@@ -1,9 +1,10 @@
 #ifndef CAMERA_H
 #define CAMERA_H
 
-#include "ultra64.h"
 #include "cutscene.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct CollisionContext;
 struct View;

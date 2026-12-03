@@ -1,9 +1,10 @@
 #ifndef Z_ARMS_HOOK_H
 #define Z_ARMS_HOOK_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "player.h"
+
+#include "ultra64.h"
 
 struct ArmsHook;
 

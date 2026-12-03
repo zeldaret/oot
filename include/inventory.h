@@ -1,8 +1,9 @@
 #ifndef INVENTORY_H
 #define INVENTORY_H
 
-#include "ultra64.h"
 #include "item.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

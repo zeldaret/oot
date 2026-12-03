@@ -1,9 +1,10 @@
 #ifndef Z_OCEFF_SPOT_H
 #define Z_OCEFF_SPOT_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct OceffSpot;
 

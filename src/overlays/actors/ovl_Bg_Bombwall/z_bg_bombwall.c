@@ -4,18 +4,19 @@
  * Description: Bombable Wall
  */
 
-#include "z_bg_bombwall.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_bombwall.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_IGNORE_POINT_LIGHTS
 

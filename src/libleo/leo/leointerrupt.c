@@ -1,8 +1,8 @@
 #include "ultra64.h"
+#include "ultra64/internal.h"
 #include "ultra64/leo.h"
 #include "ultra64/leoappli.h"
 #include "ultra64/leodrive.h"
-#include "ultra64/internal.h"
 
 extern OSThread* __osRunQueue;
 extern OSIntMask __OSGlobalIntMask;

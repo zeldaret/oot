@@ -4,15 +4,13 @@
  * Description: Volvagia, hole form
  */
 
-#include "z_boss_fd2.h"
-#include "src/overlays/actors/ovl_Boss_Fd/z_boss_fd.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
 #include "array_count.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
@@ -23,11 +21,13 @@
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "terminal.h"
+#include "z_boss_fd2.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_fd2/object_fd2.h"
+
+#include "src/overlays/actors/ovl_Boss_Fd/z_boss_fd.h"
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

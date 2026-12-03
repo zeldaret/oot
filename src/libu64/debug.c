@@ -1,5 +1,5 @@
-#include "fault.h"
 #include "attributes.h"
+#include "fault.h"
 #include "printf.h"
 #include "terminal.h"
 #include "translation.h"

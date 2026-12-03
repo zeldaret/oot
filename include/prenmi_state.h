@@ -1,8 +1,9 @@
 #ifndef PRENMI_STATE_H
 #define PRENMI_STATE_H
 
-#include "ultra64.h"
 #include "game.h"
+
+#include "ultra64.h"
 
 typedef struct PreNMIState {
     /* 0x00 */ GameState state;

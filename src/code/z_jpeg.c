@@ -1,13 +1,13 @@
-#include "jpeg.h"
-
 #include "array_count.h"
 #include "attributes.h"
 #include "gfx.h"
+#include "jpeg.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_ucode.h"
 #include "terminal.h"
 #include "translation.h"
+
 #include "ultra64.h"
 
 #define MARKER_ESCAPE 0x00

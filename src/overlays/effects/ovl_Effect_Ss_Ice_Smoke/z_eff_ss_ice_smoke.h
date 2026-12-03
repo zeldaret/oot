@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_ICE_SMOKE_H
 #define Z_EFF_SS_ICE_SMOKE_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsIceSmokeInitParams {
     /* 0x00 */ Vec3f pos;

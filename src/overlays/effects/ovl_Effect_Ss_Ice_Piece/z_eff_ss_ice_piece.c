@@ -4,16 +4,15 @@
  * Description: Ice Shards
  */
 
-#include "z_eff_ss_ice_piece.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "rand.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_eff_ss_ice_piece.h"
 
 #include "assets/objects/gameplay_keep/eff_ice_fragments.h"
 

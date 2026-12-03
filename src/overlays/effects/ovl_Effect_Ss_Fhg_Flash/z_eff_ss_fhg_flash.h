@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_FHGFLASH_H
 #define Z_EFF_SS_FHGFLASH_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct Actor;
 

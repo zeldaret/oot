@@ -14,7 +14,6 @@ For further details see https://github.com/include-what-you-use/include-what-you
 
 The include should be ordered like this and sorted alphabetically within each group:
 
-- main header(s) for the system/overlay. That is, the .h file(s) that declare what the .c defines (functions, globals).
 - `versions.h` if needed
 - remaining includes not in this list
 - assets
@@ -24,14 +23,12 @@ The include should be ordered like this and sorted alphabetically within each gr
 - `ultra64.h` if needed
 - libc (files from `include/libc`)
 
-This minimizes the chance for headers to not be self-contained.
-
 There should be no empty line between groups, except:
 
-- after the main .h include(s)
 - before and after assets includes if any
 - before and after `src/*.h` includes if any
-- in-between assets includes, as needed
+
+This ordering style is automated by `format.py`.
 
 ## Angle brackets vs quotes
 
@@ -43,6 +40,8 @@ Example:
 #include "actor.h"
 #include <stddef.h>
 ```
+
+The only exception is includes from the libc implementation, `src/libc/*.c` and `src/libultra/libc/*.c`, which should use quotes for everything including libc includes.
 
 ## Conditional includes
 

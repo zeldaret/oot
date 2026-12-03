@@ -4,21 +4,21 @@
  * Description: Stinger (Ground)
  */
 
-#include "z_en_eiyer.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
-#include "effect.h"
 #include "play_state.h"
 #include "player.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_en_eiyer.h"
+#include "z_en_item00.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_ei/object_ei.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE)
 

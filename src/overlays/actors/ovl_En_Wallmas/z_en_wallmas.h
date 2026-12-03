@@ -1,8 +1,9 @@
 #ifndef Z_EN_WALLMAS_H
 #define Z_EN_WALLMAS_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum WallmasType {
     /* 0x00 */ WMT_TIMER,

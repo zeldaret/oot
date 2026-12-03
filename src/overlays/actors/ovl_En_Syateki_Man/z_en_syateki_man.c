@@ -1,22 +1,23 @@
-#include "z_en_syateki_man.h"
-#include "src/overlays/actors/ovl_En_Syateki_Itm/z_en_syateki_itm.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_en_syateki_man.h"
 
 #include "assets/objects/object_ossan/object_ossan.h"
+
+#include "src/overlays/actors/ovl_En_Syateki_Itm/z_en_syateki_itm.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                  \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

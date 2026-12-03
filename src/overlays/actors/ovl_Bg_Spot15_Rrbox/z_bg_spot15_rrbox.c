@@ -4,19 +4,18 @@
  * Description: Milk Crate
  */
 
-#include "z_bg_spot15_rrbox.h"
-
 #include "array_count.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "translation.h"
+#include "z_bg_spot15_rrbox.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_spot15_obj/object_spot15_obj.h"
 

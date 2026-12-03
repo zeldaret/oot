@@ -1,10 +1,11 @@
 #ifndef CONSOLE_LOGO_STATE_H
 #define CONSOLE_LOGO_STATE_H
 
-#include "ultra64.h"
 #include "game.h"
 #include "sram.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 typedef struct ConsoleLogoState {
     /* 0x0000 */ GameState state;

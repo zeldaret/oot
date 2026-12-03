@@ -1,5 +1,5 @@
-#include "object_syokudai.h"
 #include "gfx.h"
+#include "object_syokudai.h"
 
 Vtx gTimedTorchVtx[] = {
 #include "assets/objects/object_syokudai/gTimedTorchVtx.inc.c"

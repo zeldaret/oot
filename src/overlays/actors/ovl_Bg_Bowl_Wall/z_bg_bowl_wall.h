@@ -1,8 +1,9 @@
 #ifndef Z_BG_BOWL_WALL_H
 #define Z_BG_BOWL_WALL_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgBowlWallType {
     BG_BOWL_WALL_TYPE_FIRST_WALL,

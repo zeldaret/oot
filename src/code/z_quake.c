@@ -1,12 +1,13 @@
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "olib.h"
+#include "play_state.h"
 #include "printf.h"
 #include "quake.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "z_lib.h"
-#include "olib.h"
-#include "play_state.h"
+
+#include "libc64/qrand.h"
 
 typedef struct QuakeRequest {
     /* 0x00 */ s16 index;

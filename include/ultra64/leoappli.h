@@ -1,8 +1,8 @@
 #ifndef ULTRA64_LEOAPPLI_H
 #define ULTRA64_LEOAPPLI_H
 
-#include "thread.h"
 #include "message.h"
+#include "thread.h"
 
 #define LEO_DISK_TYPE_MIN 0
 #define LEO_DISK_TYPE_MAX 6

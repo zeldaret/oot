@@ -4,31 +4,32 @@
  * Description: Small and large gray rocks
  */
 
-#include "z_en_ishi.h"
-#include "src/overlays/actors/ovl_En_Insect/z_en_insect.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "item.h"
+#include "play_state.h"
 #include "printf.h"
+#include "quake.h"
 #include "rand.h"
 #include "rumble.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "quake.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_ishi.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "item.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
+
+#include "src/overlays/actors/ovl_En_Insect/z_en_insect.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_THROW_ONLY
 

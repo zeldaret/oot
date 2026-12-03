@@ -4,22 +4,24 @@
  * Description: Bombchu Bowling Alley Wall
  */
 
-#include "z_bg_bowl_wall.h"
-#include "src/overlays/actors/ovl_En_Bom_Bowl_Man/z_en_bom_bowl_man.h"
-#include "src/overlays/actors/ovl_En_Wall_Tubo/z_en_wall_tubo.h"
+#include "bgcheck.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "quake.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_bowl_wall.h"
 #include "z_lib.h"
-#include "bgcheck.h"
-#include "effect.h"
-#include "play_state.h"
+
 #include "assets/objects/object_bowl/object_bowl.h"
+
+#include "src/overlays/actors/ovl_En_Bom_Bowl_Man/z_en_bom_bowl_man.h"
+#include "src/overlays/actors/ovl_En_Wall_Tubo/z_en_wall_tubo.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

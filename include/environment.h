@@ -1,9 +1,9 @@
 #ifndef ENVIRONMENT_H
 #define ENVIRONMENT_H
 
-#include "z_math.h"
-#include "light.h"
 #include "dma.h"
+#include "light.h"
+#include "z_math.h"
 
 struct GameOverContext;
 struct MessageContext;

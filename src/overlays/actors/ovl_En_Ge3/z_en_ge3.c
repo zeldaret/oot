@@ -4,19 +4,18 @@
  * Description: Gerudo giving you membership card
  */
 
-#include "z_en_ge3.h"
-
+#include "versions.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "versions.h"
-#include "z_lib.h"
 #include "item.h"
 #include "play_state.h"
 #include "player.h"
+#include "segmented_address.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_ge3.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_geldb/object_geldb.h"
 

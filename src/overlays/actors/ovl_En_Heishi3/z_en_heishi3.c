@@ -4,20 +4,19 @@
  * Description: Hyrule Castle Guard
  */
 
-#include "z_en_heishi3.h"
-
+#include "versions.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "versions.h"
+#include "z_en_heishi3.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_sd/object_sd.h"
 

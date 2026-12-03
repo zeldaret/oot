@@ -1,15 +1,16 @@
 #include "array_count.h"
 #include "attributes.h"
-#include "stack_pad.h"
-#include "terminal.h"
-#include "z_lib.h"
-#include "printf.h"
-#include "regs.h"
-#include "translation.h"
 #include "horse.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "terminal.h"
+#include "translation.h"
+#include "z_lib.h"
+
 #include "src/overlays/actors/ovl_En_Horse/z_en_horse.h"
 
 /**

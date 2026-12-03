@@ -1,16 +1,17 @@
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "printf.h"
-#include "terminal.h"
-#include "translation.h"
-#include "effect.h"
 #include "light.h"
 #include "play_state.h"
+#include "printf.h"
 #include "skin_matrix.h"
+#include "terminal.h"
+#include "translation.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep_0x38FB0.h"
+
+#include "libc64/qrand.h"
 
 static Vtx sVertices[5] = {
     VTX(-32, -32, 0, 0, 1024, 0xFF, 0xFF, 0xFF, 0xFF),

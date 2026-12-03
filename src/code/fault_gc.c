@@ -44,21 +44,22 @@
 #pragma increment_block_number "gc-eu:160 gc-eu-dbg:160 gc-eu-dbg-2:160 gc-eu-mq:160 gc-eu-mq-dbg:160 gc-jp:160" \
                                "gc-jp-ce:160 gc-jp-mq:160 gc-us:160 gc-us-mq:160 ique-cn:160"
 
-#include "libc64/sleep.h"
-#include "attributes.h"
-#include "libc64/sprintf.h"
 #include "alloca.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "controller.h"
+#include "fault.h"
 #include "gfx.h"
 #include "padmgr.h"
-#include "fault.h"
 #include "stack.h"
 #include "stack_pad.h"
 #include "stackcheck.h"
 #include "terminal.h"
-#include "translation.h"
 #include "thread.h"
+#include "translation.h"
+
+#include "libc64/sleep.h"
+#include "libc64/sprintf.h"
 
 void Fault_Init(void);
 void Fault_SetOsSyncPrintfEnabled(u32 enabled);

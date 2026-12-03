@@ -1,10 +1,10 @@
 #ifndef SOUNDFONT_FILE_H
 #define SOUNDFONT_FILE_H
 
-#include "stdbool.h"
 #include "alignment.h"
 #include "attributes.h"
 #include "audio.h"
+#include "stdbool.h"
 
 // Envelope definitions
 

@@ -1,9 +1,9 @@
 // Lower-level command processing in a background thread
+#include "attributes.h"
 #include "n64dd.h"
+#include "stack_pad.h"
 
 #include "libc64/sleep.h"
-#include "attributes.h"
-#include "stack_pad.h"
 
 s32 D_801D2EA0 = 0;
 u8* D_801D2EA4 = NULL;

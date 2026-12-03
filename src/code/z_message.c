@@ -1,6 +1,7 @@
-#include "libu64/gfxprint.h"
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
@@ -11,21 +12,21 @@
 #if PLATFORM_N64
 #include "n64dd.h"
 #endif
-#include "printf.h"
-#include "segment_symbols.h"
-#include "sequence.h"
-#include "stack_pad.h"
-#include "regs.h"
-#include "terminal.h"
-#include "translation.h"
-#include "versions.h"
-#include "audio.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
+#include "segment_symbols.h"
+#include "sequence.h"
+#include "stack_pad.h"
+#include "terminal.h"
+#include "translation.h"
 
 #include "assets/textures/parameter_static/parameter_static.h"
+
+#include "libu64/gfxprint.h"
 
 #pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:0 gc-jp-ce:0 gc-jp-mq:0 gc-us:0 gc-us-mq:0 ntsc-1.0:16" \
                                "ntsc-1.1:16 ntsc-1.2:16 pal-1.0:0 pal-1.1:0"

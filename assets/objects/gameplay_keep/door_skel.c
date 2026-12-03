@@ -1,5 +1,5 @@
-#include "door_skel.h"
 #include "array_count.h"
+#include "door_skel.h"
 #include "gfx.h"
 
 Vtx gDoorLeftVtx[] = {

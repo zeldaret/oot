@@ -1,8 +1,9 @@
 #ifndef TRANSITION_CIRCLE_H
 #define TRANSITION_CIRCLE_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef enum TransitionCircleAppearance {
     /* 0 */ TCA_NORMAL,

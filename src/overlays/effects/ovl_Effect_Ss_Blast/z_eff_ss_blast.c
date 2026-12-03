@@ -4,16 +4,15 @@
  * Description: Shockwave Effect
  */
 
-#include "z_eff_ss_blast.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_eff_ss_blast.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_keep/eff_shockwave.h"
 

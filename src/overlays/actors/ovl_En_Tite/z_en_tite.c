@@ -4,15 +4,13 @@
  * Description: Tektite
  */
 
-#include "z_en_tite.h"
-#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Dead_Sound/z_eff_ss_dead_sound.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sfx.h"
@@ -21,12 +19,15 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_en_item00.h"
+#include "z_en_tite.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_tite/object_tite.h"
+
+#include "src/overlays/actors/ovl_En_Encount1/z_en_encount1.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Dead_Sound/z_eff_ss_dead_sound.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

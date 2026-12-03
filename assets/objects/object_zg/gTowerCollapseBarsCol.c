@@ -1,6 +1,6 @@
-#include "object_zg.h"
 #include "array_count.h"
 #include "camera.h"
+#include "object_zg.h"
 #include "z_math.h"
 
 BgCamInfo gTowerCollapseBarsBgCamList[] = {

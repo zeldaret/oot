@@ -4,21 +4,22 @@
  * Description: Destructible Wall (Desert Colossus)
  */
 
-#include "z_bg_spot11_bakudankabe.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_spot11_bakudankabe.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
-#include "assets/objects/object_spot11_obj/object_spot11_obj.h"
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
+#include "assets/objects/object_spot11_obj/object_spot11_obj.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

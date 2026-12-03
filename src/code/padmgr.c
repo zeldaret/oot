@@ -28,15 +28,16 @@
  * `osContStartReadData` to receiving the data. By running this on a separate thread to the game state, work can be
  * done while waiting for this operation to complete.
  */
-#include "libu64/debug.h"
-#include "libu64/padsetup.h"
 #include "array_count.h"
+#include "fault.h"
+#include "line_numbers.h"
 #include "padmgr.h"
 #include "printf.h"
-#include "fault.h"
 #include "terminal.h"
 #include "translation.h"
-#include "line_numbers.h"
+
+#include "libu64/debug.h"
+#include "libu64/padsetup.h"
 
 #define PADMGR_LOG(controllerNum, msg)                                                                \
     if (DEBUG_FEATURES) {                                                                             \

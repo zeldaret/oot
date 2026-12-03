@@ -1,8 +1,7 @@
-#include "skybox.h"
-
-#include "gfx.h"
 #include "attributes.h"
+#include "gfx.h"
 #include "gfx_setupdl.h"
+#include "skybox.h"
 #include "sys_matrix.h"
 
 #include "ultra64.h"

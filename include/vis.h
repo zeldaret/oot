@@ -1,8 +1,9 @@
 #ifndef VIS_H
 #define VIS_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef enum FbFilterType {
     /* 0 */ FB_FILTER_TYPE_NONE,

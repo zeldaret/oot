@@ -4,14 +4,13 @@
  * Description: Rock/Bush groups
  */
 
-#include "z_obj_mure2.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sys_math3d.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_mure2.h"
 
 #define FLAGS 0
 

@@ -1,8 +1,9 @@
 #ifndef Z_BOSS_DODONGO_H
 #define Z_BOSS_DODONGO_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BossDodongo;
 

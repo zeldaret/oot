@@ -1,15 +1,14 @@
-#include "z_en_heishi4.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_en_heishi4.h"
 
 #include "assets/objects/object_sd/object_sd.h"
 

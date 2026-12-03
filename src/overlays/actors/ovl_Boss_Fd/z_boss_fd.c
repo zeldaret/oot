@@ -4,35 +4,36 @@
  * Description: Volvagia, flying form
  */
 
-#include "z_boss_fd.h"
-#include "src/overlays/actors/ovl_En_Vb_Ball/z_en_vb_ball.h"
-#include "src/overlays/actors/ovl_Bg_Vb_Sima/z_bg_vb_sima.h"
-#include "src/overlays/actors/ovl_Boss_Fd2/z_boss_fd2.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_boss_fd.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/dust_textures.h"
 #include "assets/objects/object_fd/object_fd.h"
+
+#include "src/overlays/actors/ovl_Bg_Vb_Sima/z_bg_vb_sima.h"
+#include "src/overlays/actors/ovl_Boss_Fd2/z_boss_fd2.h"
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+#include "src/overlays/actors/ovl_En_Vb_Ball/z_en_vb_ball.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

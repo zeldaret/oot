@@ -4,25 +4,25 @@
  * Description: Poe sisters' paintings and puzzle blocks
  */
 
-#include "z_bg_po_event.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_po_event.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_po_sisters/object_po_sisters.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

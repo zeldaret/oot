@@ -1,8 +1,9 @@
 #ifndef Z_BG_JYA_1FLIFT_H
 #define Z_BG_JYA_1FLIFT_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgJya1flift;
 

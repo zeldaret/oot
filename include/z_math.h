@@ -4,6 +4,7 @@
 // This file has a z_ prefix to indicate that it is the game-side math header, not libc
 
 #include "math.h"
+
 #include "ultra64.h"
 
 typedef union FloatInt {

@@ -4,16 +4,15 @@
  * Description: Fire (burned by something)
  */
 
-#include "z_eff_ss_fire_tail.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "effect.h"
 #include "play_state.h"
 #include "player.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_eff_ss_fire_tail.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 

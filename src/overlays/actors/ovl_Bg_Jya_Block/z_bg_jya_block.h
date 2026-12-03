@@ -1,8 +1,9 @@
 #ifndef Z_BG_JYA_BLOCK_H
 #define Z_BG_JYA_BLOCK_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgJyaBlock;
 

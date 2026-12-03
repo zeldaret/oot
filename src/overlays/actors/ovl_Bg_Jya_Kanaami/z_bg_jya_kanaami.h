@@ -1,8 +1,9 @@
 #ifndef Z_BG_JYA_KANAAMI_H
 #define Z_BG_JYA_KANAAMI_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define BGJYAKANAAMI_GET_SWITCH_FLAG(thisx) PARAMS_GET_U((thisx)->params, 0, 6)
 

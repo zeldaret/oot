@@ -1,5 +1,6 @@
 #include "array_count.h"
 #include "sfx.h"
+
 #include "ultra64.h"
 
 u8 sSfxBankIds[] = {

@@ -1,11 +1,10 @@
 // Does some command processing
 
-#include "n64dd.h"
-
+#include "versions.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "n64dd.h"
 #include "stack_pad.h"
-#include "versions.h"
 #include "z_locale.h"
 
 void func_801C8554(void);

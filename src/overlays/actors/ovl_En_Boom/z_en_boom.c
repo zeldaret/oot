@@ -4,17 +4,16 @@
  * Description: Thrown Boomerang. Actor spawns when thrown and is killed when caught.
  */
 
-#include "z_en_boom.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_boom.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_keep/boomerang.h"
 

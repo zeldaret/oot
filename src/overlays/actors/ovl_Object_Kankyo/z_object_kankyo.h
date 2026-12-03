@@ -1,8 +1,9 @@
 #ifndef Z_OBJECT_KANKYO_H
 #define Z_OBJECT_KANKYO_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ObjectKankyo;
 

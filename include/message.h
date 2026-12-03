@@ -1,9 +1,9 @@
 #ifndef MESSAGE_H
 #define MESSAGE_H
 
-#include "view.h"
 #include "versions.h"
 #include "font.h"
+#include "view.h"
 
 struct OcarinaStaff;
 struct Actor;

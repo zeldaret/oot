@@ -1,5 +1,6 @@
-#include "ultra64.h"
 #include "memory_utils.h"
+
+#include "ultra64.h"
 
 /**
  * Copy `size` bytes from `src` to `dest`.

@@ -1,10 +1,11 @@
 #ifndef Z_EN_GE2_H
 #define Z_EN_GE2_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_gla/object_gla.h"
+
+#include "ultra64.h"
 
 typedef enum EnGe2Type {
     /* 0 */ EN_GE2_TYPE_PATROL,

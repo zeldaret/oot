@@ -4,15 +4,14 @@
  * Description: Bongo Bongo's Shadow
  */
 
-#include "z_demo_shd.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "sequence.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "audio.h"
-#include "play_state.h"
+#include "z_demo_shd.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

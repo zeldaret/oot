@@ -4,15 +4,14 @@
  * Description: Rotating spike log and falling ladder in Deku Tree
  */
 
-#include "z_bg_ydan_maruta.h"
-
 #include "array_count.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_ydan_maruta.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_ydan_objects/object_ydan_objects.h"
 

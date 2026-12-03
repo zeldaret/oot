@@ -1,5 +1,6 @@
-#include "ultra64.h"
 #include "sys_ucode.h"
+
+#include "ultra64.h"
 
 #ifndef F3DEX_GBI_PL
 u64* sDefaultGSPUCodeText = gspF3DZEX2_NoN_fifoTextStart;

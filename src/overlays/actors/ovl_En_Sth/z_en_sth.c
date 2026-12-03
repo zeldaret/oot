@@ -4,19 +4,18 @@
  * Description: Uncursed House of Skulltula People
  */
 
-#include "z_en_sth.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_sth.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_ahg/object_ahg.h"
 #include "assets/objects/object_boj/object_boj.h"

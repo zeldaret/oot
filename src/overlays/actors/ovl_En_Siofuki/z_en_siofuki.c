@@ -4,23 +4,23 @@
  * Description: Water Spout
  */
 
-#include "z_en_siofuki.h"
-
-#include "libc64/math64.h"
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_siofuki.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_siofuki/object_siofuki.h"
+
+#include "libc64/math64.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

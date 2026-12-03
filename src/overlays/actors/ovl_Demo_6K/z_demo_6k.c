@@ -4,11 +4,13 @@
  * Description: Sages, balls of light (cutscene)
  */
 
-#include "z_demo_6k.h"
-#include "src/overlays/actors/ovl_Eff_Dust/z_eff_dust.h"
-
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
@@ -17,17 +19,15 @@
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
+#include "z_demo_6k.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/eff_flash.h"
 #include "assets/objects/gameplay_keep/fairy_skel.h"
 #include "assets/objects/object_demo_6k/object_demo_6k.h"
 #include "assets/objects/object_gnd_magic/object_gnd_magic.h"
+
+#include "src/overlays/actors/ovl_Eff_Dust/z_eff_dust.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

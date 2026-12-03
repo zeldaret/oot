@@ -4,26 +4,27 @@
  * Description: Dead Hand's Hand
  */
 
-#include "z_en_dha.h"
-#include "src/overlays/actors/ovl_En_Dh/z_en_dh.h"
-
-#include "attributes.h"
-#include "libc64/qrand.h"
+#include "versions.h"
 #include "array_count.h"
+#include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "versions.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_dha.h"
+#include "z_en_item00.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_dh/object_dh.h"
+
+#include "src/overlays/actors/ovl_En_Dh/z_en_dh.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

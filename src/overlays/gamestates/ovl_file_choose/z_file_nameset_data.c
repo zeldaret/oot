@@ -1,8 +1,8 @@
+#include "versions.h"
 #include "file_select.h"
+#include "gfx.h"
 
 #include "ultra64.h"
-#include "gfx.h"
-#include "versions.h"
 
 Vtx gNameEntryVtx[] = {
 #include "assets/overlays/ovl_file_choose/gNameEntryVtx.inc.c"

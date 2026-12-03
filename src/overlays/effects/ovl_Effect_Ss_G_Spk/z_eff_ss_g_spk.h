@@ -1,9 +1,10 @@
 #ifndef Z_EFF_SS_G_SPK_H
 #define Z_EFF_SS_G_SPK_H
 
-#include "ultra64.h"
 #include "color.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsGSpkInitParams {
     /* 0x00 */ struct Actor* actor;

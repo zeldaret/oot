@@ -1,9 +1,10 @@
 #ifndef DEBUG_DISPLAY_H
 #define DEBUG_DISPLAY_H
 
-#include "ultra64.h"
-#include "z_math.h"
 #include "color.h"
+#include "z_math.h"
+
+#include "ultra64.h"
 
 struct GraphicsContext;
 struct PlayState;

@@ -4,15 +4,14 @@
  * Description: Kakariko Village Set Pieces
  */
 
-#include "z_bg_spot01_objects2.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_bg_spot01_objects2.h"
 
 #include "assets/objects/object_spot01_matoya/object_spot01_matoya.h"
 #include "assets/objects/object_spot01_matoyab/object_spot01_matoyab.h"

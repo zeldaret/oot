@@ -4,15 +4,14 @@
  * Description: Spinning Scythe Trap
  */
 
-#include "z_bg_haka_sgami.h"
-
 #include "array_count.h"
-#include "ichain.h"
-#include "sfx.h"
-#include "z_lib.h"
 #include "effect.h"
+#include "ichain.h"
 #include "play_state.h"
 #include "player.h"
+#include "sfx.h"
+#include "z_bg_haka_sgami.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
 #include "assets/objects/object_ice_objects/object_ice_objects.h"

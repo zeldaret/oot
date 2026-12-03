@@ -4,19 +4,18 @@
  * Description: Ganondorf's Cape
  */
 
-#include "z_en_ganon_mant.h"
-
 #include "array_count.h"
 #include "attributes.h"
 #include "gfx.h"
+#include "play_state.h"
 #include "rand.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "tex_len.h"
+#include "z_en_ganon_mant.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
 

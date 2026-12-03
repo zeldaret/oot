@@ -1,7 +1,7 @@
-#include "fairy_skel.h"
-#include "circle_glow_textures.h"
 #include "animation.h"
 #include "array_count.h"
+#include "circle_glow_textures.h"
+#include "fairy_skel.h"
 #include "gfx.h"
 
 u64 gFairyWingTex[TEX_LEN(u64, gFairyWingTex_WIDTH, gFairyWingTex_HEIGHT, 8)] = {

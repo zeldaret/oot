@@ -4,15 +4,14 @@
  * Description: Dodongo Fire
  */
 
-#include "z_eff_ss_d_fire.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "effect.h"
 #include "play_state.h"
+#include "segmented_address.h"
 #include "skin_matrix.h"
 #include "stack_pad.h"
+#include "z_eff_ss_d_fire.h"
 
 #include "assets/objects/object_dodongo/object_dodongo.h"
 

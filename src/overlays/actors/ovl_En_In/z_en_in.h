@@ -1,9 +1,11 @@
 #ifndef Z_EN_IN_H
 #define Z_EN_IN_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_in/object_in.h"
+
+#include "ultra64.h"
 
 struct EnIn;
 

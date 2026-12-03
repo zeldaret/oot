@@ -1,12 +1,13 @@
 #ifndef N64DD_H
 #define N64DD_H
 
-#include "ultra64.h"
-#include "ultra64/leo.h"
+#include "versions.h"
+#include "map_mark.h"
 #include "pause.h"
 #include "scene.h"
-#include "map_mark.h"
-#include "versions.h"
+
+#include "ultra64.h"
+#include "ultra64/leo.h"
 
 struct Font;
 struct GameState;

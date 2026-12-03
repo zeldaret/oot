@@ -4,15 +4,14 @@
  * Description: Hyrule Castle Gate
  */
 
-#include "z_bg_spot15_saku.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_bg_spot15_saku.h"
 
 #include "assets/objects/object_spot15_obj/object_spot15_obj.h"
 

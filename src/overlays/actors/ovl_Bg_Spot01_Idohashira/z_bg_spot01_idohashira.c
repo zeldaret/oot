@@ -4,22 +4,21 @@
  * Description: Wooden beam above well in Kakariko Village
  */
 
-#include "z_bg_spot01_idohashira.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_bg_spot01_idohashira.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_spot01_objects/object_spot01_objects.h"
 

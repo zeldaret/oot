@@ -37,12 +37,11 @@
  * - blue: like green but even higher frequency
  */
 
-#include "vis.h"
-
 #include "attributes.h"
 #include "color.h"
 #include "gfx.h"
 #include "stack_pad.h"
+#include "vis.h"
 
 #include "ultra64.h"
 #include <stdbool.h>

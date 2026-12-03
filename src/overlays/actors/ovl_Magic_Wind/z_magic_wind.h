@@ -1,9 +1,10 @@
 #ifndef Z_MAGIC_WIND_H
 #define Z_MAGIC_WIND_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "curve.h"
+
+#include "ultra64.h"
 
 struct MagicWind;
 

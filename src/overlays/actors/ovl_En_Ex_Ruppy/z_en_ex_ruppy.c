@@ -1,26 +1,27 @@
-#include "z_en_ex_ruppy.h"
-#include "src/overlays/actors/ovl_En_Diving_Game/z_en_diving_game.h"
-#include "src/overlays/actors/ovl_En_Heishi1/z_en_heishi1.h"
-
-#include "libc64/qrand.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_ex_ruppy.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/rupee.h"
+
+#include "src/overlays/actors/ovl_En_Diving_Game/z_en_diving_game.h"
+#include "src/overlays/actors/ovl_En_Heishi1/z_en_heishi1.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

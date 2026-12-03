@@ -4,15 +4,13 @@
  * Description: Sun Emblem Trigger (Spirit Temple)
  */
 
-#include "z_obj_lightswitch.h"
-#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "sfx.h"
@@ -21,10 +19,13 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_obj_lightswitch.h"
 
 #include "assets/objects/object_lightswitch/object_lightswitch.h"
+
+#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

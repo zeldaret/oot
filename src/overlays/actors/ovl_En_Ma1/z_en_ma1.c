@@ -4,21 +4,20 @@
  * Description: Child Malon
  */
 
-#include "z_en_ma1.h"
-
-#include "gfx.h"
-#include "gfx_setupdl.h"
-#include "segmented_address.h"
-#include "sequence.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
 #include "audio.h"
 #include "face_reaction.h"
+#include "gfx.h"
+#include "gfx_setupdl.h"
 #include "ocarina.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "sequence.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_ma1.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_ma1/object_ma1.h"
 

@@ -4,21 +4,20 @@
  * Description: Wallmaster (Ceiling monster)
  */
 
-#include "z_en_wallmas.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_wallmas.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/shadow_circle.h"
 #include "assets/objects/object_wallmaster/object_wallmaster.h"

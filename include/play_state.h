@@ -1,10 +1,6 @@
 #ifndef PLAY_STATE_H
 #define PLAY_STATE_H
 
-#include "ultra64.h"
-
-#include "prerender.h"
-#include "transition_tile.h"
 #include "actor.h"
 #include "bgcheck.h"
 #include "camera.h"
@@ -18,13 +14,17 @@
 #include "message.h"
 #include "object.h"
 #include "pause.h"
+#include "prerender.h"
 #include "room.h"
 #include "scene.h"
 #include "sfx_source.h"
 #include "skybox.h"
 #include "sram.h"
 #include "transition.h"
+#include "transition_tile.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 union Color_RGBA8_u32;
 struct Path;

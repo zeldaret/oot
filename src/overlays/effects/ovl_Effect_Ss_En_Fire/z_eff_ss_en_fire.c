@@ -4,18 +4,18 @@
  * Description:
  */
 
-#include "z_eff_ss_en_fire.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_eff_ss_en_fire.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
+
+#include "libc64/qrand.h"
 
 #define rScaleMax regs[0]
 #define rScale regs[1]

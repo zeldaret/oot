@@ -35,6 +35,8 @@
 #include "gbi.h"
 #include "abi.h"
 
+#include "ultratypes.h"
+
 #define NUM_SEGMENTS        (16)
 #define SEGMENT_OFFSET(a)   ((u32)(a) & 0x00FFFFFF)
 #define SEGMENT_NUMBER(a)   (((u32)(a) << 4) >> 28)

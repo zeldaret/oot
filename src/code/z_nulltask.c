@@ -1,5 +1,6 @@
-#include "ultra64.h"
 #include "sched.h"
+
+#include "ultra64.h"
 
 /**
  * Blocks the current thread until all queued scheduler tasks have completed.

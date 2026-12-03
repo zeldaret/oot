@@ -1,8 +1,9 @@
 #ifndef PRENMI_BUFF_H
 #define PRENMI_BUFF_H
 
-#include "ultra64.h"
 #include "alignment.h"
+
+#include "ultra64.h"
 
 // This struct is used at osAppNMIBuffer which is not at an 8-byte aligned address. This causes an unaligned access
 // crash if the OSTime variables use 64-bit load/store instructions, which is the case in any MIPS ABI other than O32

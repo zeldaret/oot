@@ -1,9 +1,10 @@
 #ifndef Z_MIR_RAY_H
 #define Z_MIR_RAY_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct MirRay;
 

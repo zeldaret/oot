@@ -4,22 +4,22 @@
  * Description: Floating ice platforms
  */
 
-#include "z_bg_spot08_iceblock.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_spot08_iceblock.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_spot08_obj/object_spot08_obj.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

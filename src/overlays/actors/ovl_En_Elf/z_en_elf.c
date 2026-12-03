@@ -4,32 +4,33 @@
  * Description: Fairy
  */
 
-#include "z_en_elf.h"
-#include "src/overlays/actors/ovl_Elf_Msg/z_elf_msg.h"
-
-#include "libc64/qrand.h"
-#include "libu64/debug.h"
 #include "attributes.h"
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "rand.h"
-#include "regs.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_math.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
 #include "light.h"
 #include "play_state.h"
 #include "player.h"
 #include "quest_hint.h"
+#include "rand.h"
+#include "regs.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_math.h"
+#include "sys_matrix.h"
+#include "z_en_elf.h"
+#include "z_lib.h"
 
-#include "assets/objects/gameplay_keep/fairy_skel.h"
 #include "assets/objects/gameplay_keep/fairy_anim.h"
+#include "assets/objects/gameplay_keep/fairy_skel.h"
+
+#include "src/overlays/actors/ovl_Elf_Msg/z_elf_msg.h"
+
+#include "libc64/qrand.h"
+#include "libu64/debug.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED | ACTOR_FLAG_UPDATE_DURING_OCARINA)
 

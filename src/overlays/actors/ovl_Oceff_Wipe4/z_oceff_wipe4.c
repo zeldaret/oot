@@ -4,18 +4,17 @@
  * Description: Scarecrow's Song and an unused Ocarina Effect
  */
 
-#include "z_oceff_wipe4.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "tex_len.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_oceff_wipe4.h"
 
 #include "assets/objects/gameplay_keep/gameplay_keep.h"
 

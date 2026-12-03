@@ -1,13 +1,14 @@
 #ifndef FILE_SELECT_STATE_H
 #define FILE_SELECT_STATE_H
 
-#include "ultra64.h"
 #include "environment.h"
 #include "game.h"
 #include "message.h"
 #include "skybox.h"
 #include "sram.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 typedef struct FileSelectState {
     /* 0x00000 */ GameState state;

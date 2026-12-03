@@ -1,8 +1,9 @@
 #ifndef Z_EN_PART_H
 #define Z_EN_PART_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnPart;
 

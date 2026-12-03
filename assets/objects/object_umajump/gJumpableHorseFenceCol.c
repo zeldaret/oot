@@ -1,6 +1,6 @@
-#include "object_umajump.h"
 #include "array_count.h"
 #include "camera.h"
+#include "object_umajump.h"
 #include "z_math.h"
 
 BgCamInfo gJumpableHorseFenceBgCamList[] = {

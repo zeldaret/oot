@@ -1,10 +1,12 @@
 #ifndef Z_EN_PO_RELAY_H
 #define Z_EN_PO_RELAY_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
 #include "assets/objects/object_tk/object_tk.h"
+
+#include "ultra64.h"
 
 struct EnPoRelay;
 

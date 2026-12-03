@@ -4,13 +4,13 @@
  * Description: Stops blocks and sets relevant flags when the block is in position.
  */
 
-#include "z_obj_blockstop.h"
-#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
-
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_blockstop.h"
+
+#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
 
 #define FLAGS 0
 

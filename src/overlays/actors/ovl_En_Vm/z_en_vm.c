@@ -4,12 +4,11 @@
  * Description: Beamos
  */
 
-#include "z_en_vm.h"
-#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
@@ -17,13 +16,15 @@
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_vm.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
-#include "assets/objects/object_vm/object_vm.h"
 #include "assets/objects/gameplay_keep/eff_enemy_death_flame.h"
+#include "assets/objects/object_vm/object_vm.h"
+
+#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_UPDATE_CULLING_DISABLED)
 

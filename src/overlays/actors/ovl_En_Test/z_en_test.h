@@ -1,9 +1,11 @@
 #ifndef Z_EN_TEST_H
 #define Z_EN_TEST_H
 
-#include "ultra64.h"
 #include "actor.h"
+
 #include "assets/objects/object_sk2/object_sk2.h"
+
+#include "ultra64.h"
 
 struct EnTest;
 

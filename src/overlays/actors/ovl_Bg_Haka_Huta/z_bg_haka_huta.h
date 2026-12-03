@@ -1,8 +1,9 @@
 #ifndef Z_BG_HAKA_HUTA_H
 #define Z_BG_HAKA_HUTA_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgHakaHutaHiddenContent {
     BG_HAKA_HUTA_HIDDEN_CONTENT_NONE,

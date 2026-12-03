@@ -1,8 +1,9 @@
 #ifndef Z_EN_ENCOUNT1_H
 #define Z_EN_ENCOUNT1_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define SPAWNER_PARAMS(type, number, total) ((type << 0xB) | (number << 0x6) | total)
 

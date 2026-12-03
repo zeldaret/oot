@@ -1,10 +1,11 @@
 #ifndef Z_EN_BOM_BOWL_MAN_H
 #define Z_EN_BOM_BOWL_MAN_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_bg/object_bg.h"
+
+#include "ultra64.h"
 
 typedef enum EnBomBowlManWallState {
     EN_BOM_BOWL_MAN_WALL_STATE_STANDING,

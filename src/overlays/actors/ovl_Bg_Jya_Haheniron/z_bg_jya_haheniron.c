@@ -4,19 +4,20 @@
  * Description: Chunks of Iron Knucle Chair and Pillar
  */
 
+#include "array_count.h"
+#include "effect.h"
+#include "ichain.h"
+#include "play_state.h"
+#include "sfx.h"
+#include "stack_pad.h"
 #include "z_bg_jya_haheniron.h"
+#include "z_lib.h"
+
+#include "assets/objects/object_jya_iron/object_jya_iron.h"
+
 #include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
 
 #include "libc64/qrand.h"
-#include "array_count.h"
-#include "ichain.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-
-#include "assets/objects/object_jya_iron/object_jya_iron.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -1,5 +1,5 @@
-#include "object_zo.h"
 #include "gfx.h"
+#include "object_zo.h"
 
 #define gZoraSplashesTex_WIDTH 16
 #define gZoraSplashesTex_HEIGHT 16

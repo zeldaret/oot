@@ -4,14 +4,13 @@
  * Description: Hint Deku Scrubs (Deku Tree)
  */
 
-#include "z_en_hintnuts.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_hintnuts.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hintnuts/object_hintnuts.h"
 

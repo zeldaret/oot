@@ -4,9 +4,8 @@
  * Description: False Stone Walls (Gerudo Training Grounds)
  */
 
-#include "z_bg_menkuri_nisekabe.h"
-
 #include "play_state.h"
+#include "z_bg_menkuri_nisekabe.h"
 
 #include "assets/objects/object_menkuri_objects/object_menkuri_objects.h"
 

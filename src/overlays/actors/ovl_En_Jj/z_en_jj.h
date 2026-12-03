@@ -1,10 +1,11 @@
 #ifndef Z_EN_JJ_H
 #define Z_EN_JJ_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_jj/object_jj.h"
+
+#include "ultra64.h"
 
 typedef enum EnJjType {
     /* -1 */ EN_JJ_TYPE_MAIN = -1,

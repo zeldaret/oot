@@ -1,11 +1,10 @@
-#include "transition_wipe.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "save.h"
 #include "stack_pad.h"
 #include "tex_len.h"
 #include "transition_instances.h"
+#include "transition_wipe.h"
 
 typedef enum TransitionWipeDirection {
     /* 0 */ TRANS_WIPE_DIR_IN,

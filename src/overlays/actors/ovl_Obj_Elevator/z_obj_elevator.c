@@ -4,15 +4,14 @@
  * Description: Stone Elevator
  */
 
-#include "z_obj_elevator.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_elevator.h"
 
 #include "assets/objects/object_d_elevator/object_d_elevator.h"
 

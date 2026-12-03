@@ -1,20 +1,21 @@
-#include "one_point_cutscene.h"
-
-#include "attributes.h"
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
-#include "array_count.h"
-#include "printf.h"
-#include "quake.h"
-#include "sfx.h"
-#include "terminal.h"
 #include "versions.h"
-#include "z_lib.h"
+#include "array_count.h"
+#include "attributes.h"
 #include "olib.h"
+#include "one_point_cutscene.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "quake.h"
 #include "save.h"
+#include "sfx.h"
+#include "terminal.h"
+#include "z_lib.h"
+
 #include "src/overlays/actors/ovl_En_Sw/z_en_sw.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 static s16 sDisableAttention = false;
 static s16 sUnused = -1;

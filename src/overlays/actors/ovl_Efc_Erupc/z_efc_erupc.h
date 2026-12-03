@@ -1,8 +1,9 @@
 #ifndef Z_EFC_ERUPC_H
 #define Z_EFC_ERUPC_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EfcErupc;
 

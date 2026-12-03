@@ -4,20 +4,21 @@
  * Description: Destructible Wall (Zora's Fountain)
  */
 
-#include "z_bg_spot08_bakudankabe.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_spot08_bakudankabe.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_field_keep/gameplay_field_keep.h"
 #include "assets/objects/object_spot08_obj/object_spot08_obj.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS ACTOR_FLAG_IGNORE_POINT_LIGHTS
 

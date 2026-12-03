@@ -4,24 +4,25 @@
  * Description: Breakable pot
  */
 
-#include "z_obj_tsubo.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "ichain.h"
+#include "item.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "item.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_obj_tsubo.h"
 
 #include "assets/objects/gameplay_dangeon_keep/gameplay_dangeon_keep.h"
 #include "assets/objects/object_tsubo/object_tsubo.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_THROW_ONLY)
 

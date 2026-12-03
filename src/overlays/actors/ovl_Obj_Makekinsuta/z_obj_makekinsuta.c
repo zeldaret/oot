@@ -4,13 +4,12 @@
  * Description: Skulltula Sprouting from Bean Spot
  */
 
-#include "z_obj_makekinsuta.h"
-
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "terminal.h"
 #include "translation.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_obj_makekinsuta.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

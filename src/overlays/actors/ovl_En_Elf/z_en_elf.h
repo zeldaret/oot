@@ -1,9 +1,10 @@
 #ifndef Z_EN_ELF_H
 #define Z_EN_ELF_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct EnElf;
 

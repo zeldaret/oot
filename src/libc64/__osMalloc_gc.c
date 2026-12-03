@@ -1,5 +1,3 @@
-#include "libc64/os_malloc.h"
-
 #include "alignment.h"
 #include "attributes.h"
 #include "fault.h"
@@ -7,6 +5,8 @@
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+
+#include "libc64/os_malloc.h"
 
 #define FILL_ALLOC_BLOCK_FLAG (1 << 0)
 #define FILL_FREE_BLOCK_FLAG (1 << 1)

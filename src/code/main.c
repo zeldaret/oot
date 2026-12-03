@@ -1,6 +1,7 @@
-#include "sys_cfb.h"
-#include "ultra64.h"
 #include "versions.h"
+#include "sys_cfb.h"
+
+#include "ultra64.h"
 
 #pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
                                "ique-cn:0 ntsc-1.0:0 ntsc-1.1:0 ntsc-1.2:0 pal-1.0:0 pal-1.1:0"
@@ -16,15 +17,20 @@ extern struct Scheduler gScheduler;
 extern struct PadMgr gPadMgr;
 extern struct IrqMgr gIrqMgr;
 
-#include "libc64/malloc.h"
-#include "libu64/rcp_utils.h"
-#include "libu64/runtime.h"
+#include "versions.h"
 #include "array_count.h"
 #include "audiomgr.h"
+#if PLATFORM_N64
+#include "cic6105.h"
+#endif
+#include "debug.h"
 #include "debug_arena.h"
 #include "fault.h"
 #include "gfx.h"
 #include "idle.h"
+#if PLATFORM_N64
+#include "n64dd.h"
+#endif
 #include "padmgr.h"
 #include "prenmi_buff.h"
 #include "printf.h"
@@ -34,17 +40,15 @@ extern struct IrqMgr gIrqMgr;
 #include "stack.h"
 #include "stackcheck.h"
 #include "terminal.h"
-#include "translation.h"
-#include "versions.h"
-#if PLATFORM_N64
-#include "cic6105.h"
-#include "n64dd.h"
-#endif
-#include "debug.h"
 #include "thread.h"
+#include "translation.h"
+
+#include "libc64/malloc.h"
+#include "libu64/rcp_utils.h"
+#include "libu64/runtime.h"
 
 #pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
-                               "ique-cn:0 ntsc-1.0:51 ntsc-1.1:51 ntsc-1.2:51 pal-1.0:49 pal-1.1:49"
+                               "ique-cn:0 ntsc-1.0:48 ntsc-1.1:48 ntsc-1.2:48 pal-1.0:46 pal-1.1:46"
 
 extern u8 _buffersSegmentEnd[];
 

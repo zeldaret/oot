@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_DEAD_DS_H
 #define Z_EFF_SS_DEAD_DS_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsDeadDsInitParams {
     /* 0x00 */ Vec3f pos;

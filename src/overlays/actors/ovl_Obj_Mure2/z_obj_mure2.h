@@ -1,8 +1,9 @@
 #ifndef Z_OBJ_MURE2_H
 #define Z_OBJ_MURE2_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ObjMure2;
 

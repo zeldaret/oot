@@ -1,7 +1,8 @@
 #include "array_count.h"
-#include "ultra64.h"
 #include "cutscene_flags.h"
 #include "play_state.h"
+
+#include "ultra64.h"
 
 void CutsceneFlags_UnsetAll(PlayState* play) {
     u8 i;

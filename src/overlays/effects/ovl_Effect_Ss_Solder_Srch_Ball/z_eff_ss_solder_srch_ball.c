@@ -4,13 +4,12 @@
  * Description: Vision sphere for courtyard guards
  */
 
-#include "z_eff_ss_solder_srch_ball.h"
-
 #include "bgcheck.h"
 #include "effect.h"
 #include "play_state.h"
 #include "player.h"
 #include "stack_pad.h"
+#include "z_eff_ss_solder_srch_ball.h"
 
 #define rUnused regs[1]
 

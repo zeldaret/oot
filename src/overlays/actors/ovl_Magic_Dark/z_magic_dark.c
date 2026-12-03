@@ -4,20 +4,19 @@
  * Description: Nayru's Love
  */
 
-#include "z_magic_dark.h"
-
 #include "array_count.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "tex_len.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_magic_dark.h"
 
 #include "assets/objects/gameplay_keep/eff_flash.h"
 #include "assets/objects/gameplay_keep/gameplay_keep_0x32090.h"

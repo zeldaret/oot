@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT11_OASIS_H
 #define Z_BG_SPOT11_OASIS_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgSpot11Oasis;
 

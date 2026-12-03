@@ -4,16 +4,15 @@
  * Description: Sinking lava platform (Ganon's Castle)
  */
 
-#include "z_bg_gnd_firemeiro.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_gnd_firemeiro.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
 

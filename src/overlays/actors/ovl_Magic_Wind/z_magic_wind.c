@@ -4,18 +4,17 @@
  * Description: Farore's Wind
  */
 
-#include "z_magic_wind.h"
-
 #include "array_count.h"
+#include "curve.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "curve.h"
-#include "play_state.h"
-#include "player.h"
+#include "z_magic_wind.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_UPDATE_DURING_OCARINA)
 

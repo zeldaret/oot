@@ -1,8 +1,9 @@
 #ifndef Z_EN_FISH_H
 #define Z_EN_FISH_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum EnFishType {
     EN_FISH_TYPE_NORMAL = -1, // Typically ObjMure-handled (also used in some Zora's fountain cutscene layers)

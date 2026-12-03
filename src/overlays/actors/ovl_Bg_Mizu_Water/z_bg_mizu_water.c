@@ -4,13 +4,12 @@
  * Description: Water plane in Water Temple. Changes height based on switches 0x1C, 0x1D, 0x1E.
  */
 
-#include "z_bg_mizu_water.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "rumble.h"
@@ -18,8 +17,8 @@
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_bg_mizu_water.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_mizu_objects/object_mizu_objects.h"
 

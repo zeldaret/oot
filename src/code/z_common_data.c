@@ -1,11 +1,11 @@
-#include "alignment.h"
-#include "region.h"
-#include "sequence.h"
 #include "versions.h"
-#include "z_locale.h"
+#include "alignment.h"
 #include "environment.h"
+#include "region.h"
 #include "save.h"
+#include "sequence.h"
 #include "transition.h"
+#include "z_locale.h"
 
 #pragma increment_block_number "gc-eu:128 gc-eu-mq:128 gc-jp:128 gc-jp-ce:128 gc-jp-mq:128 gc-us:128 gc-us-mq:128" \
                                "ntsc-1.0:0 ntsc-1.1:0 ntsc-1.2:0 pal-1.0:0 pal-1.1:0"

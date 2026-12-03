@@ -1,5 +1,5 @@
-#include "gfxalloc.h"
 #include "alignment.h"
+#include "gfxalloc.h"
 
 Gfx* Gfx_Open(Gfx* gfx) {
     return gfx + 1;

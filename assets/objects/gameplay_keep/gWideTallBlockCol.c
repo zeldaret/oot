@@ -1,7 +1,7 @@
-#include "gWideTallBlockCol.h"
 #include "array_count.h"
-#include "camera.h"
 #include "bgcheck.h"
+#include "camera.h"
+#include "gWideTallBlockCol.h"
 
 BgCamInfo gWideTallBlockBgCamList[] = {
 #include "assets/objects/gameplay_keep/gWideTallBlockBgCamList.inc.c"

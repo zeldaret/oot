@@ -1,9 +1,10 @@
 #ifndef Z_DEMO_EFFECT_H
 #define Z_DEMO_EFFECT_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "curve.h"
+
+#include "ultra64.h"
 
 struct DemoEffect;
 

@@ -4,35 +4,36 @@
  * Description: Silver rupees, shooting gallery targets, and horseback archery pots
  */
 
-#include "z_en_g_switch.h"
-#include "src/overlays/actors/ovl_En_Syateki_Itm/z_en_syateki_itm.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-#include "src/overlays/effects/ovl_Effect_Ss_HitMark/z_eff_ss_hitmark.h"
-
-#include "libc64/qrand.h"
 #include "attributes.h"
+#include "audio.h"
+#include "debug_display.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_g_switch.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "debug_display.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/gameplay_keep/rupee.h"
 #include "assets/objects/object_tsubo/object_tsubo.h"
+
+#include "src/overlays/actors/ovl_En_Syateki_Itm/z_en_syateki_itm.h"
+#include "src/overlays/effects/ovl_Effect_Ss_HitMark/z_eff_ss_hitmark.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

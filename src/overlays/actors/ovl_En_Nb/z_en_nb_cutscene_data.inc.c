@@ -1,5 +1,5 @@
-#include "z_en_nb.h"
 #include "cutscene_commands.h"
+#include "z_en_nb.h"
 
 // clang-format off
 static CutsceneData gSpiritMedallionCs[] = {

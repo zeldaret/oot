@@ -4,18 +4,18 @@
  * Description:
  */
 
-#include "z_eff_ss_dead_dd.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "printf.h"
-#include "translation.h"
-#include "effect.h"
 #include "play_state.h"
+#include "printf.h"
 #include "skin_matrix.h"
+#include "translation.h"
+#include "z_eff_ss_dead_dd.h"
 
 #include "assets/objects/gameplay_keep/lens_flare.h"
+
+#include "libc64/qrand.h"
 
 #define rScale regs[0]
 #define rPrimColorR regs[2]

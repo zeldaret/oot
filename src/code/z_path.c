@@ -1,9 +1,10 @@
-#include "ultra64.h"
-#include "libc64/math64.h"
-#include "segmented_address.h"
 #include "actor.h"
 #include "path.h"
 #include "play_state.h"
+#include "segmented_address.h"
+
+#include "libc64/math64.h"
+#include "ultra64.h"
 
 Path* Path_GetByIndex(PlayState* play, s16 index, s16 max) {
     Path* path;

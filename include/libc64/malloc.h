@@ -1,8 +1,8 @@
 #ifndef LIBC64_MALLOC_H
 #define LIBC64_MALLOC_H
 
-#include "ultra64.h"
 #include "libc64/os_malloc.h"
+#include "ultra64.h"
 
 void* SystemArena_Malloc(u32 size);
 void* SystemArena_MallocR(u32 size);

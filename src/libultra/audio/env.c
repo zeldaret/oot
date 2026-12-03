@@ -1,9 +1,10 @@
+#include "attributes.h"
 #include "libaudio.h"
-#include "synthInternals.h"
 #include "stdbool.h"
 #include "stddef.h"
+#include "synthInternals.h"
+
 #include "ultra64/convert.h"
-#include "attributes.h"
 
 #define EQPOWER_LENGTH 128
 static s16 eqpower[EQPOWER_LENGTH] = {

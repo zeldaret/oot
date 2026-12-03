@@ -4,16 +4,15 @@
  * Description: Dog
  */
 
-#include "z_en_dog.h"
-
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_en_dog.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_dog/object_dog.h"
 

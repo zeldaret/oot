@@ -1,6 +1,6 @@
 #include "directional_sign_model.h"
-#include "sign_textures.h"
 #include "gfx.h"
+#include "sign_textures.h"
 
 Vtx gSignDirectionalVtx[] = {
 #include "assets/objects/gameplay_keep/gSignDirectionalVtx.inc.c"

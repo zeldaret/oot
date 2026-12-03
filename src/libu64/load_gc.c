@@ -1,9 +1,10 @@
-#include "libu64/overlay.h"
-#include "ultra64.h"
+#include "dma.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "translation.h"
-#include "dma.h"
+
+#include "libu64/overlay.h"
+#include "ultra64.h"
 
 size_t Overlay_Load(uintptr_t vromStart, uintptr_t vromEnd, void* vramStart, void* vramEnd, void* allocatedRamAddr) {
     STACK_PADS(s32, 3);

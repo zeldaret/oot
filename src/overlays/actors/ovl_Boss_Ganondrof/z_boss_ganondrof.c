@@ -4,20 +4,15 @@
  * Description: Phantom Ganon
  */
 
-#include "z_boss_ganondrof.h"
-#include "src/overlays/actors/ovl_En_fHG/z_en_fhg.h"
-#include "src/overlays/actors/ovl_En_Fhg_Fire/z_en_fhg_fire.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Fhg_Flash/z_eff_ss_fhg_flash.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
-#include "libc64/math64.h"
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "attributes.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "light.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
 #include "segmented_address.h"
@@ -26,13 +21,19 @@
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_boss_ganondrof.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_gnd/object_gnd.h"
+
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
+#include "src/overlays/actors/ovl_En_Fhg_Fire/z_en_fhg_fire.h"
+#include "src/overlays/actors/ovl_En_fHG/z_en_fhg.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Fhg_Flash/z_eff_ss_fhg_flash.h"
+#include "src/overlays/effects/ovl_Effect_Ss_Hahen/z_eff_ss_hahen.h"
+
+#include "libc64/math64.h"
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

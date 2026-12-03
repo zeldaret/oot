@@ -1,12 +1,12 @@
+#include "versions.h"
 #include "array_count.h"
+#include "game_over.h"
 #include "letterbox.h"
+#include "play_state.h"
 #include "regs.h"
 #include "rumble.h"
-#include "sequence.h"
-#include "versions.h"
-#include "game_over.h"
-#include "play_state.h"
 #include "save.h"
+#include "sequence.h"
 
 void GameOver_Init(PlayState* play) {
     play->gameOverCtx.state = GAMEOVER_INACTIVE;

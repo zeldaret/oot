@@ -1,8 +1,9 @@
 #ifndef Z_BOSS_VA_H
 #define Z_BOSS_VA_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BossVa;
 

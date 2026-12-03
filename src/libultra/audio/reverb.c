@@ -1,10 +1,11 @@
+#include "attributes.h"
 #include "libaudio.h"
-#include "synthInternals.h"
 #include "stdbool.h"
 #include "stddef.h"
 #include "stdint.h"
+#include "synthInternals.h"
+
 #include "ultra64/convert.h"
-#include "attributes.h"
 
 #define RANGE 2.0
 

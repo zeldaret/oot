@@ -1,8 +1,9 @@
 #ifndef Z_EFF_SS_HITMARK_H
 #define Z_EFF_SS_HITMARK_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsHitMarkInitParams {
     /* 0x00 */ s32 type;

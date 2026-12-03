@@ -4,16 +4,15 @@
  * Description: Zora's Domain Waterfall and Ice
  */
 
-#include "z_bg_spot07_taki.h"
-
+#include "versions.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "versions.h"
 #include "play_state.h"
 #include "save.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_bg_spot07_taki.h"
 
 #include "assets/objects/object_spot07_object/object_spot07_object.h"
 

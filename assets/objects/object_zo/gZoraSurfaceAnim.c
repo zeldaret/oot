@@ -1,5 +1,5 @@
-#include "object_zo.h"
 #include "array_count.h"
+#include "object_zo.h"
 
 s16 gZoraSurfaceFrameData[] = {
 #include "assets/objects/object_zo/gZoraSurfaceFrameData.inc.c"

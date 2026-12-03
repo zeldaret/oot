@@ -4,14 +4,13 @@
  * Description: Tower of Rupees
  */
 
-#include "z_obj_mure3.h"
-
 #include "ichain.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_mure3.h"
 
 #define FLAGS 0
 

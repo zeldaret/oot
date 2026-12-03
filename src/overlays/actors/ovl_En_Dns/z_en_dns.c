@@ -3,21 +3,20 @@
  * Overlay: En_Dns
  * Description: Deku Salesman - Sale Phase
  */
-#include "z_en_dns.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "printf.h"
-#include "sfx.h"
-#include "z_en_item00.h"
-#include "z_lib.h"
-#include "effect.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
 #include "save.h"
+#include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_en_dns.h"
+#include "z_en_item00.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_shopnuts/object_shopnuts.h"
 

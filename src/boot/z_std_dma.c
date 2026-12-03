@@ -18,12 +18,10 @@
  * There are some additional provisions to ensure that audio DMA is particularly high-speed, the audio data is assumed
  * to be uncompressed and the request queue and address translation is skipped.
  */
-#include "libc64/sleep.h"
-#include "libc64/sprintf.h"
-#include "libu64/debug.h"
 #include "array_count.h"
 #include "attributes.h"
 #include "carthandle.h"
+#include "dma.h"
 #include "fault.h"
 #include "idle.h"
 #if PLATFORM_IQUE
@@ -39,12 +37,15 @@
 #include "stack_pad.h"
 #include "stackcheck.h"
 #include "terminal.h"
+#include "thread.h"
 #include "translation.h"
 #if !PLATFORM_IQUE
 #include "yaz0.h"
 #endif
-#include "dma.h"
-#include "thread.h"
+
+#include "libc64/sleep.h"
+#include "libc64/sprintf.h"
+#include "libu64/debug.h"
 
 #pragma increment_block_number "gc-eu:0 gc-eu-mq:0 gc-jp:0 gc-jp-ce:0 gc-jp-mq:0 gc-us:0 gc-us-mq:0 ntsc-1.2:82" \
                                "pal-1.0:80 pal-1.1:80"

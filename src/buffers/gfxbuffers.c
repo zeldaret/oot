@@ -1,6 +1,7 @@
 #include "alignment.h"
 #include "buffers.h"
 #include "gfx.h"
+
 #include "ultra64.h"
 
 ALIGNED(16) u64 gGfxSPTaskOutputBuffer[0x3000];

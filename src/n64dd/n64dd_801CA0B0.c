@@ -1,9 +1,9 @@
+#include "array_count.h"
+#include "attributes.h"
+#include "color.h"
 #include "n64dd.h"
 
 #include "libc64/aprintf.h"
-#include "attributes.h"
-#include "array_count.h"
-#include "color.h"
 
 // Draws text to framebuffer
 typedef struct struct_801CA704 {

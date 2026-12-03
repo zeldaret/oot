@@ -4,12 +4,13 @@
  * Description: Lake Hylia Sun hitbox and Song of Storms Fairy spawner
  */
 
-#include "z_shot_sun.h"
-#include "src/overlays/actors/ovl_Demo_Kankyo/z_demo_kankyo.h"
-#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
-
+#include "environment.h"
+#include "ocarina.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
@@ -18,13 +19,12 @@
 #include "translation.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "environment.h"
-#include "ocarina.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+#include "z_shot_sun.h"
 
 #include "assets/scenes/overworld/spot06/spot06_scene.h"
+
+#include "src/overlays/actors/ovl_Demo_Kankyo/z_demo_kankyo.h"
+#include "src/overlays/actors/ovl_En_Elf/z_en_elf.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

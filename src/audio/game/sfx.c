@@ -1,12 +1,13 @@
 #include "array_count.h"
 #include "attributes.h"
+#include "audio.h"
 #include "audiothread_cmd.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
+
 #include "ultra64.h"
-#include "audio.h"
 
 typedef struct SfxRequest {
     /* 0x00 */ u16 sfxId;

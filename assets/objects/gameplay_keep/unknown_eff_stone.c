@@ -1,5 +1,5 @@
-#include "unknown_eff_stone.h"
 #include "gfx.h"
+#include "unknown_eff_stone.h"
 
 u64 gUnknownEffStone1Tex[TEX_LEN(u64, gUnknownEffStone1Tex_WIDTH, gUnknownEffStone1Tex_HEIGHT, 8)] = {
 #include "assets/objects/gameplay_keep/gUnknownEffStone1Tex.ia8.inc.c"

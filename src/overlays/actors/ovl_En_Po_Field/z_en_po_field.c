@@ -4,25 +4,25 @@
  * Description: Field Poe
  */
 
-#include "z_en_po_field.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "segmented_address.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "effect.h"
 #include "light.h"
 #include "play_state.h"
 #include "player.h"
 #include "save.h"
+#include "segmented_address.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "sys_matrix.h"
+#include "z_en_po_field.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/object_po_field/object_po_field.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS                                                                                 \
     (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE | ACTOR_FLAG_UPDATE_CULLING_DISABLED | \

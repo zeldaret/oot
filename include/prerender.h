@@ -1,8 +1,9 @@
 #ifndef PRERENDER_H
 #define PRERENDER_H
 
-#include "ultra64.h"
 #include "listalloc.h"
+
+#include "ultra64.h"
 
 typedef struct PreRender {
     /* 0x00 */ s32 width;

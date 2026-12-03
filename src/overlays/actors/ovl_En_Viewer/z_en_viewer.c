@@ -4,36 +4,37 @@
  * Description: Cutscene Actors
  */
 
-#include "z_en_viewer.h"
-#include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
-#include "src/overlays/actors/ovl_En_Ganon_Mant/z_en_ganon_mant.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "seqcmd.h"
 #include "sequence.h"
 #include "sfx.h"
+#include "skin.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_viewer.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "save.h"
-#include "skin.h"
 
-#include "assets/objects/object_zl4/object_zl4.h"
 #include "assets/objects/gameplay_keep/eff_fire.h"
-#include "assets/objects/object_horse_zelda/object_horse_zelda.h"
-#include "assets/objects/object_horse_ganon/object_horse_ganon.h"
-#include "assets/objects/object_im/object_im.h"
-#include "assets/objects/object_gndd/object_gndd.h"
 #include "assets/objects/object_ganon/object_ganon.h"
+#include "assets/objects/object_gndd/object_gndd.h"
+#include "assets/objects/object_horse_ganon/object_horse_ganon.h"
+#include "assets/objects/object_horse_zelda/object_horse_zelda.h"
+#include "assets/objects/object_im/object_im.h"
 #include "assets/objects/object_opening_demo1/object_opening_demo1.h"
+#include "assets/objects/object_zl4/object_zl4.h"
+
+#include "src/overlays/actors/ovl_Boss_Ganon/z_boss_ganon.h"
+#include "src/overlays/actors/ovl_En_Ganon_Mant/z_en_ganon_mant.h"
+
+#include "libc64/qrand.h"
 
 #pragma increment_block_number "ntsc-1.0:128"
 

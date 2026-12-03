@@ -1,8 +1,9 @@
 #ifndef Z_BG_YDAN_SP_H
 #define Z_BG_YDAN_SP_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgYdanSp;
 

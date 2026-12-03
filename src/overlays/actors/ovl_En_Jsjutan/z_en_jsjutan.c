@@ -4,22 +4,22 @@
  * Description: Magic carpet man's carpet
  */
 
-#include "z_en_jsjutan.h"
-#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
-
 #include "array_count.h"
 #include "attributes.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "tex_len.h"
+#include "z_en_jsjutan.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
+
+#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

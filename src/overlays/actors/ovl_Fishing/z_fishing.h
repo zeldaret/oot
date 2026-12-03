@@ -1,9 +1,10 @@
 #ifndef Z_FISHING_H
 #define Z_FISHING_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "light.h"
+
+#include "ultra64.h"
 
 struct Fishing;
 

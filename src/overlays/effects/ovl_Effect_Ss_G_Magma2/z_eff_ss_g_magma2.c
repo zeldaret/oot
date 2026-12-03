@@ -4,15 +4,14 @@
  * Description:
  */
 
-#include "z_eff_ss_g_magma2.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_eff_ss_g_magma2.h"
 
 #include "assets/objects/object_kingdodongo/object_kingdodongo.h"
 

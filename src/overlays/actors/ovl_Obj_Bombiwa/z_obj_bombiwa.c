@@ -4,20 +4,21 @@
  * Description: Round, brown, breakable boulder
  */
 
-#include "z_obj_bombiwa.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "rand.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_obj_bombiwa.h"
 
 #include "assets/objects/object_bombiwa/object_bombiwa.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

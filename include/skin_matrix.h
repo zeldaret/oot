@@ -1,8 +1,9 @@
 #ifndef SKIN_MATRIX_H
 #define SKIN_MATRIX_H
 
-#include "ultra64.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 struct GraphicsContext;
 

@@ -1,11 +1,11 @@
 #ifndef SKYBOX_H
 #define SKYBOX_H
 
-#include "ultra64/ultratypes.h"
-#include "ultra64/gbi.h"
-
 #include "romfile.h"
 #include "z_math.h"
+
+#include "ultra64/gbi.h"
+#include "ultra64/ultratypes.h"
 
 struct GameState;
 struct GraphicsContext;

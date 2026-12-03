@@ -4,18 +4,17 @@
  * Description: Ice Smoke
  */
 
-#include "z_eff_ss_ice_smoke.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "segmented_address.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
+#include "z_eff_ss_ice_smoke.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_fz/object_fz.h"
 

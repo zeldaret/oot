@@ -4,22 +4,21 @@
  * Description: Lake Hylia Objects
  */
 
-#include "z_bg_spot06_objects.h"
-
 #include "array_count.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_spot06_objects.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_spot06_objects/object_spot06_objects.h"
 

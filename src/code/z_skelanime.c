@@ -1,8 +1,7 @@
-#include "animation.h"
-#include "animation_legacy.h"
-
 #include "actor.h"
 #include "alignment.h"
+#include "animation.h"
+#include "animation_legacy.h"
 #include "attributes.h"
 #include "avoid_ub.h"
 #include "dma.h"

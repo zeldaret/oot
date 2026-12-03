@@ -4,18 +4,17 @@
  * Description: Stone Hookshot Target
  */
 
-#include "z_obj_hsblock.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_hsblock.h"
 
 #include "assets/objects/object_d_hsblock/object_d_hsblock.h"
 

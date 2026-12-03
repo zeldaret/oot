@@ -1,5 +1,5 @@
-#include "shadow_foot.h"
 #include "gfx.h"
+#include "shadow_foot.h"
 
 Gfx gFootShadowDL[12] = {
 #include "assets/objects/gameplay_keep/gFootShadowDL.inc.c"

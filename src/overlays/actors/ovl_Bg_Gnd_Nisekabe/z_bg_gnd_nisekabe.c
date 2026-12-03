@@ -4,9 +4,8 @@
  * Description: Ganon's Castle Fake Wall
  */
 
-#include "z_bg_gnd_nisekabe.h"
-
 #include "play_state.h"
+#include "z_bg_gnd_nisekabe.h"
 
 #include "assets/objects/object_demo_kekkai/object_demo_kekkai.h"
 

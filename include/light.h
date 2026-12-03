@@ -1,9 +1,10 @@
 #ifndef LIGHT_H
 #define LIGHT_H
 
+#include "z_math.h"
+
 #include "ultra64.h"
 #include "ultra64/gbi.h"
-#include "z_math.h"
 
 struct GraphicsContext;
 struct PlayState;

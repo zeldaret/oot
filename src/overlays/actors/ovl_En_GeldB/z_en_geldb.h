@@ -1,10 +1,11 @@
 #ifndef Z_EN_GELDB_H
 #define Z_EN_GELDB_H
 
-#include "ultra64.h"
 #include "actor.h"
 
 #include "assets/objects/object_geldb/object_geldb.h"
+
+#include "ultra64.h"
 
 struct EnGeldB;
 

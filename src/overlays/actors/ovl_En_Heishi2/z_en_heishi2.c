@@ -4,28 +4,28 @@
  * Description: Hyrulian Guards
  */
 
-#include "z_en_heishi2.h"
-#include "src/overlays/actors/ovl_Bg_Gate_Shutter/z_bg_gate_shutter.h"
-#include "src/overlays/actors/ovl_Bg_Spot15_Saku/z_bg_spot15_saku.h"
-#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "rand.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_heishi2.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
-#include "assets/objects/object_sd/object_sd.h"
 #include "assets/objects/object_link_child/object_link_child.h"
+#include "assets/objects/object_sd/object_sd.h"
+
+#include "src/overlays/actors/ovl_Bg_Gate_Shutter/z_bg_gate_shutter.h"
+#include "src/overlays/actors/ovl_Bg_Spot15_Saku/z_bg_spot15_saku.h"
+#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

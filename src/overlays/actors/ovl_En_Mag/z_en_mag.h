@@ -1,9 +1,10 @@
 #ifndef Z_EN_MAG_H
 #define Z_EN_MAG_H
 
-#include "ultra64.h"
 #include "actor.h"
 #include "message.h"
+
+#include "ultra64.h"
 
 struct EnMag;
 

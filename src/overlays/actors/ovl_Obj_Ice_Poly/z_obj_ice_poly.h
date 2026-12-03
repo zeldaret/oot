@@ -1,8 +1,9 @@
 #ifndef Z_OBJ_ICE_POLY_H
 #define Z_OBJ_ICE_POLY_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ObjIcePoly;
 

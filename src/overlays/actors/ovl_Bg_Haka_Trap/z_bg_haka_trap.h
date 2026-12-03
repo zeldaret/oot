@@ -1,8 +1,9 @@
 #ifndef Z_BG_HAKA_TRAP_H
 #define Z_BG_HAKA_TRAP_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgHakaTrapType {
     /* 0 */ BG_HAKA_TRAP_GUILLOTINE,

@@ -1,8 +1,9 @@
 #ifndef Z_EN_DIVING_GAME_H
 #define Z_EN_DIVING_GAME_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct EnDivingGame;
 

@@ -1,13 +1,12 @@
-#include "file_select.h"
 #include "attributes.h"
-#include "file_select_state.h"
-
 #include "controller.h"
+#include "file_select.h"
+#include "file_select_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "rumble.h"
-#include "sfx.h"
 #include "save.h"
+#include "sfx.h"
 #include "sram.h"
 
 // In iQue versions, this file contains many workarounds for EGCS internal

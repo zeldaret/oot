@@ -1,10 +1,11 @@
+#include "attributes.h"
 #include "libaudio.h"
-#include "synthInternals.h"
 #include "stdbool.h"
 #include "stddef.h"
 #include "stdint.h"
+#include "synthInternals.h"
+
 #include "ultra64/R4300.h"
-#include "attributes.h"
 
 #ifndef MIN
 #define MIN(a, b) (((a) < (b)) ? (a) : (b))

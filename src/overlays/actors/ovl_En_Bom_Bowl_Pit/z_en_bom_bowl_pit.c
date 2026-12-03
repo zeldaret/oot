@@ -4,18 +4,18 @@
  * Description: Bowling Alley bombchu detector for the final wall
  */
 
-#include "z_en_bom_bowl_pit.h"
-#include "src/overlays/actors/ovl_En_Bom_Chu/z_en_bom_chu.h"
-#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
-
-#include "printf.h"
-#include "regs.h"
 #include "camera.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "regs.h"
 #include "save.h"
 #include "sfx.h"
+#include "z_en_bom_bowl_pit.h"
 #include "z_lib.h"
+
+#include "src/overlays/actors/ovl_En_Bom_Chu/z_en_bom_chu.h"
+#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

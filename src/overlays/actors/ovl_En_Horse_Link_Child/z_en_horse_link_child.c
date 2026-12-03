@@ -4,25 +4,24 @@
  * Description: Young Epona
  */
 
-#include "z_en_horse_link_child.h"
-
+#include "actor.h"
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "horse.h"
 #include "ichain.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sfx.h"
+#include "skin.h"
 #include "stack_pad.h"
 #include "sys_math3d.h"
+#include "z_en_horse_link_child.h"
 #include "z_lib.h"
-#include "actor.h"
-#include "horse.h"
-#include "player.h"
-#include "play_state.h"
-#include "save.h"
-#include "skin.h"
 
 #include "assets/objects/object_horse_link_child/object_horse_link_child.h"
 

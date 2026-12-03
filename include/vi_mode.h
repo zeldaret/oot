@@ -1,9 +1,10 @@
 #ifndef VI_MODE_H
 #define VI_MODE_H
 
-#include "ultra64.h"
-#include "libu64/pad.h"
 #include "versions.h"
+
+#include "libu64/pad.h"
+#include "ultra64.h"
 
 typedef enum ViModeEditState {
 #if OOT_VERSION < PAL_1_0

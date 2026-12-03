@@ -4,17 +4,16 @@
  * Description: Windmill Sails
  */
 
-#include "z_bg_spot01_fusya.h"
-
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "sfx.h"
-#include "sys_matrix.h"
-#include "z_lib.h"
-#include "audio.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "sys_matrix.h"
+#include "z_bg_spot01_fusya.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_spot01_objects/object_spot01_objects.h"
 

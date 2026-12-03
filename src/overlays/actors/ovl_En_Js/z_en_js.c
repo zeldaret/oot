@@ -4,16 +4,15 @@
  * Description: Magic Carpet Salesman
  */
 
-#include "z_en_js.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "regs.h"
+#include "save.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_js.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "save.h"
 
 #include "assets/objects/object_js/object_js.h"
 

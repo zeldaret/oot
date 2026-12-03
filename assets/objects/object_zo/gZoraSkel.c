@@ -1,6 +1,6 @@
-#include "object_zo.h"
 #include "array_count.h"
 #include "gfx.h"
+#include "object_zo.h"
 
 u64 gZoraTLUT[] = {
 #include "assets/objects/object_zo/gZoraTLUT.tlut.rgba16.inc.c"

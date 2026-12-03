@@ -1,11 +1,11 @@
 #ifndef ACTOR_H
 #define ACTOR_H
 
-#include "color.h"
 #include "actor_profile.h" // IWYU pragma: export
 #include "animation.h"
-#include "z_math.h"
 #include "collision_check.h"
+#include "color.h"
+#include "z_math.h"
 
 #define ACTOR_NUMBER_MAX 200
 

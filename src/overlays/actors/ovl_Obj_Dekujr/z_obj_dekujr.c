@@ -4,15 +4,14 @@
  * Description: Deku Tree Sprout
  */
 
-#include "z_obj_dekujr.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "save.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_obj_dekujr.h"
 
 #include "assets/objects/object_dekujr/object_dekujr.h"
 

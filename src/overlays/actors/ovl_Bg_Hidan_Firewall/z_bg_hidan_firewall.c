@@ -4,17 +4,16 @@
  * Description: Proximity Triggered Flame Wall
  */
 
-#include "z_bg_hidan_firewall.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_hidan_firewall.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_hidan_objects/object_hidan_objects.h"
 

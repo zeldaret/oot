@@ -1,20 +1,20 @@
-#include "z_en_fish.h"
-
-#include "libc64/qrand.h"
 #include "array_count.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
-#include "printf.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "item.h"
 #include "play_state.h"
 #include "player.h"
+#include "printf.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_en_fish.h"
+#include "z_lib.h"
 
 #include "assets/objects/gameplay_keep/gFishInAirAnim.h"
 #include "assets/objects/gameplay_keep/gFishInWaterAnim.h"
 #include "assets/objects/gameplay_keep/gameplay_keep_0x18610.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

@@ -1,8 +1,9 @@
 #ifndef Z_EN_PEEHAT_H
 #define Z_EN_PEEHAT_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum PeahatType {
     /* -1 */ PEAHAT_TYPE_GROUNDED = -1,

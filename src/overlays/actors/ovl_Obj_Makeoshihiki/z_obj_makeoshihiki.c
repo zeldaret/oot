@@ -4,9 +4,7 @@
  * Description: Push Block puzzle (Hardcoded)
  */
 
-#include "z_obj_makeoshihiki.h"
-#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
-
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "sys_math3d.h"
@@ -14,7 +12,9 @@
 #include "terminal.h"
 #include "translation.h"
 #include "z_lib.h"
-#include "play_state.h"
+#include "z_obj_makeoshihiki.h"
+
+#include "src/overlays/actors/ovl_Obj_Oshihiki/z_obj_oshihiki.h"
 
 #define FLAGS ACTOR_FLAG_DRAW_CULLING_DISABLED
 

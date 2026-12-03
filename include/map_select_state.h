@@ -1,9 +1,10 @@
 #ifndef MAP_SELECT_STATE_H
 #define MAP_SELECT_STATE_H
 
-#include "ultra64.h"
 #include "game.h"
 #include "view.h"
+
+#include "ultra64.h"
 
 struct MapSelectState;
 

@@ -1,5 +1,5 @@
-#include "object_yukabyun.h"
 #include "gfx.h"
+#include "object_yukabyun.h"
 
 Vtx gFloorTileEnemyFragmentVtx[] = {
 #include "assets/objects/object_yukabyun/gFloorTileEnemyFragmentVtx.inc.c"

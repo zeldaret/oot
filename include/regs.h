@@ -1,8 +1,9 @@
 #ifndef REGS_H
 #define REGS_H
 
-#include "ultra64.h"
 #include "versions.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

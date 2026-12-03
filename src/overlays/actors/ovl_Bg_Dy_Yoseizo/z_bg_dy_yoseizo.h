@@ -1,8 +1,9 @@
 #ifndef Z_BG_DY_YOSEIZO_H
 #define Z_BG_DY_YOSEIZO_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 #define BG_DY_YOSEIZO_EFFECT_COUNT 200
 

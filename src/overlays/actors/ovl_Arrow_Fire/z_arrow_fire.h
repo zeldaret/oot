@@ -1,8 +1,9 @@
 #ifndef Z_ARROW_FIRE_H
 #define Z_ARROW_FIRE_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct ArrowFire;
 

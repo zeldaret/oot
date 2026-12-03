@@ -11,9 +11,9 @@
  *
  * @note Original filename is likely z_vibrate.c or similar as it is ordered after z_ss_sram.c and before z_view.c
  */
-#include "rumble.h"
 #include "attributes.h"
 #include "padmgr.h"
+#include "rumble.h"
 #include "z_math.h"
 
 #include "ultra64.h"

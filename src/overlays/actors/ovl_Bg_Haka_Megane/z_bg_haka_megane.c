@@ -4,14 +4,13 @@
  * Description: Shadow Temple and Bottom of the Well Lens of Truth objects
  */
 
-#include "z_bg_haka_megane.h"
-
 #include "attributes.h"
 #include "ichain.h"
 #include "play_state.h"
+#include "z_bg_haka_megane.h"
 
-#include "assets/objects/object_hakach_objects/object_hakach_objects.h"
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
+#include "assets/objects/object_hakach_objects/object_hakach_objects.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED | ACTOR_FLAG_REACT_TO_LENS)
 

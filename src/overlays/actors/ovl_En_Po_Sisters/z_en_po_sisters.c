@@ -4,25 +4,24 @@
  * Description: Forest Temple Four Poe Sisters
  */
 
-#include "z_en_po_sisters.h"
-
 #include "array_count.h"
+#include "audio.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "ichain.h"
+#include "light.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "rand.h"
 #include "sequence.h"
 #include "sfx.h"
-#include "ichain.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "z_en_item00.h"
+#include "z_en_po_sisters.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "light.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/object_po_sisters/object_po_sisters.h"

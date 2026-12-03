@@ -22,5 +22,31 @@ AllowShortFunctionsOnASingleLine: false
 AllowShortEnumsOnASingleLine: false
 AlignEscapedNewlines: Left
 AlignTrailingComments: true
-SortIncludes: false
 TypenameMacros: ['BAD_RETURN', 'ALIGNED']
+
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex:           '^"versions.h"$'
+    Priority:        10
+    SortPriority:    -10
+  - Regex:           '^"assets/.*"$'
+    Priority:        20
+  - Regex:           '^"src/.*"$'
+    Priority:        30
+  - Regex:           '^"libc64/.*"$'
+    Priority:        40
+    SortPriority:    40
+  - Regex:           '^"libu64/.*"$'
+    Priority:        40
+    SortPriority:    41
+  - Regex:           '^"ultra64(.h|/.*)"$'
+    Priority:        40
+    SortPriority:    42
+  - Regex:           '^<.*>$'
+    Priority:        40
+    SortPriority:    43
+  - Regex:           '.*'
+    Priority:        10
+    SortPriority:    10
+IncludeIsMainRegex: '^$'  # Disable detecting "main" headers
+SortIncludes: true

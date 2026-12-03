@@ -4,22 +4,23 @@
  * Description: Destructable Iron Knuckle objects
  */
 
-#include "z_bg_jya_ironobj.h"
-#include "src/overlays/actors/ovl_En_Ik/z_en_ik.h"
-
 #include "attributes.h"
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "translation.h"
+#include "z_bg_jya_ironobj.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/object_jya_iron/object_jya_iron.h"
+
+#include "src/overlays/actors/ovl_En_Ik/z_en_ik.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

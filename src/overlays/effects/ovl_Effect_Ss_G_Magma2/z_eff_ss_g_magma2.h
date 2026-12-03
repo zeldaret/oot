@@ -1,9 +1,10 @@
 #ifndef Z_EFF_SS_G_MAGMA2_H
 #define Z_EFF_SS_G_MAGMA2_H
 
-#include "ultra64.h"
 #include "color.h"
 #include "z_math.h"
+
+#include "ultra64.h"
 
 typedef struct EffectSsGMagma2InitParams {
     /* 0x00 */ Vec3f pos;

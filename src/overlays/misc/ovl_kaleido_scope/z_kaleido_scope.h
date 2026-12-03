@@ -1,10 +1,11 @@
 #ifndef Z_KALEIDO_SCOPE_H
 #define Z_KALEIDO_SCOPE_H
 
-#include "ultra64.h"
 #include "gfx.h"
 #include "inventory.h"
 #include "pause.h"
+
+#include "ultra64.h"
 
 struct PlayState;
 

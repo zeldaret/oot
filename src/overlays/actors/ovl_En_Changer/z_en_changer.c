@@ -4,19 +4,19 @@
  * Description: Treasure Box Shop Minigame
  */
 
-#include "z_en_changer.h"
-#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
-#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
-#include "src/overlays/actors/ovl_Item_Etcetera/z_item_etcetera.h"
-
+#include "debug_display.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
 #include "regs.h"
+#include "save.h"
 #include "terminal.h"
 #include "translation.h"
-#include "debug_display.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_en_changer.h"
+
+#include "src/overlays/actors/ovl_En_Box/z_en_box.h"
+#include "src/overlays/actors/ovl_En_Ex_Item/z_en_ex_item.h"
+#include "src/overlays/actors/ovl_Item_Etcetera/z_item_etcetera.h"
 
 #define FLAGS 0
 

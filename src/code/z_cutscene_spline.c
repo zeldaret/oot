@@ -1,7 +1,8 @@
-#include "ultra64.h"
-#include "z_math.h"
 #include "camera.h"
 #include "cutscene_spline.h"
+#include "z_math.h"
+
+#include "ultra64.h"
 
 // The code in this file is very similar to a spline system used in Super Mario 64 for cutscene camera movement
 

@@ -1,8 +1,9 @@
 #ifndef Z_BG_SPOT09_OBJ_H
 #define Z_BG_SPOT09_OBJ_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 typedef enum BgSpot09ObjType {
     /* 0 */ BG_SPOT09_OBJ_BRIDGE_SIDES,    // bridge geometry, cutscene layer only

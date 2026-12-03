@@ -1,8 +1,9 @@
 #ifndef Z_BG_DDAN_JD_H
 #define Z_BG_DDAN_JD_H
 
-#include "ultra64.h"
 #include "actor.h"
+
+#include "ultra64.h"
 
 struct BgDdanJd;
 

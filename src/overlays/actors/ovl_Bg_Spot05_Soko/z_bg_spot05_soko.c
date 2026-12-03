@@ -4,15 +4,14 @@
  * Description: Sacred Forest Meadow Entities
  */
 
-#include "z_bg_spot05_soko.h"
-
 #include "ichain.h"
 #include "one_point_cutscene.h"
-#include "sfx.h"
-#include "stack_pad.h"
-#include "z_lib.h"
 #include "play_state.h"
 #include "save.h"
+#include "sfx.h"
+#include "stack_pad.h"
+#include "z_bg_spot05_soko.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_spot05_objects/object_spot05_objects.h"
 

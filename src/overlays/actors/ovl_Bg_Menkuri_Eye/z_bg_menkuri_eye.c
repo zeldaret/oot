@@ -4,17 +4,16 @@
  * Description: Eye platform eye switches
  */
 
-#include "z_bg_menkuri_eye.h"
-
 #include "array_count.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_menkuri_eye.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_menkuri_objects/object_menkuri_objects.h"
 

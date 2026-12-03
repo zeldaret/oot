@@ -1,8 +1,9 @@
 #ifndef TRANSITION_WIPE_H
 #define TRANSITION_WIPE_H
 
-#include "ultra64.h"
 #include "color.h"
+
+#include "ultra64.h"
 
 typedef struct TransitionWipe {
     /* 0x000 */ Color_RGBA8_u32 color;

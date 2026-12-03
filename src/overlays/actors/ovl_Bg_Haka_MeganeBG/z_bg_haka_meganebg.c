@@ -20,15 +20,14 @@
  * A metal gate that rises 100 units on switchFlag on.
  */
 
-#include "z_bg_haka_meganebg.h"
-
 #include "attributes.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
 #include "sfx.h"
 #include "stack_pad.h"
+#include "z_bg_haka_meganebg.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
 

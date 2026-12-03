@@ -1,6 +1,6 @@
-#include "sequence.h"
 #include "cutscene_commands.h"
 #include "player.h"
+#include "sequence.h"
 
 // clang-format off
 static CutsceneData gFireMedallionCs[] = {

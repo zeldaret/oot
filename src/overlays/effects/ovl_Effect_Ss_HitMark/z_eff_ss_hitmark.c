@@ -4,16 +4,15 @@
  * Description: Hit Marks
  */
 
-#include "z_eff_ss_hitmark.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
+#include "skin_matrix.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
-#include "skin_matrix.h"
+#include "z_eff_ss_hitmark.h"
 
 #include "assets/objects/gameplay_keep/eff_hitmark.h"
 

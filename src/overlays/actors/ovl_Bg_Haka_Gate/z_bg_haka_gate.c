@@ -4,22 +4,22 @@
  * Description: Truth Spinner Puzzle (Shadow Temple)
  */
 
-#include "z_bg_haka_gate.h"
-
-#include "libc64/qrand.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_bg_haka_gate.h"
 #include "z_lib.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/gameplay_keep/eff_fire.h"
 #include "assets/objects/object_haka_objects/object_haka_objects.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS 0
 

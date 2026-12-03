@@ -4,14 +4,13 @@
  * Description: Skullkid Needle Attack
  */
 
-#include "z_en_skjneedle.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
-#include "play_state.h"
+#include "z_en_skjneedle.h"
 
 #include "assets/objects/object_skj/object_skj.h"
 

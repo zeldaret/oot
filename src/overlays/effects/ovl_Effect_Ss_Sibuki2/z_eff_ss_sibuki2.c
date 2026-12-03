@@ -4,14 +4,13 @@
  * Description: Unfinished and unused bubble effect
  */
 
-#include "z_eff_ss_sibuki2.h"
-
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sys_matrix.h"
-#include "effect.h"
-#include "play_state.h"
+#include "z_eff_ss_sibuki2.h"
 
 #include "assets/objects/gameplay_keep/unused_bubbles.h"
 

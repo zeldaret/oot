@@ -1,28 +1,29 @@
-#include "z_demo_gt.h"
-#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
-
-#include "libc64/qrand.h"
+#include "audio.h"
+#include "effect.h"
+#include "frame_advance.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
 #include "rumble.h"
+#include "save.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_demo_gt.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "effect.h"
-#include "frame_advance.h"
-#include "play_state.h"
-#include "save.h"
 
-#include "assets/objects/object_gt/object_gt.h"
 #include "assets/objects/object_geff/object_geff.h"
+#include "assets/objects/object_gt/object_gt.h"
+
+#include "src/overlays/effects/ovl_Effect_Ss_Kakera/z_eff_ss_kakera.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

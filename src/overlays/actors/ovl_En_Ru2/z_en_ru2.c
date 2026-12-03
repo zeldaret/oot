@@ -4,28 +4,28 @@
  * Description: Adult Ruto
  */
 
-#include "z_en_ru2.h"
-#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
-
 #include "array_count.h"
+#include "audio.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "one_point_cutscene.h"
+#include "play_state.h"
+#include "player.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "segmented_address.h"
 #include "sequence.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_ru2.h"
 #include "z_lib.h"
-#include "audio.h"
-#include "play_state.h"
-#include "player.h"
-#include "save.h"
 
 #include "assets/objects/object_ru2/object_ru2.h"
+
+#include "src/overlays/actors/ovl_Door_Warp1/z_door_warp1.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 

@@ -1,6 +1,7 @@
-#include "libc64/os_malloc.h"
 #include "printf.h"
 #include "translation.h"
+
+#include "libc64/os_malloc.h"
 
 #define LOG_SEVERITY_NOLOG 0
 #define LOG_SEVERITY_ERROR 2

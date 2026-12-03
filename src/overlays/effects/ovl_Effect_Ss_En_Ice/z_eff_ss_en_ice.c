@@ -4,20 +4,19 @@
  * Description: Ice clumps
  */
 
-#include "z_eff_ss_en_ice.h"
-
+#include "versions.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "rand.h"
 #include "stack_pad.h"
 #include "sys_math.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "versions.h"
+#include "z_eff_ss_en_ice.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
 
 #include "assets/objects/gameplay_keep/eff_ice_fragments.h"
 

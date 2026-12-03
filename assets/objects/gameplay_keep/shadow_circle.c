@@ -1,5 +1,5 @@
-#include "shadow_circle.h"
 #include "gfx.h"
+#include "shadow_circle.h"
 
 Gfx gCircleShadowDL[10] = {
 #include "assets/objects/gameplay_keep/gCircleShadowDL.inc.c"

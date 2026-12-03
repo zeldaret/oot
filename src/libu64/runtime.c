@@ -1,7 +1,6 @@
-#include "libu64/runtime.h"
-
 #include "libc64/malloc.h"
 #include "libc64/os_malloc.h"
+#include "libu64/runtime.h"
 
 typedef void (*arg3_800FC868)(void*);
 typedef void (*arg3_800FC8D8)(void*, u32);

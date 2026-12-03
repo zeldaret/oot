@@ -4,18 +4,18 @@
  * Description: Ceiling mirror and puzzle in Spirit Temple top rooms
  */
 
-#include "z_bg_jya_bigmirror.h"
-#include "src/overlays/actors/ovl_Bg_Jya_Cobra/z_bg_jya_cobra.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "translation.h"
-#include "play_state.h"
+#include "z_bg_jya_bigmirror.h"
 
 #include "assets/objects/object_jya_obj/object_jya_obj.h"
+
+#include "src/overlays/actors/ovl_Bg_Jya_Cobra/z_bg_jya_cobra.h"
 
 #define FLAGS (ACTOR_FLAG_UPDATE_CULLING_DISABLED | ACTOR_FLAG_DRAW_CULLING_DISABLED)
 

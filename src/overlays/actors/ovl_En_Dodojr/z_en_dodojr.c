@@ -4,22 +4,23 @@
  * Description: Baby Dodongo
  */
 
-#include "z_en_dodojr.h"
-#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
-
-#include "libc64/qrand.h"
+#include "effect.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
+#include "player.h"
 #include "sfx.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
+#include "z_en_dodojr.h"
 #include "z_en_item00.h"
 #include "z_lib.h"
-#include "effect.h"
-#include "play_state.h"
-#include "player.h"
 
 #include "assets/objects/object_dodojr/object_dodojr.h"
+
+#include "src/overlays/actors/ovl_En_Bom/z_en_bom.h"
+
+#include "libc64/qrand.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_HOSTILE)
 

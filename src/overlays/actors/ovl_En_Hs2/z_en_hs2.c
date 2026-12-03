@@ -4,18 +4,17 @@
  * Description: Carpenter's Son (Child Link version)
  */
 
-#include "z_en_hs2.h"
-
+#include "face_reaction.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "stack_pad.h"
 #include "sys_matrix.h"
 #include "terminal.h"
 #include "translation.h"
+#include "z_en_hs2.h"
 #include "z_lib.h"
-#include "face_reaction.h"
-#include "play_state.h"
 
 #include "assets/objects/object_hs/object_hs.h"
 

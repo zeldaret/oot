@@ -1,7 +1,7 @@
 #include "boomerang.h"
 #include "gameplay_keep_0x16A50.h"
-#include "hilite_textures.h"
 #include "gfx.h"
+#include "hilite_textures.h"
 
 Vtx gBoomerangVtx[] = {
 #include "assets/objects/gameplay_keep/gBoomerangVtx.inc.c"

@@ -1,15 +1,15 @@
 #ifndef TRANSITION_H
 #define TRANSITION_H
 
-#include "ultra64/ultratypes.h"
 #include "ultra64/gbi.h"
+#include "ultra64/ultratypes.h"
 
 // IWYU pragma: begin_exports
 #include "transition_circle.h"
 #include "transition_fade.h"
+#include "transition_instances.h"
 #include "transition_triforce.h"
 #include "transition_wipe.h"
-#include "transition_instances.h"
 // IWYU pragma: end_exports
 
 #define TRANS_TRIGGER_OFF 0 // transition is not active

@@ -4,11 +4,10 @@
  * Description: An unused brown bird
  */
 
-#include "z_en_bird.h"
-
 #include "ichain.h"
-#include "z_lib.h"
 #include "play_state.h"
+#include "z_en_bird.h"
+#include "z_lib.h"
 
 #include "assets/objects/object_bird/object_bird.h"
 

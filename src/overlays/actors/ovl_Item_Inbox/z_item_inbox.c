@@ -4,9 +4,9 @@
  * Description: Zelda's magic effect when opening gates in castle collapse
  */
 
-#include "z_item_inbox.h"
 #include "draw.h"
 #include "play_state.h"
+#include "z_item_inbox.h"
 
 #define FLAGS (ACTOR_FLAG_ATTENTION_ENABLED | ACTOR_FLAG_FRIENDLY)
 

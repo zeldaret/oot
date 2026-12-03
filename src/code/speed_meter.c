@@ -1,18 +1,19 @@
 #pragma increment_block_number "gc-eu:0 gc-eu-mq:0 gc-jp:0 gc-jp-ce:0 gc-jp-mq:0 gc-us:0 gc-us-mq:0 ntsc-1.2:0" \
                                "pal-1.0:0 pal-1.1:0"
-#include "libc64/malloc.h"
-#include "attributes.h"
-#include "libu64/debug.h"
 #include "array_count.h"
+#include "attributes.h"
+#include "game.h"
 #include "gfx.h"
 #include "printf.h"
 #include "regs.h"
 #include "speed_meter.h"
 #include "stack_pad.h"
 #include "terminal.h"
-#include "zelda_arena.h"
-#include "game.h"
 #include "view.h"
+#include "zelda_arena.h"
+
+#include "libc64/malloc.h"
+#include "libu64/debug.h"
 
 /**
  * How much time the audio update on the audio thread (`AudioThread_Update`) took in total, between scheduling the last

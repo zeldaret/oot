@@ -1,17 +1,17 @@
-#include "z_kaleido_scope.h"
-
-#include "libu64/pad.h"
 #include "controller.h"
 #include "gfx.h"
 #include "gfx_setupdl.h"
+#include "play_state.h"
 #include "printf.h"
 #include "regs.h"
+#include "save.h"
 #include "sfx.h"
 #include "translation.h"
-#include "play_state.h"
-#include "save.h"
+#include "z_kaleido_scope.h"
 
 #include "assets/textures/parameter_static/parameter_static.h"
+
+#include "libu64/pad.h"
 
 u8 gAmmoItems[] = {
     ITEM_DEKU_STICK, // SLOT_DEKU_STICK

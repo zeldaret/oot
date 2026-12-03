@@ -4,19 +4,19 @@
  * Description: Water Temple Moving Objects
  */
 
-#include "z_bg_mizu_movebg.h"
-#include "src/overlays/actors/ovl_Bg_Mizu_Water/z_bg_mizu_water.h"
-
 #include "gfx.h"
 #include "gfx_setupdl.h"
 #include "ichain.h"
+#include "play_state.h"
 #include "segmented_address.h"
 #include "sfx.h"
 #include "sys_matrix.h"
+#include "z_bg_mizu_movebg.h"
 #include "z_lib.h"
-#include "play_state.h"
 
 #include "assets/objects/object_mizu_objects/object_mizu_objects.h"
+
+#include "src/overlays/actors/ovl_Bg_Mizu_Water/z_bg_mizu_water.h"
 
 #define FLAGS ACTOR_FLAG_UPDATE_CULLING_DISABLED
 
