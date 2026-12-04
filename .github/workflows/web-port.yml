@@ -43,6 +43,10 @@ jobs:
       - name: Comprobar Emscripten
         run: emcc --version
 
+      - name: Generar geometría de Mario requerida por el motor
+        working-directory: web/engine/libsm64
+        run: python3 import-mario-geo.py
+
       - name: Traducir la interfaz de carga al español
         run: python3 web/patch_shell_es.py web/engine/soh/soh/web/shell.html
 
