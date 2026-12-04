@@ -1,0 +1,86 @@
+name: WebAssembly Port
+
+on:
+  push:
+    branches:
+      - web-port/architecture
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: web-port-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Obtener repositorio y motor web
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Preparar espacio de compilación
+        run: |
+          sudo fallocate -l 6G /mnt/swapfile
+          sudo chmod 600 /mnt/swapfile
+          sudo mkswap /mnt/swapfile
+          sudo swapon /mnt/swapfile
+          sudo apt-get update
+          sudo apt-get install -y build-essential git python3 cmake ninja-build \
+            libglew-dev libsdl2-dev libz-dev zip pkg-config
+
+      - name: Instalar Emscripten
+        uses: mymindstorm/setup-emsdk@v14
+        with:
+          version: 3.1.64
+          actions-cache-folder: emsdk-cache
+
+      - name: Comprobar Emscripten
+        run: emcc --version
+
+      - name: Traducir la interfaz de carga al español
+        run: python3 web/patch_shell_es.py web/engine/soh/soh/web/shell.html
+
+      - name: Compilar el motor WebAssembly
+        working-directory: web/engine
+        run: bash build_web.sh Release
+
+      - name: Preparar sitio web
+        shell: bash
+        run: |
+          set -euo pipefail
+          HTML="$(find web/engine/build-web -type f -name 'soh.html' -print -quit)"
+          test -n "$HTML" || { echo "No se encontró soh.html"; exit 1; }
+          OUT="$(dirname "$HTML")"
+          mkdir -p dist
+          cp "$HTML" dist/index.html
+          cp "$OUT/soh.js" "$OUT/soh.wasm" dist/
+          if [ -f "$OUT/soh.data" ]; then cp "$OUT/soh.data" dist/; fi
+          cp web/engine/soh/soh/web/soh.o2r dist/
+          touch dist/.nojekyll
+          echo "Sitio preparado:"
+          ls -lh dist
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Subir sitio compilado
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-22.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar versión web
+        id: deployment
+        uses: actions/deploy-pages@v4

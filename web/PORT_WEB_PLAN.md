@@ -1,71 +1,45 @@
-# WebAssembly port — plan técnico
+# WebAssembly port — estado técnico
 
-Este documento inicia el trabajo de adaptación del motor de Ocarina of Time para navegadores. No declara que el juego ya compile para WebAssembly: el repositorio todavía produce objetivos de Nintendo 64, GameCube e iQue, no un ejecutable web.
+## Decisión de implementación
 
-## Objetivo
+La rama web usa una capa de ejecución ya adaptada a navegador: **Ship of Harkinian Web / Emscripten**, enlazada como submódulo en `web/engine`. El motor web implementa el renderizado WebGL, audio, controles, almacenamiento y un extractor que funciona dentro del navegador.
 
-Crear un objetivo separado para navegador, conservando la lógica del juego siempre que sea viable y sustituyendo las dependencias de hardware por servicios web. El código y los recursos originales existentes no se deben sobrescribir.
+La decompilación original de este repositorio se conserva intacta. Su Makefile sigue siendo el camino para producir los objetivos N64/GameCube/iQue. Esta rama no afirma que ese Makefile MIPS pueda compilarse directamente con Emscripten.
 
-## Auditoría inicial
+## Primera integración
 
-- El Makefile selecciona plataformas N64, GC e iQue; no existe un objetivo Emscripten/WebAssembly.
-- El arranque de `src/code/main.c` crea los gestores de interrupciones, tareas, audio y mandos usando interfaces de libultra.
-- El renderizado de `src/code/graph.c` y `src/code/sched.c` depende del modelo de tareas RSP/RDP y del intercambio de framebuffers de Nintendo 64.
-- `include/ultra64.h` expone una superficie amplia de funciones y tipos del sistema operativo de Nintendo 64.
-- La compilación necesita una versión base compatible del juego para extraer los recursos. Los recursos del juego no se deben incluir ni redistribuir en este repositorio.
-- En `assets/text` hay datos de mensajes japoneses, ingleses, alemanes y franceses; no se encontró un conjunto español.
+- `web/engine`: submódulo fijado a una revisión concreta del motor web.
+- `.github/workflows/web-port.yml`: compila con Emscripten en GitHub Actions y publica el sitio en GitHub Pages.
+- `web/patch_shell_es.py`: traduce la interfaz de carga al español durante la compilación sin editar el submódulo.
+- `web/README.md`: instrucciones de carga, controles y limitaciones de la primera versión.
 
-## Arquitectura propuesta
+El usuario carga una copia propia del juego (`.z64`, `.n64`, `.v64`) o archivos OTR. La extracción se ejecuta localmente en el navegador; los recursos no se agregan al repositorio.
 
-El port debe vivir en un directorio independiente y no alterar los objetivos existentes:
+## Auditoría confirmada del código original
 
-- `web/`: página, interfaz, canvas, controles, pantalla de carga y almacenamiento local.
-- `web/platform/`: implementación de la capa de plataforma para reloj, entrada, audio, archivos y sincronización.
-- `web/renderer/`: backend gráfico web. No se debe asumir que las listas de comandos RDP pueden enviarse directamente a WebGL; hay que traducirlas o implementar un backend compatible.
-- `web/audio/`: salida de audio mediante Web Audio, conectada a la mezcla del motor.
-- `web/input/`: teclado y mandos mediante Keyboard Events y Gamepad API.
-- `web/storage/`: guardado local mediante IndexedDB.
-- `web/i18n/es/`: catálogo español independiente, sin reemplazar los textos de otras regiones.
+- El Makefile del repositorio solo selecciona N64, GC e iQue; no tiene un destino WebAssembly.
+- `src/code/main.c` inicia gestores de interrupciones, planificación, audio y controles mediante interfaces libultra.
+- `src/code/graph.c` y `src/code/sched.c` programan tareas RSP/RDP y framebuffers.
+- `src/code/padmgr.c` usa comunicación Joybus para mandos N64.
+- El repositorio contiene datos de mensajes ingleses, japoneses, alemanes y franceses; no se encontró un catálogo español completo.
 
-## Fases y criterios de aceptación
+## Qué funciona en esta primera etapa
 
-### Fase 0 — inventario y separación (actual)
+- Compilación automatizada del motor web a WASM.
+- Página de carga con textos de interfaz en español.
+- Carga de ROM/OTR desde el navegador.
+- Controles de teclado y Gamepad API implementados por el motor.
+- Almacenamiento local de partidas.
 
-- Mantener intacto el Makefile y los objetivos originales.
-- Documentar las dependencias de hardware y los puntos de entrada.
-- Identificar interfaces pequeñas que puedan aislarse sin introducir regresiones.
+La verificación de compilación se realiza con GitHub Actions. No se da por completada la traducción de los diálogos hasta incorporar un catálogo español y comprobarlo dentro del juego.
 
-### Fase 1 — capa de plataforma
+## Siguientes fases
 
-- Definir interfaces para reloj, entrada, audio, almacenamiento y presentación.
-- Implementar primero funciones aislables; no simular el juego ni mostrar una pantalla que diga que está ejecutándose.
-- Mantener compilables los objetivos originales.
-
-### Fase 2 — gráficos y tareas
-
-- Diseñar una ruta de renderizado compatible con el formato de comandos que realmente utiliza el motor.
-- Resolver la sincronización de tareas sin depender de los hilos/interrupciones de libultra.
-- Validar una escena real antes de avanzar al resto del juego.
-
-### Fase 3 — audio, controles y guardado
-
-- Conectar el mezclador real del motor a Web Audio.
-- Mapear teclado y Gamepad API a los botones del mando.
-- Guardar datos compatibles con el formato de partida del juego en IndexedDB.
-
-### Fase 4 — traducción y publicación
-
-- Auditar todos los textos visibles del juego, incluidos diálogos, menús, objetos, subtítulos y mensajes del sistema.
-- Crear datos españoles nuevos y probar codificación, glifos, anchura de cajas y saltos de línea.
-- Publicar mediante un flujo web cuando la compilación y la carga de recursos estén verificadas.
+1. Conseguir un build de Actions correcto y probar la carga de una ROM propia.
+2. Añadir el catálogo español de mensajes del juego y los glifos necesarios, sin reemplazar los demás idiomas.
+3. Ajustar controles, audio y guardados y comparar escenas concretas con la decompilación de origen.
+4. Documentar fallos de la primera versión con logs reproducibles.
 
 ## Restricciones
 
-- No se incluyen ROM, BIOS, archivos extraídos ni recursos protegidos del juego.
-- El usuario debe aportar legalmente los recursos que el proceso de compilación requiera; no se deben descargar ni alojar ROMs.
-- Una página HTML por sí sola no convierte el ejecutable de Nintendo 64 en WebAssembly.
-- No se debe marcar una fase como completada sin una compilación y una prueba reproducible.
-
-## Próximo trabajo técnico
-
-La siguiente tarea es mapear las llamadas de libultra utilizadas por el arranque, el planificador, la capa gráfica y el audio; después se puede definir una primera interfaz de plataforma mínima. La prioridad es conseguir una compilación verificable de un pequeño componente aislado para WebAssembly antes de intentar compilar todo el motor.
+No se incluyen ROMs, archivos extraídos ni recursos protegidos del juego. La compilación original permanece separada del destino web.

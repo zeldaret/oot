@@ -1,0 +1,4 @@
+[submodule "web/engine"]
+	path = web/engine
+	url = https://github.com/zalo/shipwright-64.git
+	branch = master
