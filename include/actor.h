@@ -161,9 +161,9 @@ typedef struct ActorShape {
 
 #define ACTOR_FLAGS_CHECK_ALL(thisx, mask) (((thisx)->flags & (mask)) == (mask))
 
-#define COLORFILTER_GET_COLORINTENSITY(colorFilterParams) (((colorFilterParams) & 0x1F00) >> 5)
-#define COLORFILTER_GET_DURATION(colorFilterParams) ((colorFilterParams) & 0xFF)
+// Actor_SetColorFilter flags
 
+// When enabled, the NA_SE_EN_LIGHT_ARROW_HIT sfx is intended to play unless disabled. However, a bug in the function prevents this.
 #define COLORFILTER_COLORFLAG_WHITE 0x8000
 #define COLORFILTER_COLORFLAG_RED  0x4000
 #define COLORFILTER_COLORFLAG_BLUE 0x0000
@@ -173,6 +173,11 @@ typedef struct ActorShape {
 
 #define COLORFILTER_BUFFLAG_XLU    0x2000
 #define COLORFILTER_BUFFLAG_OPA    0x0000
+
+// Actor.colorFilterParams getters
+
+#define COLORFILTER_GET_COLORINTENSITY(colorFilterParams) (((colorFilterParams) & 0x1F00) >> 5)
+#define COLORFILTER_GET_DURATION(colorFilterParams) ((colorFilterParams) & 0xFF)
 
 #define BGCHECKFLAG_GROUND (1 << 0) // Standing on the ground
 #define BGCHECKFLAG_GROUND_TOUCH (1 << 1) // Has touched the ground (only active for 1 frame)

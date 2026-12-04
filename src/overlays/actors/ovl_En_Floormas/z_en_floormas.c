@@ -1122,7 +1122,7 @@ void EnFloormas_Draw(Actor* thisx, PlayState* play) {
 
     Gfx_SetupDL_25Opa(play->state.gfxCtx);
     if (this->collider.base.colMaterial == COL_MATERIAL_HARD) {
-        EffSsDead_ApplyColorFilterOpa1(play, &sInvincibleColor, this->actionTarget % 40, 40);
+        EffSsDead_ApplyColorFilterLoopValueOpa(play, &sInvincibleColor, this->actionTarget % 40, 40);
     }
 
     POLY_OPA_DISP =
@@ -1142,7 +1142,7 @@ void EnFloormas_DrawHighlighted(Actor* thisx, PlayState* play) {
 
     Gfx_SetupDL_25Xlu(play->state.gfxCtx);
     if (this->collider.base.colMaterial == COL_MATERIAL_HARD) {
-        EffSsDead_ApplyColorFilterXlu1(play, &sInvincibleColor, this->actionTarget % 40, 40);
+        EffSsDead_ApplyColorFilterLoopValueXlu(play, &sInvincibleColor, this->actionTarget % 40, 40);
     }
     POLY_XLU_DISP =
         SkelAnime_DrawFlex(play, this->skelAnime.skeleton, this->skelAnime.jointTable, this->skelAnime.dListCount,

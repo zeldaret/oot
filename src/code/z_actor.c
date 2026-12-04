@@ -2621,11 +2621,11 @@ void Actor_Draw(PlayState* play, Actor* actor) {
         }
 
         if (actor->colorFilterParams & COLORFILTER_BUFFLAG_XLU) {
-            EffSsDead_ApplyColorFilterXlu2(play, &color, actor->colorFilterTimer,
-                                           COLORFILTER_GET_DURATION(actor->colorFilterParams));
+            EffSsDead_ApplyColorFilterXlu(play, &color, actor->colorFilterTimer,
+                                          COLORFILTER_GET_DURATION(actor->colorFilterParams));
         } else {
-            EffSsDead_ApplyColorFilterOpa2(play, &color, actor->colorFilterTimer,
-                                           COLORFILTER_GET_DURATION(actor->colorFilterParams));
+            EffSsDead_ApplyColorFilterOpa(play, &color, actor->colorFilterTimer,
+                                          COLORFILTER_GET_DURATION(actor->colorFilterParams));
         }
     }
 

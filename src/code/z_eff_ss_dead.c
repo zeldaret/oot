@@ -18,9 +18,9 @@
  * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
  * strength of the "color filter", where a value of `valueRange`/2 is weakest and the extremes of 0 and `valueRange` are
  * strongest.
- * @param valueRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied. Used to map value to the range 0 to 180 degrees.
  */
-void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
+void EffSsDead_ApplyColorFilterLoopValueOpa(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
     f32 absCos;
@@ -53,9 +53,9 @@ void EffSsDead_ApplyColorFilterOpa1(PlayState* play, Color_RGBA8* color, s16 val
  * @param color the fog color to apply.
  * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
  * strength of the "color filter", where a value of `valueRange` is weakest and strengthens as you approach 0.
- * @param valueRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied. Used to map value to the range 0 to 90 degrees.
  */
-void EffSsDead_ApplyColorFilterOpa2(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
+void EffSsDead_ApplyColorFilterOpa(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     Gfx* displayListHead;
     f32 cos;
 
@@ -102,9 +102,9 @@ void EffSsDead_RestoreEnvironmentFogOpa(PlayState* play) {
  * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
  * strength of the "color filter", where a value of `valueRange`/2 is weakest and the extremes of 0 or `valueRange` are
  * strongest.
- * @param valueRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied. Used to map value to the range 0 to 180 degrees.
  */
-void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
+void EffSsDead_ApplyColorFilterLoopValueXlu(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
     f32 absCos;
@@ -137,9 +137,9 @@ void EffSsDead_ApplyColorFilterXlu1(PlayState* play, Color_RGBA8* color, s16 val
  * @param color the fog color to apply.
  * @param value the curve sample point (mapped across 0 to valueRange) which controls the fog distance. This changes the
  * strength of the "color filter", where a value of `valueRange` is weakest and strengthens as you approach 0.
- * @param valueRange the range of values that can be applied.
+ * @param valueRange the range of values that can be applied. Used to map value to the range 0 to 90 degrees.
  */
-void EffSsDead_ApplyColorFilterXlu2(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
+void EffSsDead_ApplyColorFilterXlu(PlayState* play, Color_RGBA8* color, s16 value, s16 valueRange) {
     f32 cos;
     Gfx* displayListHead;
 

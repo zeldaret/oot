@@ -713,7 +713,7 @@ void EnSyatekiNiw_Draw(Actor* thisx, PlayState* play) {
     if (this->actionFunc != EnSyatekiNiw_SetupRemove) {
         Gfx_SetupDL_25Opa(play->state.gfxCtx);
         if (this->sootTimer != 0) {
-            EffSsDead_ApplyColorFilterOpa1(play, &sootShade, 0, 20);
+            EffSsDead_ApplyColorFilterLoopValueOpa(play, &sootShade, 0, 20);
         }
 
         SkelAnime_DrawFlexOpa(play, this->skelAnime.skeleton, this->skelAnime.jointTable, this->skelAnime.dListCount,

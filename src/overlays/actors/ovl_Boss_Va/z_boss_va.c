@@ -3282,8 +3282,8 @@ void BossVa_Draw(Actor* thisx, PlayState* play) {
                 if (this->actor.colorFilterTimer != 0) {
                     Color_RGBA8 blue = { 0, 0, 255, 255 };
 
-                    EffSsDead_ApplyColorFilterXlu2(play, &blue, this->actor.colorFilterTimer,
-                                                   this->actor.colorFilterParams & 0xFF);
+                    EffSsDead_ApplyColorFilterXlu(play, &blue, this->actor.colorFilterTimer,
+                                                  this->actor.colorFilterParams & 0xFF);
                 }
             }
             break;

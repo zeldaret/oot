@@ -544,7 +544,7 @@ void BgHakaTrap_Draw(Actor* thisx, PlayState* play) {
     STACK_PAD(s32);
 
     if (this->actionFunc == BgHakaTrap_SpikedWall_Burn) {
-        EffSsDead_ApplyColorFilterOpa1(play, &sColorBlack, this->timer + 20, 40);
+        EffSsDead_ApplyColorFilterLoopValueOpa(play, &sColorBlack, this->timer + 20, 40);
     }
     Gfx_DrawDListOpa(play, sDisplayLists[this->dyna.actor.params]);
     if (this->actionFunc == BgHakaTrap_SpikedWall_CloseIn) {
