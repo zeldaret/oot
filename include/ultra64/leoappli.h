@@ -1,3 +1,6 @@
+#include "message.h"
+#include "thread.h"
+
 /*
  *  F i l e N a m e  :  l e o a p p l i . h
  *
