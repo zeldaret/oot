@@ -734,7 +734,7 @@
         <DList Name="gTwinrovaBroomFireTrailDL" Offset="0x2E098"/>
 
         <!-- Twinrova Title Card -->
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gTwinrovaTitleCardTex" Format="ia8" Width="128" Height="80" Offset="0x2E170"/>
         </Version>
         <Version Pattern="pal-.*|gc-eu.*">

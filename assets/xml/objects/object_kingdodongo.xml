@@ -112,7 +112,7 @@
         <Texture Name="object_kingdodongo_Tex_016E10" Format="rgba16" Width="32" Height="16" Offset="0x16E10"/>
         <Texture Name="object_kingdodongo_Tex_017210" Format="rgba16" Width="8" Height="32" Offset="0x17210"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gKingDodongoTitleCardTex" Format="ia8" Width="128" Height="80" Offset="0x17410"/>
         </Version>
         <Version Pattern="pal-.*|gc-eu.*">

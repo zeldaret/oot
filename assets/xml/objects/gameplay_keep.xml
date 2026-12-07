@@ -691,7 +691,7 @@
         <Array Name="gCompassArrowVtx" Count="3" Offset="0xC848">
             <Vtx/>
         </Array>
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Array Name="gameplay_keep_Vtx_00C880" Count="3" Offset="0xC880">
                 <Vtx/>
             </Array>
@@ -712,7 +712,7 @@
         </Array>
         <DList Name="gEffFragments2DL" Length="7"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gGameplayKeepTex_CE60" Format="ia8" Width="32" Height="32" Offset=".+0x8"/>
         </Version>
 
@@ -1137,7 +1137,7 @@
         </Array>
         <Texture Name="gUnknownCircle6Tex" Format="i8" Width="32" Height="32"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Array Name="gameplay_keep_Vtx_039850" Count="4">
                 <Vtx/>
             </Array>
@@ -1212,7 +1212,7 @@
         <DList Name="gHeartPieceExteriorDL" Length="39"/>
         <DList Name="gHeartContainerInteriorDL" Length="33"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Array Name="gameplay_keep_Vtx_03C610" Count="80">
                 <Vtx/>
             </Array>
@@ -1241,14 +1241,14 @@
         <Texture Name="gDropArrows3Tex" Format="rgba16" Width="32" Height="32"/>
         <Texture Name="gDropBombTex" Format="rgba16" Width="32" Height="32"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gUnusedBombchuIconTex" Format="rgba16" Width="32" Height="32"/>
             <Texture Name="gGameplayKeepTex_40580" Format="rgba16" Width="32" Height="32"/>
         </Version>
 
         <Texture Name="gDropRecoveryHeartTex" Format="rgba16" Width="32" Height="32"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gUnusedHeartPieceIconTex" Format="rgba16" Width="32" Height="32"/>
         </Version>
 
@@ -1273,7 +1273,7 @@
         </Array>
         <DList Name="gRupeeDL" Length="26"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gUnusedHeartIconTex" Format="rgba16" Width="32" Height="32"/>
             <Texture Name="gUnusedBombIconTex" Format="rgba16" Width="32" Height="32"/>
             <Texture Name="gUnusedArrowIconTex" Format="rgba16" Width="32" Height="32"/>
@@ -1281,7 +1281,7 @@
 
         <Texture Name="gRupeeLightRedTex" Format="rgba16" Width="4" Height="4"/>
 
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gGameplayKeepTex_46A40" Format="rgba16" Width="4" Height="4"/>
             <Texture Name="gUnusedHeartContainerIconTex" Format="rgba16" Width="32" Height="32"/>
             <Texture Name="gUnusedTreeBarkTex" Format="rgba16" Width="32" Height="32"/>

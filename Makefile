@@ -38,7 +38,7 @@ COMPILER ?= ido
 #   gc-eu          GameCube Europe/PAL
 #   gc-eu-mq       GameCube Europe/PAL Master Quest
 #   gc-jp-ce       GameCube Japan (Collector's Edition disc)
-#   ique-cn        iQue Player (Simplified Chinese)
+#   ique-chs       iQue Player (Simplified Chinese)
 VERSION ?= gc-eu-mq-dbg
 # Number of threads to extract and compress with.
 N_THREADS ?= $(shell nproc)
@@ -185,7 +185,7 @@ else ifeq ($(VERSION),gc-jp-ce)
   BUILD_DATE := 03-10-08
   BUILD_TIME := 21:53:00
   REVISION := 15
-else ifeq ($(VERSION),ique-cn)
+else ifeq ($(VERSION),ique-chs)
   REGION ?= US
   PLATFORM := IQUE
   DEBUG_FEATURES ?= 0
@@ -965,7 +965,7 @@ $(BUILD_DIR)/data/%.o: data/%.s
 	$(CPP) $(CPPFLAGS) -MD -MP -MF $(@:.o=.d) -MT $@ -Iinclude $< | $(AS) $(ASFLAGS) -o $@
 
 ifeq ($(PLATFORM),IQUE)
-  NES_CHARMAP := assets/text/charmap.chn.txt
+  NES_CHARMAP := assets/text/charmap.chs.txt
 else
   NES_CHARMAP := assets/text/charmap.nes.txt
 endif

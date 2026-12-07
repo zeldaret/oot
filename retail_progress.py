@@ -393,7 +393,7 @@ if __name__ == "__main__":
         "--version",
         dest="oot_version",
         help="version to compare",
-        default="ique-cn",
+        default="ique-chs",
     )
     parser.add_argument(
         "--data",

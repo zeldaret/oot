@@ -1,4 +1,4 @@
-# Determines how certain text sequences should be encoded for the CHN text encoding.
+# Determines how certain text sequences should be encoded for the CHS text encoding.
 {
     '\n'            : 0x01,
 
@@ -47,7 +47,7 @@
     'û'             : 0x9D,
     'ü'             : 0x9E,
 
-    # Unfortunately the CN codepoint map does not correspond to any standard encoding,
+    # Unfortunately the CHS codepoint map does not correspond to any standard encoding,
     # characters were added in the order they were needed in the text. The order is
     # reproduced here.
     '你'            : 0xA08C,
