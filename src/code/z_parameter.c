@@ -1127,7 +1127,7 @@ void Interface_SetSceneRestrictions(PlayState* play) {
     InterfaceContext* interfaceCtx = &play->interfaceCtx;
     s16 i = 0;
     u8 sceneId;
-#if OOT_VERSION != IQUE_CHS
+#if !OOT_VERSION_IQUE_ANY
     STACK_PADS(s32, 3);
 #endif
 
