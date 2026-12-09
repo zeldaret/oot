@@ -12,6 +12,12 @@ static OSIoMesg viCounterMsg;
 OSDevMgr __osViDevMgr = { 0 };
 u32 __additional_scanline = 0;
 
+#ifdef BBPLAYER
+#define VI_MGR_THREAD_ID ((LIBULTRA_PATCH >= 1) ? 3401 : 0)
+#else
+#define VI_MGR_THREAD_ID 0
+#endif
+
 void viMgrMain(void*);
 
 void osCreateViManager(OSPri pri) {
@@ -47,7 +53,7 @@ void osCreateViManager(OSPri pri) {
         __osViDevMgr.dma = NULL;
         __osViDevMgr.edma = NULL;
 
-        osCreateThread(&viThread, 0, &viMgrMain, &__osViDevMgr, STACK_TOP(viThreadStack), pri);
+        osCreateThread(&viThread, VI_MGR_THREAD_ID, &viMgrMain, &__osViDevMgr, STACK_TOP(viThreadStack), pri);
         __osViInit();
         osStartThread(&viThread);
         __osRestoreInt(prevInt);

@@ -13,9 +13,16 @@ extern __osExceptionVector __osExceptionPreamble;
 extern OSPiHandle __Dom1SpeedParam;
 extern OSPiHandle __Dom2SpeedParam;
 
+#if defined(BBPLAYER) && LIBULTRA_PATCH >= 1
+char __osBbLibVersion[] = "libultra 12/06/04 08:28:27";
+#endif
+
 u64 osClockRate = OS_CLOCK_RATE;
 s32 osViClock = VI_NTSC_CLOCK;
 u32 __osShutdown = false;
+#if defined(BBPLAYER) && LIBULTRA_PATCH >= 1
+u32 __osShutdownTime = 0;
+#endif
 OSIntMask __OSGlobalIntMask = OS_IM_ALL;
 
 u32 __osFinalrom;
@@ -91,7 +98,9 @@ void OSINITIALIZE_FUNC(void) {
         osRomType = 0;
         osResetType = 0;
         osVersion = 1;
+#if LIBULTRA_PATCH == 0
         osMemSize = 0x400000;
+#endif
     }
 
     if (!__osBbIsBb) {
