@@ -88,7 +88,7 @@
         <DList Name="gVolvagiaSkullPieceModelDL" Offset="0xD6E8"/>
 
         <!-- Boss title card -->
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gVolvagiaTitleCardTex" Format="ia8" Width="128" Height="80" Offset="0xD700"/>
         </Version>
         <Version Pattern="pal-.*|gc-eu.*">

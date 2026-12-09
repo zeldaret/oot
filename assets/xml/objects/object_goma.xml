@@ -168,7 +168,7 @@
         <Texture Name="gGohmaIrisTex" Format="rgba16" Width="32" Height="32" Offset="0x193A8"/>
 
         <!-- Boss title card -->
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Texture Name="gGohmaTitleCardTex" Format="ia8" Width="128" Height="80" Offset="0x19BA8"/>
         </Version>
         <Version Pattern="pal-.*|gc-eu.*">

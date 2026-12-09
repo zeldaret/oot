@@ -251,7 +251,7 @@
             "cStandard": "gnu89"
         },
         {
-            "name": "oot-ique-cn",
+            "name": "oot-ique-chs",
             "compilerArgs": [
                 "-m32"
             ],
@@ -259,13 +259,13 @@
                 "include",
                 "include/libc",
                 "src",
-                "build/ique-cn",
+                "build/ique-chs",
                 ".",
-                "extracted/ique-cn"
+                "extracted/ique-chs"
             ],
             "defines": [
                 "_LANGUAGE_C",
-                "OOT_VERSION=IQUE_CN",
+                "OOT_VERSION=IQUE_CHS",
                 "OOT_REGION=REGION_US",
                 "PLATFORM_N64=0",
                 "PLATFORM_GC=0",

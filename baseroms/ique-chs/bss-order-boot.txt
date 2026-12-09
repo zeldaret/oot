@@ -1,6 +1,6 @@
-// Specification for linker plugin COMMON symbol order for the ique-cn version boot segment
+// Specification for linker plugin COMMON symbol order for the ique-chs version boot segment
 
-build/ique-cn/boot_bss_1.o {
+build/ique-chs/boot_bss_1.o {
     bk;
     __osBaseCounter;
     __osBbRCountWraps;
@@ -19,7 +19,7 @@ build/ique-cn/boot_bss_1.o {
     ifd;
 }
 
-build/ique-cn/boot_bss_boot_main.o {
+build/ique-chs/boot_bss_boot_main.o {
     sBootThreadInfo;
     sIdleThread;
     sIdleThreadStack;
@@ -27,19 +27,19 @@ build/ique-cn/boot_bss_boot_main.o {
     sBootThreadStack;
 }
 
-build/ique-cn/boot_bss_idle.o {
+build/ique-chs/boot_bss_idle.o {
     sMainThread;
     sMainStack;
     sMainStackInfo;
     sPiMgrCmdBuff;
 }
 
-build/ique-cn/boot_bss_viconfig.o {
+build/ique-chs/boot_bss_viconfig.o {
     gViConfigMode;
     gViConfigModeType;
 }
 
-build/ique-cn/boot_bss_z_std_dma.o {
+build/ique-chs/boot_bss_z_std_dma.o {
     sDmaMgrStackInfo;
     sDmaMgrMsgQueue;
     sDmaMgrMsgBuf;
@@ -47,7 +47,7 @@ build/ique-cn/boot_bss_z_std_dma.o {
     sDmaMgrStack;
 }
 
-build/ique-cn/boot_bss_2.o {
+build/ique-chs/boot_bss_2.o {
     __osThreadSave;
     __Dom2SpeedParam;
     __CartRomHandle;

@@ -1,6 +1,6 @@
-// Specification for linker plugin COMMON symbol order for the ique-cn version code segment
+// Specification for linker plugin COMMON symbol order for the ique-chs version code segment
 
-build/ique-cn/code_bss_1.o {
+build/ique-chs/code_bss_1.o {
     D_8015FA8C;
     __osMaxControllers;
     D_8015FA88;
@@ -8,7 +8,7 @@ build/ique-cn/code_bss_1.o {
     __osEepromTimerMsg;
 }
 
-build/ique-cn/code_bss_z_actor.o {
+build/ique-chs/code_bss_z_actor.o {
     D_8015BBA8;
     sCurCeilingPoly;
     sCurCeilingBgId;
@@ -24,7 +24,7 @@ build/ique-cn/code_bss_z_actor.o {
     sAttentionPlayerRotY;
 }
 
-build/ique-cn/code_bss_2.o {
+build/ique-chs/code_bss_2.o {
     __osContPifRam;
     gSaveContext;
     sUnknownBssPadding;
@@ -32,7 +32,7 @@ build/ique-cn/code_bss_2.o {
     __osSiAccessQueue;
 }
 
-build/ique-cn/code_bss_3.o {
+build/ique-chs/code_bss_3.o {
     sCharTexSize;
     sCharTexScale;
     sOcarinaButtonAPrimR;

@@ -17,7 +17,7 @@
 #define GC_EU           13
 #define GC_EU_MQ        14
 #define GC_JP_CE        15
-#define IQUE_CN         16
+#define IQUE_CHS        16
 
 // NTSC/PAL
 #if OOT_VERSION == PAL_1_0 || OOT_VERSION == PAL_1_1 || OOT_VERSION == GC_EU || OOT_VERSION == GC_EU_MQ || OOT_VERSION == GC_EU_DBG_2 || OOT_VERSION == GC_EU_DBG || OOT_VERSION == GC_EU_MQ_DBG

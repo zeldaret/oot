@@ -13,7 +13,7 @@
         <Version Pattern="gc-eu.*|gc-jp-ce|gc-us.*">
             <Texture Name="gTitleCopyright19982003Tex" Format="ia8" Width="160" Height="16"/>
         </Version>
-        <Version Pattern="ique-cn">
+        <Version Pattern="ique-chs">
             <Texture Name="gTitleCopyright19982003IQueTex" Format="ia8" Width="128" Height="32"/>
         </Version>
         <Version Pattern="gc-eu-mq(-dbg)?|gc-us-mq">
@@ -22,7 +22,7 @@
         <Version Pattern="gc-.*-mq(-dbg)?">
             <Texture Name="gTitleUraLogoTex" Format="rgba32" Width="40" Height="40"/>
         </Version>
-        <Version Pattern="gc-.*|ique-cn">
+        <Version Pattern="gc-.*|ique-chs">
             <Texture Name="gTitleDiskTex" Format="ia8" Width="48" Height="16"/>
         </Version>
         <Texture Name="gTitleEffectMask00Tex" Format="i4" Width="64" Height="64"/>
@@ -40,7 +40,7 @@
         <Version Pattern="(ntsc|pal)-.*|gc-.*">
             <Texture Name="gTitleTitleJPNTex" Format="i8" Width="128" Height="16"/>
         </Version>
-        <Version Pattern="ique-cn">
+        <Version Pattern="ique-chs">
             <Texture Name="gTitleTitleCHNTex" Format="i8" Width="128" Height="16"/>
         </Version>
     </File>
