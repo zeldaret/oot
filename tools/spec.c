@@ -141,6 +141,7 @@ static const char *const stmtNames[] =
     [STMT_name]      = "name",
     [STMT_number]    = "number",
     [STMT_romalign]  = "romalign",
+    [STMT_skip_duplicate_include] = "skip_duplicate_include",
     [STMT_stack]     = "stack",
     [STMT_increment] = "increment",
     [STMT_pad_text]  = "pad_text",
@@ -165,6 +166,9 @@ void parse_rom_spec(char *spec, Segment **segments, int *segment_count)
     char *line = spec;
 
     Segment *currSeg = NULL;
+
+    char** skipDuplicateIncludes = NULL;
+    int skipDuplicateIncludesCount = 0;
 
     // iterate over lines
     while (line[0] != 0)
@@ -252,7 +256,19 @@ void parse_rom_spec(char *spec, Segment **segments, int *segment_count)
                         }
                     }
 
+                    bool skipInclude;
                     if (!inc_is_dup) {
+                        skipInclude = false;
+                    } else {
+                        skipInclude = false;
+                        for (int i = 0; i < skipDuplicateIncludesCount; i++) {
+                            if (strcmp(skipDuplicateIncludes[i], inc) == 0) {
+                                skipInclude = true;
+                            }
+                        }
+                    }
+
+                    if (!skipInclude) {
                         currSeg->includesCount++;
                         currSeg->includes = realloc(currSeg->includes, currSeg->includesCount * sizeof(*currSeg->includes));
                         currSeg->includes[currSeg->includesCount - 1].fpath = inc;
@@ -285,6 +301,12 @@ void parse_rom_spec(char *spec, Segment **segments, int *segment_count)
                     break;
                 case STMT_endseg:
                     util_fatal_error("line %i: '%s' outside of a segment definition", lineNum, stmtName);
+                    break;
+                case STMT_skip_duplicate_include:
+                    skipDuplicateIncludesCount++;
+                    skipDuplicateIncludes = realloc(skipDuplicateIncludes, skipDuplicateIncludesCount * sizeof(*skipDuplicateIncludes));
+                    if (!parse_quoted_string(args, &skipDuplicateIncludes[skipDuplicateIncludesCount - 1]))
+                        util_fatal_error("line %i: invalid filename", lineNum);
                     break;
                 default:
                     fprintf(stderr, "warning: '%s' is not implemented\n", stmtName);
