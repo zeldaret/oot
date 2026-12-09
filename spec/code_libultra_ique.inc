@@ -100,7 +100,9 @@
     include "$(BUILD_DIR)/src/libultra/mgu/translate.o"
     include "$(BUILD_DIR)/src/libultra/gu/rotate.o"
     include "$(BUILD_DIR)/src/libultra/os/getcurrfaultedthread.o"
+#if LIBULTRA_PATCH == 0
     include "$(BUILD_DIR)/src/libultra/bb/sk/skapi.o"
+#endif
 #ifndef COMPILER_GCC
     include "$(BUILD_DIR)/src/libultra/bb/sa/common.o"
 #endif

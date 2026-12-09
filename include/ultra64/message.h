@@ -6,6 +6,8 @@
 
 #ifndef BBPLAYER
 #define OS_NUM_EVENTS           15
+#elif LIBULTRA_PATCH >= 1
+#define OS_NUM_EVENTS           34
 #else
 #define OS_NUM_EVENTS           31
 #endif

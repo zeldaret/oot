@@ -108,7 +108,7 @@ void ConsoleLogo_Draw(ConsoleLogoState* this) {
     Vec3f v3;
     Vec3f v1;
     Vec3f v2;
-#if OOT_VERSION != IQUE_CHS
+#if !OOT_VERSION_IQUE_ANY
     STACK_PADS(s32, 2);
 #endif
 

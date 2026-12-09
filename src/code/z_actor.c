@@ -59,6 +59,31 @@ s32 sCurCeilingBgId;
     PRINTF
 #endif
 
+// iQue CHT uses a 16x64 KiB fixed pool at 0x80400000..0x804FFFFF, which overlaps the debug framebuffer/arena.
+#if OOT_VERSION == IQUE_CHT && !DEBUG_FEATURES
+static void* Actor_AllocRegion(s32 size);
+static void Actor_FreeRegion(void* ptr);
+
+#ifdef AVOID_UB
+#define ACTOR_IS_REGION_PTR(ptr) (0x803FFFFF < (uintptr_t)(ptr) && (uintptr_t)(ptr) < 0x80500000)
+#else
+#define ACTOR_IS_REGION_PTR(ptr) (0x803FFFFF < (uintptr_t)(ptr))
+#endif
+
+#define ACTOR_FREE(ptr, file, line) \
+    (!ACTOR_IS_REGION_PTR(ptr) ? ZELDA_ARENA_FREE((ptr), file, line) : Actor_FreeRegion(ptr))
+
+#define ACTOR_MALLOC(actorId, overlaySize, name) \
+    ((actorId) == ACTOR_EN_HORSE ? Actor_AllocRegion(overlaySize) : ZELDA_ARENA_MALLOC(overlaySize, name, 0))
+
+#define ACTOR_MALLOC_R(actorId, overlaySize, name) \
+    ((actorId) == ACTOR_EN_HORSE ? Actor_AllocRegion(overlaySize) : ZELDA_ARENA_MALLOC_R(overlaySize, name, 0))
+#else
+#define ACTOR_FREE(ptr, file, line) ZELDA_ARENA_FREE((ptr), file, line)
+#define ACTOR_MALLOC(actorId, overlaySize, name) ZELDA_ARENA_MALLOC(overlaySize, name, 0)
+#define ACTOR_MALLOC_R(actorId, overlaySize, name) ZELDA_ARENA_MALLOC_R(overlaySize, name, 0)
+#endif
+
 #if DEBUG_FEATURES
 #define ACTOR_COLOR_WARNING VT_COL(YELLOW, BLACK)
 #define ACTOR_COLOR_ERROR VT_COL(RED, WHITE)
@@ -3080,7 +3105,7 @@ void func_80031C3C(ActorContext* actorCtx, PlayState* play) {
     ACTOR_DEBUG_PRINTF(T("絶対魔法領域解放\n", "Absolute magic field deallocation\n"));
 
     if (actorCtx->absoluteSpace != NULL) {
-        ZELDA_ARENA_FREE(actorCtx->absoluteSpace, "../z_actor.c", 6731);
+        ACTOR_FREE(actorCtx->absoluteSpace, "../z_actor.c", 6731);
         actorCtx->absoluteSpace = NULL;
     }
 
@@ -3158,7 +3183,7 @@ void Actor_FreeOverlay(ActorOverlay* actorOverlay) {
                 actorOverlay->loadedRamAddr = NULL;
             } else {
                 ACTOR_DEBUG_PRINTF(T("オーバーレイ解放します\n", "Overlay deallocated\n"));
-                ZELDA_ARENA_FREE(actorOverlay->loadedRamAddr, "../z_actor.c", 6834);
+                ACTOR_FREE(actorOverlay->loadedRamAddr, "../z_actor.c", 6834);
                 actorOverlay->loadedRamAddr = NULL;
             }
         }
@@ -3169,6 +3194,62 @@ void Actor_FreeOverlay(ActorOverlay* actorOverlay) {
 
     PRINTF_RST();
 }
+
+#if OOT_VERSION == IQUE_CHT && !DEBUG_FEATURES
+
+static u16 sActorRegionInUse = 0;
+
+static void* sActorRegionTable[17] = {
+    (void*)0x80400000,
+    (void*)0x80410000,
+    (void*)0x80420000,
+    (void*)0x80430000,
+    (void*)0x80440000,
+    (void*)0x80450000,
+    (void*)0x80460000,
+    (void*)0x80470000,
+    (void*)0x80480000,
+    (void*)0x80490000,
+    (void*)0x804A0000,
+    (void*)0x804B0000,
+    (void*)0x804C0000,
+    (void*)0x804D0000,
+    (void*)0x804E0000,
+    (void*)0x804F0000,
+    NULL,
+};
+
+static void* Actor_AllocRegion(UNUSED s32 size) {
+    u16 used = sActorRegionInUse;
+    s32 i;
+
+#ifdef AVOID_UB
+    if ((u32)size > 0x10000) {
+        return NULL;
+    }
+#endif
+
+    for (i = 0; i < 16; i++) {
+        if (((sActorRegionInUse >> i) & 1) == 0) {
+            break;
+        }
+    }
+
+    if (i < 16) {
+        sActorRegionInUse = used | (1 << i);
+        return sActorRegionTable[i];
+    }
+
+    return NULL;
+}
+
+static void Actor_FreeRegion(void* ptr) {
+    if (ACTOR_IS_REGION_PTR(ptr)) {
+        sActorRegionInUse &= ~(1 << (((s32)ptr - (s32)0x80400000) >> 16));
+    }
+}
+
+#endif
 
 Actor* Actor_Spawn(ActorContext* actorCtx, PlayState* play, s16 actorId, f32 posX, f32 posY, f32 posZ, s16 rotX,
                    s16 rotY, s16 rotZ, s16 params) {
@@ -3210,18 +3291,30 @@ Actor* Actor_Spawn(ActorContext* actorCtx, PlayState* play, s16 actorId, f32 pos
                        6934);
 
                 if (actorCtx->absoluteSpace == NULL) {
-                    actorCtx->absoluteSpace = ZELDA_ARENA_MALLOC_R(
-                        ACTOROVL_ABSOLUTE_SPACE_SIZE, T("AMF:絶対魔法領域", "AMF: absolute magic field"), 0);
+                    actorCtx->absoluteSpace = ACTOR_MALLOC_R(actorId, ACTOROVL_ABSOLUTE_SPACE_SIZE,
+                                                             T("AMF:絶対魔法領域", "AMF: absolute magic field"));
+#if OOT_VERSION == IQUE_CHT && !DEBUG_FEATURES
+                    if (actorCtx->absoluteSpace == NULL) {
+                        actorCtx->absoluteSpace = Actor_AllocRegion(ACTOROVL_ABSOLUTE_SPACE_SIZE);
+                    }
+#endif
                     ACTOR_DEBUG_PRINTF(
                         T("絶対魔法領域確保 %d バイト確保\n", "Absolute magic field allocation %d bytes allocated\n"),
                         ACTOROVL_ABSOLUTE_SPACE_SIZE);
                 }
 
                 overlayEntry->loadedRamAddr = actorCtx->absoluteSpace;
-            } else if (overlayEntry->allocType & ACTOROVL_ALLOC_PERSISTENT) {
-                overlayEntry->loadedRamAddr = ZELDA_ARENA_MALLOC_R(overlaySize, name, 0);
             } else {
-                overlayEntry->loadedRamAddr = ZELDA_ARENA_MALLOC(overlaySize, name, 0);
+                if (overlayEntry->allocType & ACTOROVL_ALLOC_PERSISTENT) {
+                    overlayEntry->loadedRamAddr = ACTOR_MALLOC_R(actorId, overlaySize, name);
+                } else {
+                    overlayEntry->loadedRamAddr = ACTOR_MALLOC(actorId, overlaySize, name);
+                }
+#if OOT_VERSION == IQUE_CHT && !DEBUG_FEATURES
+                if (overlayEntry->loadedRamAddr == NULL) {
+                    overlayEntry->loadedRamAddr = Actor_AllocRegion(overlaySize);
+                }
+#endif
             }
 
             if (overlayEntry->loadedRamAddr == NULL) {
@@ -3263,6 +3356,11 @@ Actor* Actor_Spawn(ActorContext* actorCtx, PlayState* play, s16 actorId, f32 pos
     }
 
     actor = ZELDA_ARENA_MALLOC(profile->instanceSize, name, 1);
+#if OOT_VERSION == IQUE_CHT && !DEBUG_FEATURES
+    if (actor == NULL) {
+        actor = Actor_AllocRegion(profile->instanceSize);
+    }
+#endif
 
     if (actor == NULL) {
         //! @bug ACTOR_RST is passed as an argument instead of being part of the string
@@ -3411,7 +3509,7 @@ Actor* Actor_Delete(ActorContext* actorCtx, Actor* actor, PlayState* play) {
 
     newHead = Actor_RemoveFromCategory(play2, actorCtx, actor);
 
-    ZELDA_ARENA_FREE(actor, "../z_actor.c", 7242);
+    ACTOR_FREE(actor, "../z_actor.c", 7242);
 
     if (overlayEntry->vramStart == NULL) {
         ACTOR_DEBUG_PRINTF(T("オーバーレイではありません\n", "Not an overlay\n"));

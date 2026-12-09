@@ -278,6 +278,35 @@
                 "GBI_DOWHILE"
             ],
             "cStandard": "gnu89"
+        },
+        {
+            "name": "oot-ique-cht",
+            "compilerArgs": [
+                "-m32"
+            ],
+            "includePath": [
+                "include",
+                "include/libc",
+                "src",
+                "build/ique-cht",
+                ".",
+                "extracted/ique-cht"
+            ],
+            "defines": [
+                "_LANGUAGE_C",
+                "OOT_VERSION=IQUE_CHT",
+                "OOT_REGION=REGION_US",
+                "PLATFORM_N64=0",
+                "PLATFORM_GC=0",
+                "PLATFORM_IQUE=1",
+                "BBPLAYER",
+                "DEBUG_FEATURES=0",
+                "NDEBUG",
+                "F3DEX_GBI_2",
+                "F3DEX_GBI_PL",
+                "GBI_DOWHILE"
+            ],
+            "cStandard": "gnu89"
         }
     ],
     "version": 4

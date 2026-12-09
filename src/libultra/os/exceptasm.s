@@ -234,6 +234,22 @@ label:
     li      t2, EXC_INT
     bne     t1, t2, panic
 
+#if defined(BBPLAYER) && LIBULTRA_PATCH >= 1
+    /* Exit to Secure Kernel if PreNMI shutdown times out */
+    la      t1, __osShutdown
+    lw      t2, (t1)
+    beqz    t2, 1f
+    la      t1, __osShutdownTime
+    lw      t1, (t1)
+    MFC0(   t2, C0_COUNT)
+    subu    t2, t2, t1
+    li      t1, 0x5000000
+    sltu    t1, t1, t2
+    beqz    t1, 1f
+    jal     skExit
+1:
+#endif
+
     and     s0, k1, t0
 
 next_interrupt:
@@ -591,6 +607,12 @@ firstnmi:
     /* Set __osShutdown */
     li      t2, 1
     sw      t2, (t1)
+#if defined(BBPLAYER) && LIBULTRA_PATCH >= 1
+    /* Save count register for PreNMI timeout check */
+    MFC0(   t2, C0_COUNT)
+    la      t1, __osShutdownTime
+    sw      t2, (t1)
+#endif
     /* Post a PreNMI event message */
     li      a0, MESG(OS_EVENT_PRENMI)
     jal     send_mesg

@@ -11,6 +11,12 @@ static STACK(piThreadStack, 0x1000);
 static OSMesgQueue piEventQueue;
 static OSMesg piEventBuf[2];
 
+#ifdef BBPLAYER
+#define PI_MGR_THREAD_ID ((LIBULTRA_PATCH >= 1) ? 3301 : 0)
+#else
+#define PI_MGR_THREAD_ID 0
+#endif
+
 OSPiHandle* __osPiTable = NULL;
 OSPiHandle* __osCurrentHandle[] = {
     &__Dom1SpeedParam,
@@ -46,7 +52,8 @@ void osCreatePiManager(OSPri pri, OSMesgQueue* cmdQueue, OSMesg* cmdBuf, s32 cmd
         __osPiDevMgr.dma = __osPiRawStartDma;
         __osPiDevMgr.edma = __osEPiRawStartDma;
 
-        osCreateThread(&piThread, 0, __osDevMgrMain, (void*)&__osPiDevMgr, STACK_TOP(piThreadStack), pri);
+        osCreateThread(&piThread, PI_MGR_THREAD_ID, __osDevMgrMain, (void*)&__osPiDevMgr, STACK_TOP(piThreadStack),
+                       pri);
         osStartThread(&piThread);
 
         __osRestoreInt(prevInt);

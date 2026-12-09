@@ -42,6 +42,9 @@
     include "$(BUILD_DIR)/src/libultra/io/cartrominit.o"
     include "$(BUILD_DIR)/src/libultra/io/devmgr.o"
     include "$(BUILD_DIR)/src/libultra/io/piacs.o"
+#if LIBULTRA_PATCH >= 1
+    include "$(BUILD_DIR)/src/libultra/bb/sk/skapi.o"
+#endif
     include "$(BUILD_DIR)/src/libultra/os/parameters.o"
     include "$(BUILD_DIR)/src/libultra/os/getmemsize.o"
     include "$(BUILD_DIR)/src/libultra/os/initialize.o"

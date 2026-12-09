@@ -35,6 +35,7 @@ jobs:
           - gc-eu-mq       # GameCube Europe/PAL Master Quest
           - gc-jp-ce       # GameCube Japan (Collector's Edition disc)
           - ique-chs       # iQue Player (Simplified Chinese)
+          - ique-cht       # iQue Player (Traditional Chinese)
 
     steps:
       - name: Checkout repository

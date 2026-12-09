@@ -1,5 +1,6 @@
 #include "stddef.h"
 
+#if LIBULTRA_PATCH == 0
 int strcmp(const char* s, const char* t) {
     while (*s == *t) {
         if (*s == '\0') {
@@ -11,6 +12,7 @@ int strcmp(const char* s, const char* t) {
 
     return *s - *t;
 }
+#endif
 
 void* memset(char* s, int c, size_t n) {
     size_t i;
@@ -22,6 +24,7 @@ void* memset(char* s, int c, size_t n) {
     return s;
 }
 
+#if LIBULTRA_PATCH == 0
 int strncmp(const char* s, const char* t, int n) {
     int i;
 
@@ -40,3 +43,4 @@ int strncmp(const char* s, const char* t, int n) {
     }
     return (i != n) ? *s - *t : 0;
 }
+#endif
