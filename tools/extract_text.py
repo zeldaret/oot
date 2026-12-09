@@ -2024,6 +2024,45 @@ class MessageDecoderCHS(MessageDecoderNES):
         # If neither of the above, treat as a single byte char
         return c
 
+# Traditional Chinese characters in nes_font_static order (0xA08C-0xA778). 著 appears twice at 0xA138 and 0xA1F7.
+CHT_CHARS =      """你借到了一顆口袋雞蛋過夜後就會孵出只，用完別忘記把它還回去。歸得克洛！與不同很少啼叫個奇異蘑菇新鮮的都容易變質快拿卡利科藥店吧之知道這兩人間發生\
+什麼事但帶迷失森林物原主偷獵者鋸定是那年輕留下炸彈枚盧比買德庫子可以裝弓換破損格雷劍大城修好交處方見卓拉王…兌券急切地希望點鑄賣掉巨刀鐵匠師所造\
+堅摧卷眼青蛙趁涼海魯湖世上最水在前送贏啦骷髏面具按戴試看著真像怪恐怖嚇基頓受歡迎哦兔兜帽長耳朵太愛讓頭起來有女孩？理更多我們娛樂中心：保齡球場想\
+獎品嗎秘密付錢才告訴玩次要瞄准洞放鼠十機預備開始再差（）撿扔沒能恢複正常請救其他兄弟給勵詛咒解除謝報呀啊被小消滅蜘蛛已經減弱富办法越些驗帮助尋找\
+首先晚行動第二住喜松柔土壤仔細觀察周圍全靠成樣因為種界每現徽章收集作戰績證明征途狀態窗此圖標旁邊數字顯示目量如果區名說裏家族身感止錯擔需箭關系強\
+迫遊戲著射擊從台夠五支武器爭取祝運堆軟泥精靈選擇或鍵並立即時舉置跑投擲疑型甚至飛簷走壁閃光使敵眩暈旋鏢攻遠短鉤條力鏈勾體獲自己根木棒揮舞站攜浪費\
+錘砸碎廢沉雙手鏡神井外也耗魔停笛塞爾達寶散芒施展花風返避退火勳聖尼亞覺醒將賜予茹特她薩莉婭魂納波若暗英帕空瓶紅色命份綠藍和抓伙伴活隨呼喚魚非美豆\
+園合適趣對紀念演奏各律重握盾蹲防禦移表滑反升級延伸距離倍套件隔熱穿潛服淹死壇充滿靴浮懸缺摩擦段勇敢相信超東哥猛龍胃做幸銀臂答應遵守諾言金焰入冷豔\
+包鑰匙打鎖門限于宮內老卻驅喝進然域爍當位撥查某層羅盤隱藏振石繼續努哇公簽臨西便箱意驚話左右賭徒值威增冰結授艱苦訓練該擁而榮義邪惡學步曲烈安影夢幻\
+鐲拔蟲員張據翡翠偉樹托代傳碧商講妖婆堡男情隆牛奶營養排銷售榜朋友搬日客碰燒毀折斷鬥習騎士又承制尺碼護炙侵害底溺掌丁妮席性危往創建娜產罩剛清舒爽般\
+暫脫參加嗯顧片四整三房幹稍候賽鱗跳深歌伊陽搖籃雪壯管術接智慧氣疲憊治療傷且硬技斬積蓄直釋轉效談聽束刻注嗨皇探兒附近半思僅燃紫價高百索何輸雖惜幽妙\
+願勉網牆布藤蔓平爬屏幕頂端掛舊梯嘿飾熄久通狹路慢躲調視角彎旦側落塊推向興引爆呢山坑樓絕總巧臉私語足導寫險雕流粘渾電尾巴幾瞧旗哪召跟拜訪牧爸拯窟蔔\
+肚白馬丟河殿村雲吹寒莊誰教沙漠蓋儂夫等介聯聲嘻曾領統疆怕鳥黑睛暴雨息初六聚封印七認識必須未梭另渡船乘艘咯扇許鬼板畫廊扭天味凍音座鏽漩渦吞嘛牢固殊\
+靜墓培睡掘閱讀式租貨款仍；載貪婪仇恨血腥歷史詭計謎題亡閉今業早招聘兼職雜指啟遺極亮照闖穴伏阻攔朝囚室貝泊泉黎童純潔翻嘴陷野研究考壞竟坐瑪錄釣磅分\
+紋誓忠哈眠瀑國務盯毯踩資瞎難倒阱塘屈鎮徑窄慌允禁激颁噴擾砍持草泰沿實峽谷册追趕市蜃崖灼宣瘋狂滾傘腳共部免規遞登補肉歉刺殺節橫縱禮貌米無孿姐妹改池\
+膽躍任句線範逃期待麗問閑游泳連北棵銳慮擠障碍盔甲假設溫際頑皮姆違盜賊蝴蝶穫崇象貓鷹凱普·博古化笨朗匹雄賺寄卵幼突襲腹絛食筆豎枯矮叢吃震撼吸败蜥蜴\
+蝙蝠否則阿莫斯母繞觸傻遭汀幅敬誘泡擋沃衣炬黏背抵權核挑殼肌縮邦蘇透僵屍麻痹咬吉乃窮盡裂攏娃傀儡親巫低骨斧漏萊彼塔掃描煙蛇弗紮挺八爪迪困陸嗜仙狼懈\
+販麥判喬綻速嗄羞永稻終薇呵父程工存氛籠令敏項歐諒眾悍怎虧掏畢緩沖酷俯瞰哼蝕功糟呸黃類篇論控括冒度檢單懂屋戶致騰模嗒哢咋萎緊決呆悶畏騙苗茁算猜殘婦\
+嬰蔽唯響撫吵境隙逝憶喂輩肩洋溢確跡凝髓混沌降健耕耘星傾沛礎堂萬宗源本替縫懲罰遇懶惰衷勢維秩序抗衡旅順叛憤遼闊茂稱討厭靶飼求材耶誼噓遍譜議吼薄饒稽\
+齊懦抱千辛漂環配帝焦乎欠馴圈局哞既勞祭偽棄耐崗唔佳搭檔負責攀紹忙提纏唉毫毛笑欣賞憐瓜奔嘖踢志宜仿楚挖由捕播謠勤陌傑駿鞭抽享欄逛漢煩匆媽唱墟粗虐鄉\
+徹咕噥簡優惠民灰聰南澈衛熟悉故烏兆企搶奪拼粉番群秒料肯賦婚誠邀斜誕及盛典拍轟植礦采陰罕昏壓悅餓忍咳弄舔醉懷尊嚴滋農饑沮喪奮省撐腦燈隧派狗嗚咣警挪\
+竄峙含痛誇藝撒謊昨炎癢淚穩況磨休柱敲油菜盟驕傲獻噢窒醫甜鰓惱耽擱孤丈訂戒貴財惹腐劑融厚映妻狠泄咿瞞咽恭漲嘎悔猶豫呃糕埃蕩漾餌晃約專剔竅．亂甩髮鰍\
+劇竿符呱團飽犯肅啵吟月詩碑奥揚舍副袖夏賴仆摆雇疙瘩居簧車剩玻璃賠欺育珍床蠻啄、稀棟櫃鼻厲乏飯胡叮咚兵勃苛薪癡掙餿撲良竭慷慨欲愚蠢嘉監獄喔嚮港逆誤\
+獨劃措顏奴罢洗俊罪償犧牲勁歲恩賬珂艾組織伯社架橋碟卑鄙臭佔訝獸刷競帳篷遲繁倦罐牌晨景田孔鑽濃盒溜街概盹敞扉文撞姑娘糊塗依輻微彙縛宰摸侍壘扮惕估執\
+悲拖累彌渴班搞諦哀圓鳴倆善塌埋孫凶聊冤怨購湧劈狐狸票聞喲唬摘愉呦棺溶褐膚顫逗娶逼悠蒙漆彩豐"""
+# Ensure the contents of the above is unique except for the duplicate 著
+assert (CHT_CHARS[172], CHT_CHARS[363]) == ('\u8457', '\u8457'), (CHT_CHARS[172], CHT_CHARS[363])
+assert len(set(CHT_CHARS)) == len(CHT_CHARS) - 1, (len(set(CHT_CHARS)), len(CHT_CHARS))
+
+class MessageDecoderCHT(MessageDecoderCHS):
+    def __init__(self) -> None:
+        super().__init__()
+        # Replace Simplified Chinese characters with Traditional ones
+        for i,c in enumerate(CHT_CHARS):
+            self.extraction_charmap[0xA08C + i] = c
+        # Keep the duplicate 著 codepoint separate
+        self.extraction_charmap[0xA1F7] = "[著]"
+
 class MessageTableDesc:
     def __init__(self, table_name : str, seg_name : str, decoder : MessageDecoder, parent : Optional[int]) -> None:
         self.table_name : str = table_name
@@ -2217,6 +2256,7 @@ def main():
     jpn_decoder = MessageDecoderJPN()
     nes_decoder = MessageDecoderNES()
     chs_decoder = MessageDecoderCHS()
+    cht_decoder = MessageDecoderCHT()
 
     message_tables : List[Optional[MessageTableDesc]] = [None for _ in range(4)] # JP, EN/CHS, FR, DE
     message_table_staff : MessageTableDesc = None
@@ -2236,6 +2276,12 @@ def main():
     elif config.text_lang == "CHS":
         message_tables[0]   = MessageTableDesc("sJpnMessageEntryTable",   "jpn_message_data_static",   jpn_decoder, None)
         message_tables[1]   = MessageTableDesc("sNesMessageEntryTable",   "nes_message_data_static",   chs_decoder, None)
+        message_tables[2]   = None
+        message_tables[3]   = None
+        message_table_staff = MessageTableDesc("sStaffMessageEntryTable", "staff_message_data_static", nes_decoder, None)
+    elif config.text_lang == "CHT":
+        message_tables[0]   = MessageTableDesc("sJpnMessageEntryTable",   "jpn_message_data_static",   jpn_decoder, None)
+        message_tables[1]   = MessageTableDesc("sNesMessageEntryTable",   "nes_message_data_static",   cht_decoder, None)
         message_tables[2]   = None
         message_tables[3]   = None
         message_table_staff = MessageTableDesc("sStaffMessageEntryTable", "staff_message_data_static", nes_decoder, None)
