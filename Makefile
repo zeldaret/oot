@@ -39,6 +39,7 @@ COMPILER ?= ido
 #   gc-eu-mq       GameCube Europe/PAL Master Quest
 #   gc-jp-ce       GameCube Japan (Collector's Edition disc)
 #   ique-chs       iQue Player (Simplified Chinese)
+#   ique-cht       iQue Player (Traditional Chinese)
 VERSION ?= gc-eu-mq-dbg
 # Number of threads to extract and compress with.
 N_THREADS ?= $(shell nproc)
@@ -193,6 +194,14 @@ else ifeq ($(VERSION),ique-chs)
   BUILD_DATE := 03-10-22
   BUILD_TIME := 16:23:19
   REVISION := 0
+else ifeq ($(VERSION),ique-cht)
+  REGION ?= US
+  PLATFORM := IQUE
+  DEBUG_FEATURES ?= 0
+  BUILD_CREATOR := tyu@linuxdev3
+  BUILD_DATE := 06-10-13
+  BUILD_TIME := 14:17:43
+  REVISION := 0
 else
 $(error Unsupported version $(VERSION))
 endif
@@ -233,7 +242,11 @@ else ifeq ($(PLATFORM),GC)
 else ifeq ($(PLATFORM),IQUE)
   CPP_DEFINES += -DPLATFORM_N64=0 -DPLATFORM_GC=0 -DPLATFORM_IQUE=1
   LIBULTRA_VERSION := L
-  LIBULTRA_PATCH := 0
+  ifeq ($(VERSION),ique-cht)
+    LIBULTRA_PATCH := 1
+  else
+    LIBULTRA_PATCH := 0
+  endif
 else
 $(error Unsupported platform $(PLATFORM))
 endif
@@ -722,13 +735,17 @@ $(BUILD_DIR)/src/libultra/%.o: CFLAGS := $(EGCS_CFLAGS) -mno-abicalls
 $(BUILD_DIR)/src/libultra/%.o: CCASFLAGS := $(EGCS_CCASFLAGS)
 $(BUILD_DIR)/src/libultra/%.o: ASOPTFLAGS := $(EGCS_ASOPTFLAGS)
 
-$(BUILD_DIR)/src/libultra/reg/_%.o: OPTFLAGS := -O0
 $(BUILD_DIR)/src/libultra/reg/_%.o: MIPS_VERSION := -mgp64 -mfp64 -mips3
 
 $(BUILD_DIR)/src/libultra/audio/%.o: OPTFLAGS := -O2
 
+ifeq ($(LIBULTRA_PATCH),0)
+$(BUILD_DIR)/src/libultra/reg/_%.o: OPTFLAGS := -O0
 $(BUILD_DIR)/src/libultra/libc/ll.o: OPTFLAGS := -O0
 $(BUILD_DIR)/src/libultra/libc/llcvt.o: OPTFLAGS := -O0
+else
+$(BUILD_DIR)/src/libultra/reg/_%.o: OPTFLAGS := -O2
+endif
 
 $(BUILD_DIR)/src/libultra/os/exceptasm.o: MIPS_VERSION := -mips3
 $(BUILD_DIR)/src/libultra/os/invaldcache.o: MIPS_VERSION := -mips3
@@ -795,7 +812,11 @@ $(BUILD_DIR)/src/libultra/gu/%.o: OPTFLAGS := -O2
 $(BUILD_DIR)/src/libultra/io/%.o: OPTFLAGS := -O2
 $(BUILD_DIR)/src/libultra/libc/%.o: OPTFLAGS := -O2
 ifeq ($(PLATFORM),IQUE)
+ifeq ($(LIBULTRA_PATCH),0)
 $(BUILD_DIR)/src/libultra/os/%.o: OPTFLAGS := -O0
+else
+$(BUILD_DIR)/src/libultra/os/%.o: OPTFLAGS := -O2
+endif
 else
 $(BUILD_DIR)/src/libultra/os/%.o: OPTFLAGS := -O1
 endif
@@ -896,8 +917,14 @@ endif
 
 #### Various Recipes ####
 
+ROMC_DEPS :=
 ifeq ($(PLATFORM),IQUE)
   COMPRESS_ARGS := --format gzip --pad-to 0x4000
+  ifeq ($(VERSION),ique-cht)
+    ifneq ($(NON_MATCHING),1)
+      ROMC_DEPS := $(BASEROM_DIR)/compressed-padding.bin
+    endif
+  endif
   CIC = 6102
 else
   COMPRESS_ARGS := --format yaz0 --pad-to 0x800000 --fill-padding-bytes
@@ -909,8 +936,13 @@ $(ROM): $(ELF)
 	$(OBJCOPY) --pad-to 0x$$($(OBJDUMP) -t $< | grep _RomSize | cut -d ' ' -f 1) -O binary $< $@
 	$(PYTHON) -m ipl3checksum sum --cic $(CIC) --update $@
 
-$(ROMC): $(ROM) $(ELF) $(BUILD_DIR)/compress_ranges.txt
+$(ROMC): $(ROM) $(ELF) $(BUILD_DIR)/compress_ranges.txt $(ROMC_DEPS)
 	$(PYTHON) tools/compress.py --in $(ROM) --out $@ --dmadata-start `./tools/dmadata_start.sh $(NM) $(ELF)` --compress `cat $(BUILD_DIR)/compress_ranges.txt` --threads $(N_THREADS) $(COMPRESS_ARGS)
+ifeq ($(VERSION),ique-cht)
+ifneq ($(NON_MATCHING),1)
+	$(PYTHON) tools/patch_ique_cht_padding.py $@ $(BASEROM_DIR)/compressed-padding.bin
+endif
+endif
 	$(PYTHON) -m ipl3checksum sum --cic $(CIC) --update $@
 
 LDFLAGS := -T $(LDSCRIPT) -T $(BUILD_DIR)/linker_scripts/makerom.ld -T $(BUILD_DIR)/undefined_syms.txt --emit-relocs -Map $(MAP)
@@ -964,7 +996,9 @@ $(BUILD_DIR)/baserom/%.o: $(EXTRACTED_DIR)/baserom/%
 $(BUILD_DIR)/data/%.o: data/%.s
 	$(CPP) $(CPPFLAGS) -MD -MP -MF $(@:.o=.d) -MT $@ -Iinclude $< | $(AS) $(ASFLAGS) -o $@
 
-ifeq ($(PLATFORM),IQUE)
+ifeq ($(VERSION),ique-cht)
+  NES_CHARMAP := assets/text/charmap.cht.txt
+else ifeq ($(PLATFORM),IQUE)
   NES_CHARMAP := assets/text/charmap.chs.txt
 else
   NES_CHARMAP := assets/text/charmap.nes.txt
