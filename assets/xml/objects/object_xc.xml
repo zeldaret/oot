@@ -1,6 +1,6 @@
 <Root>
     <File Name="object_xc" Segment="6">
-        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-cn">
+        <Version Pattern="ntsc-.*|gc-jp.*|gc-us.*|ique-chs">
             <Animation Name="gSheikPlayingHarpAnim" Offset="0xDB8"/>
             <Animation Name="gSheikShowingTriforceOnHandAnim" Offset="0x1C58"/>
             <Animation Name="gSheikShowingTriforceOnHandIdleAnim" Offset="0x1F64"/>

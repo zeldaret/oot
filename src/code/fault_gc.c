@@ -42,7 +42,7 @@
  */
 
 #pragma increment_block_number "gc-eu:96 gc-eu-dbg:96 gc-eu-dbg-2:96 gc-eu-mq:96 gc-eu-mq-dbg:96 gc-jp:96 gc-jp-ce:96" \
-                               "gc-jp-mq:96 gc-us:96 gc-us-mq:96 ique-cn:64"
+                               "gc-jp-mq:96 gc-us:96 gc-us-mq:96 ique-chs:64"
 
 #include "libc64/sleep.h"
 #include "attributes.h"

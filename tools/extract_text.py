@@ -1884,7 +1884,7 @@ class MessageDecoderNES(MessageDecoder):
 
 # Chinese Characters ordered according to their appearance in nes_font_static.
 # This unfortunately does not appear to match any standard encoding.
-CHN_CHARS =      """你借到了一\
+CHS_CHARS =      """你借到了一\
 颗口袋鸡蛋过夜后就会孵出只，用完\
 别忘记把它还回去。归得克洛！与不\
 同很少啼叫个奇异蘑菇新鲜的都容易\
@@ -1997,21 +1997,21 @@ CHN_CHARS =      """你借到了一\
 狸票闻哟唬摘愉呦棺溶褐肤颤逗娶逼\
 悠蒙漆彩丰"""
 # Ensure the contents of the above is unique
-assert len(set(CHN_CHARS)) == len(CHN_CHARS), (len(set(CHN_CHARS)), len(CHN_CHARS))
+assert len(set(CHS_CHARS)) == len(CHS_CHARS), (len(set(CHS_CHARS)), len(CHS_CHARS))
 
-class MessageDecoderCHN(MessageDecoderNES):
+class MessageDecoderCHS(MessageDecoderNES):
     def __init__(self) -> None:
-        # The CHN text encoding is mostly the same as the NES encoding, except it lacks
+        # The CHS text encoding is mostly the same as the NES encoding, except it lacks
         # the D-Pad Icon and has multi-byte sequences for Chinese characters.
         super().__init__()
         # Remove D-Pad Icon
         self.extraction_charmap.pop(0xAB)
         # Add Chinese Characters
-        for i,c in enumerate(CHN_CHARS):
+        for i,c in enumerate(CHS_CHARS):
             self.extraction_charmap[0xA08C + i] = c
-        self.pop_char = self.pop_char_chn
+        self.pop_char = self.pop_char_chs
 
-    def pop_char_chn(self) -> int:
+    def pop_char_chs(self) -> int:
         c = self.pop_byte()
         # AA acts like a sort of escape sequence for single-byte
         # chars that are >= 0xA0 that should not be interpreted
@@ -2092,7 +2092,7 @@ class MessageEntry:
                 # Valid for all languages
                 out += self.define_message("DEFINE_MESSAGE", shared_box_type, shared_box_pos, self.data)
             else:
-                # Some NTSC/iQue messages have different box types/positions between JPN and NES/CHN,
+                # Some NTSC/iQue messages have different box types/positions between JPN and NES/CHS,
                 # so emit both DEFINE_MESSAGE_JPN and DEFINE_MESSAGE_NES
                 assert len(self.data) == 4
                 assert self.data[0] is not None
@@ -2105,7 +2105,7 @@ class MessageEntry:
             # JPN only
             out += self.define_message("DEFINE_MESSAGE_JPN", self.data[0].box_type, self.data[0].box_pos, self.data)
         elif selection == (False,True,True,True):
-            # NES/CHN only
+            # NES/CHS only
             out += self.define_message("DEFINE_MESSAGE_NES", self.data[1].box_type, self.data[1].box_pos, self.data)
         else:
             # Other unimplemented cases
@@ -2216,9 +2216,9 @@ def main():
 
     jpn_decoder = MessageDecoderJPN()
     nes_decoder = MessageDecoderNES()
-    chn_decoder = MessageDecoderCHN()
+    chs_decoder = MessageDecoderCHS()
 
-    message_tables : List[Optional[MessageTableDesc]] = [None for _ in range(4)] # JP, EN/CN, FR, DE
+    message_tables : List[Optional[MessageTableDesc]] = [None for _ in range(4)] # JP, EN/CHS, FR, DE
     message_table_staff : MessageTableDesc = None
 
     if config.text_lang == "NTSC":
@@ -2233,9 +2233,9 @@ def main():
         message_tables[2]   = MessageTableDesc("sGerMessageEntryTable",   "ger_message_data_static",   nes_decoder, 1)
         message_tables[3]   = MessageTableDesc("sFraMessageEntryTable",   "fra_message_data_static",   nes_decoder, 1)
         message_table_staff = MessageTableDesc("sStaffMessageEntryTable", "staff_message_data_static", nes_decoder, None)
-    elif config.text_lang == "CN":
+    elif config.text_lang == "CHS":
         message_tables[0]   = MessageTableDesc("sJpnMessageEntryTable",   "jpn_message_data_static",   jpn_decoder, None)
-        message_tables[1]   = MessageTableDesc("sNesMessageEntryTable",   "nes_message_data_static",   chn_decoder, None)
+        message_tables[1]   = MessageTableDesc("sNesMessageEntryTable",   "nes_message_data_static",   chs_decoder, None)
         message_tables[2]   = None
         message_tables[3]   = None
         message_table_staff = MessageTableDesc("sStaffMessageEntryTable", "staff_message_data_static", nes_decoder, None)

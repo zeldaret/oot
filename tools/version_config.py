@@ -23,7 +23,7 @@ class VersionConfig:
     checksums: list[str]
     # ROM offset to start of DMA table
     dmadata_start: int
-    # "NTSC" (JP/EN), "PAL" (EN/DE/FR), or "CN" (JP/CN)
+    # "NTSC" (JP/EN), "PAL" (EN/DE/FR), or "CHS" (JP/CHS)
     text_lang: str
     # DMA segment information, in ROM order
     dmadata_segments: OrderedDict[str, SegmentInfo]
