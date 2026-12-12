@@ -1,6 +1,6 @@
 /*
  * File: z_bg_spot12_saku.c
- * Overlay: ovl_Bg_Spot12_Saku
+ * Overlay: Bg_Spot12_Saku
  * Description: Gerudo Training Ground entrance shutter (Gerudo Fortress)
  */
 
@@ -51,20 +51,19 @@ static InitChainEntry sInitChain[] = {
 };
 
 void BgSpot12Saku_InitDynaPoly(BgSpot12Saku* this, PlayState* play, CollisionHeader* collision, s32 transformFlags) {
-    STACK_PAD(s32);
+    Actor* thisx = &this->dyna.actor;
     CollisionHeader* colHeader = NULL;
 
     DynaPolyActor_Init(&this->dyna, transformFlags);
     CollisionHeader_GetVirtual(collision, &colHeader);
-    this->dyna.bgId = DynaPoly_SetBgActor(play, &play->colCtx.dyna, &this->dyna.actor, colHeader);
+    this->dyna.bgId = DynaPoly_SetBgActor(play, &play->colCtx.dyna, thisx, colHeader);
 
 #if DEBUG_FEATURES
     if (this->dyna.bgId == BG_ACTOR_MAX) {
-        STACK_PAD(s32);
+        STACK_PADS(s32, 2);
 
-        PRINTF(T("Warning : move BG 登録失敗(%s %d)(name %d)(arg_data 0x%04x)\n",
-                 "Warning : move BG registration failed (%s %d)(name %d)(arg_data 0x%04x)\n"),
-               "../z_bg_spot12_saku.c", 140, this->dyna.actor.id, this->dyna.actor.params);
+        PRINTF("Warning : move BG 登録失敗(%s %d)(name %d)(arg_data 0x%04x)\n", "../z_bg_spot12_saku.c", 140, thisx->id,
+               thisx->params);
     }
 #endif
 }
@@ -73,8 +72,8 @@ void BgSpot12Saku_Init(Actor* thisx, PlayState* play) {
     BgSpot12Saku* this = (BgSpot12Saku*)thisx;
 
     BgSpot12Saku_InitDynaPoly(this, play, &gGerudoFortressGTGShutterCol, 0);
-    Actor_ProcessInitChain(&this->dyna.actor, sInitChain);
-    if (Flags_GetSwitch(play, BGSPOT12SAKU_GET_SWITCH_FLAG(&this->dyna.actor))) {
+    Actor_ProcessInitChain(thisx, sInitChain);
+    if (Flags_GetSwitch(play, BGSPOT12SAKU_GET_SWITCH_FLAG(thisx))) {
         BgSpot12Saku_SetupOpened(this);
     } else {
         BgSpot12Saku_SetupWaitForSwitchFlag(this);
@@ -88,24 +87,26 @@ void BgSpot12Saku_Destroy(Actor* thisx, PlayState* play) {
 }
 
 void BgSpot12Saku_SetupWaitForSwitchFlag(BgSpot12Saku* this) {
+    Actor* thisx = &this->dyna.actor;
+
     this->actionFunc = BgSpot12Saku_WaitForSwitchFlag;
-    this->dyna.actor.scale.x = 0.1f;
-    this->dyna.actor.world.pos.x = this->dyna.actor.home.pos.x;
-    this->dyna.actor.world.pos.z = this->dyna.actor.home.pos.z;
+    thisx->scale.x = 0.1f;
+    thisx->world.pos.x = thisx->home.pos.x;
+    thisx->world.pos.z = thisx->home.pos.z;
 }
 
 void BgSpot12Saku_WaitForSwitchFlag(BgSpot12Saku* this, PlayState* play) {
-    if (Flags_GetSwitch(play, BGSPOT12SAKU_GET_SWITCH_FLAG(&this->dyna.actor))) {
+    Actor* thisx = &this->dyna.actor;
+
+    if (Flags_GetSwitch(play, BGSPOT12SAKU_GET_SWITCH_FLAG(thisx))) {
         BgSpot12Saku_SetupOpen(this);
-        this->timer = 20;
-        OnePointCutscene_Init(play, 4170, -99, &this->dyna.actor, CAM_ID_MAIN);
+        this->unk_168 = 0x14;
+        OnePointCutscene_Init(play, 4170, -99, thisx, CAM_ID_MAIN);
     }
 }
 
 void BgSpot12Saku_SetupOpen(BgSpot12Saku* this) {
-    // The caller only sets the timer after this function returns, so the timer is always 0 here and the shutter
-    // starts opening on the next frame. The timer then counts down without anything else reading it
-    if (this->timer == 0) {
+    if (this->unk_168 == 0) {
         this->actionFunc = BgSpot12Saku_Open;
     }
 }
@@ -129,13 +130,13 @@ void BgSpot12Saku_Open(BgSpot12Saku* this, PlayState* play) {
 }
 
 void BgSpot12Saku_SetupOpened(BgSpot12Saku* this) {
+    Actor* thisx = &this->dyna.actor;
+
     this->actionFunc = BgSpot12Saku_Opened;
-    this->dyna.actor.scale.x = 0.001f / 0.14f;
+    thisx->scale.x = 0.001f / 0.14f;
     // 78 is the sideways offset BgSpot12Saku_Open reaches at this scale: (0.1 - 0.001 / 0.14) * 840
-    this->dyna.actor.world.pos.x =
-        this->dyna.actor.home.pos.x - (Math_SinS(this->dyna.actor.shape.rot.y + 0x4000) * 78.0f);
-    this->dyna.actor.world.pos.z =
-        this->dyna.actor.home.pos.z - (Math_CosS(this->dyna.actor.shape.rot.y + 0x4000) * 78.0f);
+    thisx->world.pos.x = thisx->home.pos.x - (Math_SinS(thisx->shape.rot.y + 0x4000) * 78.0f);
+    thisx->world.pos.z = thisx->home.pos.z - (Math_CosS(thisx->shape.rot.y + 0x4000) * 78.0f);
 }
 
 void BgSpot12Saku_Opened(BgSpot12Saku* this, PlayState* play) {
@@ -144,8 +145,8 @@ void BgSpot12Saku_Opened(BgSpot12Saku* this, PlayState* play) {
 void BgSpot12Saku_Update(Actor* thisx, PlayState* play) {
     BgSpot12Saku* this = (BgSpot12Saku*)thisx;
 
-    if (this->timer > 0) {
-        this->timer--;
+    if (this->unk_168 > 0) {
+        this->unk_168 -= 1;
     }
     this->actionFunc(this, play);
 }
